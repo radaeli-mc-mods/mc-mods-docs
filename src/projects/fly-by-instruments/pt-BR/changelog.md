@@ -5,6 +5,23 @@ description: "Histórico de versões de Aeronautics: Fly by Instruments."
 
 # Changelog de Aeronautics: Fly by Instruments
 
+## [0.4.2] - 2026-11-14
+
+### Adicionado
+
+- Adicionadas leituras independentes de disponibilidade dos sensores para programas CC:Tweaked.
+- Adicionados o estado e as configurações da Attitude Reference Unit às dicas dos Engineer's Goggles.
+
+### Alterado
+
+- Atualizados o modelo, a animação e as luzes de estado da Attitude Reference Unit.
+
+### Corrigido
+
+- Corrigido o GPWS indicando INOP em sensores operantes sem leitura ou quando o Radar Altimeter sai do alcance.
+- Corrigidos alertas falsos de Terrain ahead e Pull up causados pelo chão abaixo da trajetória em voo nivelado.
+- Corrigidos avisos falsos de disponibilidade do GPWS com aberturas do Terrain Scanner menores que 45°.
+
 ## [0.4.1] - 2026-11-11
 
 ### Alterado

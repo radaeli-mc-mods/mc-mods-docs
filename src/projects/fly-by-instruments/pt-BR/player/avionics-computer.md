@@ -35,7 +35,7 @@ Um computador recém-colocado mostra INOP até a primeira avaliação. **Clique 
 ## A tela
 
 - **Cabeçalho:** a sensibilidade e o que importa agora: `NORMAL`, `ATENÇÃO · <função>`, `ALERTA · <função>`, `GPWS INOP` (com o motivo de rede) ou `AUTOTESTE`.
-- **Sensores:** cada sensor com o papel e a leitura ao vivo, ou o problema: "sem leitura recente", "outra aeronave", "abertura < 45°", "varredura parcial", "lado não definido".
+- **Sensores:** cada sensor com o papel e a leitura ao vivo, ou o problema: "sem leitura recente", "outra aeronave", "varredura parcial", "lado não definido".
 - **Funções:** cada função aparece ativa, em atenção ou alerta, INOP com motivo, ou inibida. **Clique numa função** para inibi-la ou reativá-la. GPWS INOP não pode ser inibido.
 - **Rodapé:** **Sensibilidade** cicla baixa → normal → alta. **Testar** roda o autoteste.
 
@@ -47,7 +47,7 @@ Um computador recém-colocado mostra INOP até a primeira avaliação. **Clique 
 | Os outros Radar Altimeters | Altímetro secundário |
 | Terrain Scanner | Scanner frontal, traseiro, esquerdo ou direito: o lado escolhido na tela dele |
 
-O computador usa a Attitude Reference Unit válida mais próxima na mesma aeronave para o Bank angle; sem uma unidade disponível, recorre à própria orientação. O eixo Nose da unidade também orienta o cone do Pull up quando disponível. Os scanners continuam indicando as direções para alertas de terreno. É um scanner **frontal** com varredura completa e abertura de pelo menos 45° que permite ao Pull up reagir a terreno à frente. Sem ele, o Pull up usa só o tempo até o solo.
+O computador usa a Attitude Reference Unit válida mais próxima na mesma aeronave para o Bank angle; sem uma unidade disponível, recorre à própria orientação. O eixo Nose da unidade também orienta o cone do Pull up quando disponível. Os scanners continuam indicando as direções para alertas de terreno. Um scanner **frontal** com varredura completa fornece cobertura dentro da abertura escolhida, inclusive 30° ou 35°. Reduzir o campo observado não indica falha do sensor nem INOP. O Pull up também pode usar o tempo até o solo pelo altímetro quando um scanner instalado não oferece cobertura frontal completa.
 
 ## Falta de leitura e funcionamento dos sensores
 
@@ -57,14 +57,22 @@ O Radar Altimeter guarda a última distância válida. Se ela estava nos 10% fin
 
 Sem histórico próximo do limite, a falta de retorno deixa as funções de altitude sem dados; isso, por si só, não dispara GPWS INOP. Falta do sensor, falha de aquisição, perda da confirmação de funcionamento ou rede incompleta ainda podem dispará-lo.
 
+## Voo baixo e terreno à frente
+
+Os alertas de Terrain ahead e de obstáculos do Pull up consideram a direção do movimento e a subida ou descida da aeronave. Em voo nivelado, o chão abaixo da trajetória projetada não dispara esses alertas de obstáculos. Solo alcançado por uma trajetória de descida, paredes e terreno elevado ainda podem alertar. Uma margem de um bloco abaixo do sensor continua protegida. Parado ou pairando, a altura do sensor é a referência; em descida vertical, os contatos com o solo continuam relevantes.
+
+Por exemplo, um scanner que observa chão plano cinco blocos abaixo da aeronave pode continuar informando esse chão sem disparar Terrain ahead em voo nivelado. Uma parede à frente na altura do voo continua disparando o alerta. Você pode escolher uma abertura de 35° para concentrar a observação à frente; ela apenas cobre uma área menor.
+
+As leituras e saídas de redstone do próprio scanner continuam informando o chão detectado. Too low, Sink rate e a proteção de tempo até o solo pelo altímetro continuam independentes e ainda podem avisar sobre voo perigosamente baixo ou descida.
+
 ## Funções
 
 Os valores são de gameplay, em blocos, blocos por segundo, segundos e graus, não limites aeronáuticos reais.
 
 | Função | Alerta |
 | --- | --- |
-| Terrain ahead | Atenção com contato a até 32 blocos (8 na aproximação). |
-| Pull up | Alerta imediato com contato a até 8 blocos no cone frontal de 45°, ou com 2 segundos ou menos até o solo em descida. |
+| Terrain ahead | Atenção com contato que ameaça a trajetória a até 32 blocos (8 na aproximação). |
+| Pull up | Alerta imediato com contato que ameaça a trajetória a até 8 blocos no cone frontal de 45°, ou com 2 segundos ou menos até o solo em descida. |
 | Sink rate | Atenção a partir de 6 blocos/s de descida, Alerta a partir de 12. |
 | Don't sink | Alerta ao perder 4 blocos ou mais logo após decolar ou durante a subida (janela de 5 segundos). |
 | Too low | Fora do solo: Atenção a até 8 blocos, Alerta a até 3; na aproximação, 3 e 1. |

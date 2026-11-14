@@ -5,6 +5,23 @@ description: "Release history for Aeronautics: Fly by Instruments."
 
 # Aeronautics: Fly by Instruments changelog
 
+## [0.4.2] - 2026-11-14
+
+### Added
+
+- Added independent sensor availability readings for CC:Tweaked programs.
+- Added Attitude Reference Unit status and settings to Engineer's Goggles tooltips.
+
+### Changed
+
+- Updated the Attitude Reference Unit model, animation and status lights.
+
+### Fixed
+
+- Fixed GPWS reporting healthy sensors as INOP when readings are unavailable or the Radar Altimeter goes out of range.
+- Fixed false Terrain ahead and Pull up alerts from ground below the flight path during level flight.
+- Fixed false GPWS availability warnings with Terrain Scanner apertures below 45°.
+
 ## [0.4.1] - 2026-11-11
 
 ### Changed

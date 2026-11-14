@@ -35,7 +35,7 @@ A freshly placed computer shows INOP until its first evaluation. **Click the but
 ## The screen
 
 - **Header:** the sensitivity and what matters now: `NORMAL`, `CAUTION · <function>`, `WARNING · <function>`, `GPWS INOP` (with the network reason) or `SELF-TEST`.
-- **Sensors:** each sensor with its role and live reading, or its problem: "no recent reading", "other aircraft", "aperture < 45°", "partial sweep", "side not set".
+- **Sensors:** each sensor with its role and live reading, or its problem: "no recent reading", "other aircraft", "partial sweep", "side not set".
 - **Functions:** each function is active, in caution or warning, INOP with a reason, or inhibited. **Click a function** to inhibit it or turn it back on. GPWS INOP cannot be inhibited.
 - **Footer:** **Sensitivity** cycles low → normal → high. **Test** runs the self-test.
 
@@ -47,7 +47,7 @@ A freshly placed computer shows INOP until its first evaluation. **Click the but
 | Other Radar Altimeters | Secondary altimeter |
 | Terrain Scanner | Front, rear, left or right scanner: the side chosen in its own screen |
 
-The computer uses the nearest valid Attitude Reference Unit on the same aircraft for its bank angle, and falls back to its own orientation when no unit is available. The unit's Nose axis also determines the Pull up cone when available. Terrain scanners continue to provide directional information for terrain warnings. A **front** scanner with a complete scan and an aperture of at least 45° is what lets Pull up react to terrain ahead. Without one, Pull up only uses the time to ground.
+The computer uses the nearest valid Attitude Reference Unit on the same aircraft for its bank angle, and falls back to its own orientation when no unit is available. The unit's Nose axis also determines the Pull up cone when available. Terrain scanners continue to provide directional information for terrain warnings. A **front** scanner with a complete scan provides coverage within its chosen aperture, including 30° or 35°. Narrowing the view does not indicate a sensor failure or INOP. Pull up can also use the altimeter’s time to ground when an installed scanner lacks complete front coverage.
 
 ## Missing readings and sensor health
 
@@ -57,14 +57,22 @@ The Radar Altimeter remembers its last valid distance. If that distance was in t
 
 Without near-range history, missing returns leave the altitude functions without data; they do not by themselves trigger GPWS INOP. An absent sensor, failed acquisition, lost availability response or incomplete network still can.
 
+## Low flight and terrain ahead
+
+Terrain ahead and obstacle-based Pull up alerts account for the aircraft’s direction of travel and climb or descent. During level flight, ground below the projected flight path does not trigger those obstacle alerts. Ground reached by a descending path, walls and raised terrain can still alert. A one-block margin below the sensor remains protected. While hovering or stationary, the sensor’s height is the reference; a vertical descent keeps ground contacts relevant.
+
+For example, a scanner looking down onto flat ground five blocks below the aircraft can keep reporting that ground without raising Terrain ahead during level flight. A wall ahead at flight height still triggers the alert. You may choose a 35° aperture to concentrate the view ahead; it simply observes a smaller area.
+
+The scanner’s own readings and redstone outputs still report detected ground. Too low, Sink rate and the altimeter’s time-to-ground protection remain independent and can still warn about dangerously low flight or descent.
+
 ## Functions
 
 Values are gameplay values in blocks, blocks per second, seconds and degrees, not real aviation limits.
 
 | Function | Alert |
 | --- | --- |
-| Terrain ahead | Caution for a contact within 32 blocks (8 on approach). |
-| Pull up | Immediate Warning for a contact within 8 blocks in the 45° forward cone, or 2 seconds or less to the ground while descending. |
+| Terrain ahead | Caution for a contact threatening the flight path within 32 blocks (8 on approach). |
+| Pull up | Immediate Warning for a contact threatening the flight path within 8 blocks in the 45° forward cone, or 2 seconds or less to the ground while descending. |
 | Sink rate | Caution from 6 blocks/s of descent, Warning from 12. |
 | Don't sink | Warning after losing 4 blocks or more right after takeoff or during a climb (5-second window). |
 | Too low | Away from the ground: Caution at 8 blocks or less, Warning at 3; on approach, 3 and 1. |

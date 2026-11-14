@@ -32,6 +32,8 @@ O Advanced possui canais independentes `front`, `left` e `right`. Sua **Abertura
 
 Cada canal usa a mesma escala de proximidade do scanner Basic: 15 no limite inferior ou mais perto, 0 no limite superior ou mais longe e intensidade escalada entre os dois. O padrão é de 4–32 blocos por canal. Com saída pelas faces, o Advanced direciona cada canal à face horizontal correspondente: frente, esquerda ou direita.
 
+Todas as aberturas aceitas funcionam com o [GPWS](avionics-computer#voo-baixo-e-terreno-a-frente), inclusive 35°. Um campo menor reduz a área observada sem indicar INOP. O GPWS filtra o chão abaixo da trajetória projetada; as distâncias e saídas de redstone do próprio scanner continuam incluindo esse chão.
+
 ## Configurar saídas de redstone
 
 Clique com o botão direito em qualquer sensor para abrir a tela de saída. **Cada mudança aplica na hora**: não há botão Aplicar nem Cancelar. O cabeçalho mostra o sensor e para onde vai o sinal: **Faces do bloco** ou **Via Link**.

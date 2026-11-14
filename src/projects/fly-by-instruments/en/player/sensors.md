@@ -32,6 +32,8 @@ The Advanced scanner has independent `front`, `left`, and `right` channels. Its 
 
 Each channel uses the same proximity scale as the Basic scanner: 15 at or nearer than the lower bound, 0 at or beyond the upper bound, and a scaled value between them. Defaults are 4–32 blocks per channel. The Advanced scanner routes each channel to the matching forward, left, or right horizontal face when using block-face output.
 
+All supported apertures work with the [GPWS](avionics-computer#low-flight-and-terrain-ahead), including 35°. A narrower view reduces the area observed without indicating INOP. The GPWS filters ground below the projected flight path; the scanner’s own distance readings and redstone outputs still include that ground.
+
 ## Configure redstone outputs
 
 Right-click any sensor to open its output screen. **Every change applies at once**: there is no Apply or Cancel button. The header shows the sensor and where its signal goes: **Block faces** or **Via Link**.
