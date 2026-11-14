@@ -18,6 +18,7 @@ description: "Histórico de versões de Aeronautics: Fly by Instruments."
 
 ### Corrigido
 
+- Corrigidos os buzzers do cockpit ficando inaudíveis ao afastar a Contraption Camera da contraption.
 - Corrigido o GPWS indicando INOP em sensores operantes sem leitura ou quando o Radar Altimeter sai do alcance.
 - Corrigidos alertas falsos de Terrain ahead e Pull up causados pelo chão abaixo da trajetória em voo nivelado.
 - Corrigidos avisos falsos de disponibilidade do GPWS com aberturas do Terrain Scanner menores que 45°.
