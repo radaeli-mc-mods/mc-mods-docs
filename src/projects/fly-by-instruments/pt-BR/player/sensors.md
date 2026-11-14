@@ -12,6 +12,8 @@ Esta página cobre os sensores lançados: Radar Altimeter, Terrain Scanner e Adv
 
 Coloque o Radar Altimeter com a lente de vidro apontada para baixo. Ele mede a distância livre abaixo da lente, até o alcance máximo configurado (128 blocos por padrão). O canal `altitude` sai por todas as faces do bloco. A intensidade aumenta com a altitude: o limite inferior configurado produz 0, o limite superior produz 15 e valores intermediários são escalados dentro da faixa. O padrão é de 0–32 blocos.
 
+A falta de retorno de altitude, por si só, não significa falha do sensor. O [GPWS](avionics-computer#falta-de-leitura-e-funcionamento-dos-sensores) usa a última leitura válida próxima do limite para reconhecer voo fora do alcance do radar enquanto o sensor continua operante.
+
 ## Terrain Scanner
 
 ![Modelo do Terrain Scanner Basic](../../assets/terrain-scanner.png)

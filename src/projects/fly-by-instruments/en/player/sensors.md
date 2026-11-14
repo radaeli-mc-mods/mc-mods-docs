@@ -12,6 +12,8 @@ This page covers the released sensor blocks: Radar Altimeter, Terrain Scanner, a
 
 Place the Radar Altimeter with its glass lens facing down. It measures clearance below the lens, up to the configured maximum range (128 blocks by default). It emits the `altitude` channel on every block face. The redstone signal rises with altitude: the configured lower distance produces 0, the upper distance produces 15, and values between them are scaled across the range. The default range is 0–32 blocks.
 
+A missing altitude return does not by itself mean that the sensor has failed. The [GPWS](avionics-computer#missing-readings-and-sensor-health) uses its latest valid reading near the range limit to recognize flight beyond radar range while the sensor remains operating.
+
 ## Terrain Scanner
 
 ![Basic Terrain Scanner model](../../assets/terrain-scanner.png)

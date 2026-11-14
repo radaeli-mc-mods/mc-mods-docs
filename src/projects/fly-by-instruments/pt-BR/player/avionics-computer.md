@@ -49,6 +49,14 @@ Um computador recém-colocado mostra INOP até a primeira avaliação. **Clique 
 
 O computador usa a Attitude Reference Unit válida mais próxima na mesma aeronave para o Bank angle; sem uma unidade disponível, recorre à própria orientação. O eixo Nose da unidade também orienta o cone do Pull up quando disponível. Os scanners continuam indicando as direções para alertas de terreno. É um scanner **frontal** com varredura completa e abertura de pelo menos 45° que permite ao Pull up reagir a terreno à frente. Sem ele, o Pull up usa só o tempo até o solo.
 
+## Falta de leitura e funcionamento dos sensores
+
+Um sensor pode estar operante sem conseguir medir. O computador diferencia isso de um sensor avariado ou sem resposta. Uma função que aguarda uma medição de altitude, uma varredura completa ou uma segunda amostra de tendência mostra **SEM DADOS**, em vez de indicar falha do sensor.
+
+O Radar Altimeter guarda a última distância válida. Se ela estava nos 10% finais do alcance configurado e os retornos somem, o GPWS considera **sem terreno abaixo** enquanto o altímetro continuar respondendo. Isso funciona também sobre terreno com Y negativo. A distância antiga não é exibida como altitude atual. Quando os retornos voltam, a tendência de descida recomeça para evitar uma falsa queda. Alertas de obstáculos e falhas reais dos sensores continuam ativos.
+
+Sem histórico próximo do limite, a falta de retorno deixa as funções de altitude sem dados; isso, por si só, não dispara GPWS INOP. Falta do sensor, falha de aquisição, perda da confirmação de funcionamento ou rede incompleta ainda podem dispará-lo.
+
 ## Funções
 
 Os valores são de gameplay, em blocos, blocos por segundo, segundos e graus, não limites aeronáuticos reais.
@@ -67,7 +75,7 @@ Os valores são de gameplay, em blocos, blocos por segundo, segundos e graus, n�
 - **Um alerta por vez**, o mais urgente: Pull up, depois Terrain ahead, Too low, Sink rate, Don't sink e Bank angle. Alertas vêm antes de atenções. GPWS INOP só aparece sem alerta de risco.
 - **No solo** (muito baixo e quase parado por um segundo) as funções de risco ficam quietas.
 - Os alertas pedem duas leituras seguidas para começar e para limpar, exceto o Pull up, que dispara na primeira.
-- **INOP com motivo:** uma função que não consegue trabalhar diz por quê: "sem altímetro", "sem scanner", "sem scanner frontal", "varredura parcial", "sem atitude" ou "estabilizando". Varredura parcial sem contato nunca é tratada como caminho livre.
+- **Funções indisponíveis explicam o motivo:** falta de medição, varredura parcial e estabilização da tendência mostram SEM DADOS. Falta de um sensor necessário mostra INOP com motivo. Varredura parcial sem contato nunca é tratada como caminho livre.
 
 O computador nunca varre o terreno sozinho nem carrega chunks. Ele usa o que os sensores já mediram, na mesma cadência deles.
 

@@ -302,6 +302,19 @@ for _, device in ipairs(bridge.getConnectedDevices()) do
 end
 ```
 
+### Sensor availability
+
+Every Radar Altimeter, Basic or Advanced Terrain Scanner, Attitude Reference Unit and Simulated Velocity Sensor publishes `sensor.available`. Its boolean `value` is `true` while that sensor is operating and responding, independently of whether it currently has a measurement. The unit is `boolean`; `gameTime` identifies its latest availability response. `false` means the sensor has not responded recently or has reported failure. Availability is refreshed separately from measurement values, so an unavailable reading does not mean that the sensor is INOP.
+
+```lua
+local bridge = assert(peripheral.find("avionics_network_bridge"), "Network Bridge missing")
+for _, signal in ipairs(bridge.getSignals()) do
+  if signal.name == "sensor.available" then
+    print(signal.type, signal.x, signal.y, signal.z, signal.value, signal.gameTime)
+  end
+end
+```
+
 ## Attitude Reference Unit API
 
 Its peripheral is named attitude_reference_unit and it publishes attitude_reading_changed events. Values are in degrees except verticalSpeed, which is in blocks per second.

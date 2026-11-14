@@ -49,6 +49,14 @@ A freshly placed computer shows INOP until its first evaluation. **Click the but
 
 The computer uses the nearest valid Attitude Reference Unit on the same aircraft for its bank angle, and falls back to its own orientation when no unit is available. The unit's Nose axis also determines the Pull up cone when available. Terrain scanners continue to provide directional information for terrain warnings. A **front** scanner with a complete scan and an aperture of at least 45° is what lets Pull up react to terrain ahead. Without one, Pull up only uses the time to ground.
 
+## Missing readings and sensor health
+
+A sensor can be operating without a measurement. The computer distinguishes this from a failed or unresponsive sensor. A function waiting for an altitude measurement, a complete sweep or a second trend sample displays **NO DATA** instead of a sensor failure.
+
+The Radar Altimeter remembers its last valid distance. If that distance was in the upper 10% of its configured range and returns disappear, the GPWS treats the situation as **no terrain below** while the altimeter continues responding. This works above negative-Y terrain too. It does not display the old distance as a current altitude. When returns resume, the descent trend starts afresh to avoid a false drop. Obstacle warnings and actual sensor failures remain active.
+
+Without near-range history, missing returns leave the altitude functions without data; they do not by themselves trigger GPWS INOP. An absent sensor, failed acquisition, lost availability response or incomplete network still can.
+
 ## Functions
 
 Values are gameplay values in blocks, blocks per second, seconds and degrees, not real aviation limits.
@@ -67,7 +75,7 @@ Values are gameplay values in blocks, blocks per second, seconds and degrees, no
 - **Only one alert at a time**, the most urgent: Pull up, then Terrain ahead, Too low, Sink rate, Don't sink and Bank angle. Warnings come before cautions. GPWS INOP only shows when no risk alert is active.
 - **On the ground** (very low and almost still for a second) the risk functions stay quiet.
 - Alerts need two readings in a row to start and to clear, except Pull up, which fires on the first.
-- **INOP with a reason:** a function that cannot work says why: "no altimeter", "no scanner", "no front scanner", "partial sweep", "no attitude" or "settling". A partial sweep with no contact is never treated as a clear path.
+- **Unavailable functions explain why:** missing measurements, partial sweeps and trend settling show NO DATA. Missing required sensors show INOP with a reason. A partial sweep with no contact is never treated as a clear path.
 
 The computer never scans terrain itself and never loads chunks. It uses what the sensors already measured, at the same rate as the sensors.
 
