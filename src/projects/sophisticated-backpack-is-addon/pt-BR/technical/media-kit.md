@@ -1,25 +1,27 @@
 # Renderizador de media kit
 
-A ferramenta portátil em `tools/media-kit` exporta seções PNG para páginas de projeto sem abrir o Minecraft. Usa Node.js 22+, HTML/CSS, Playwright e fontes Shantell Sans locais. Não altera o mod nem publica páginas.
+O motor compartilhado em `../media-kit` (pasta irmã do addon) exporta seções PNG e banners WebP animados para páginas de projeto sem abrir o Minecraft. O addon mantém seu manifesto, imagens e lançadores em `tools/media-kit`. Usa Node.js 22+, HTML/CSS, Playwright e fontes Shantell Sans locais. Não altera o mod nem publica páginas.
 
 ## Instalação e geração
 
-Na pasta da ferramenta:
+A partir de `tools/media-kit` do addon:
 
 ```powershell
+Push-Location ../../../media-kit
 npm ci
 npx playwright install chromium
+Pop-Location
 node cli.mjs render --manifest manifests/addon.json --all
 node cli.mjs render --manifest manifests/addon.json --section collection
 ```
 
-O lockfile fixa as dependências e a versão do Playwright determina o Chromium. Após instalar, a geração usa apenas arquivos locais. Se os caches diferirem entre instalação e execução, configure PLAYWRIGHT_BROWSERS_PATH com o diretório usado na instalação.
+As dependências e o lockfile ficam no motor compartilhado; os lançadores do addon não exigem instalação npm local. Se o motor estiver em outro local, defina `$env:MEDIA_KIT_HOME` com seu diretório. O lockfile fixa as dependências e a versão do Playwright determina o Chromium. Após instalar, a geração usa apenas arquivos locais. Se os caches diferirem entre instalação e execução, configure PLAYWRIGHT_BROWSERS_PATH com o diretório usado na instalação.
 
 Os IDs são logo, collection, supplies, utilities e linking. A saída padrão é docs/gallery/media-kit, com os cinco PNGs e preview.html autocontido. A geração individual atualiza seu PNG e reconstrói a prévia completa, exigindo as imagens de todas as seções.
 
 ## Conteúdo e parâmetros
 
-O manifesto JSON contém theme, outputDir, sections e blockAssets opcional. sections é um objeto indexado pelo ID. Cada seção declara layout (hero, features, gallery ou alternating), title opcional e, opcionalmente, eyebrow, description e note. Hero usa image e alt; os demais usam entries não vazio. Cada entrada tem id, title, description, image, alt e, opcionalmente, bullets, pixelated, secondaryImage e secondaryAlt. Use pixelated para sprites. Textos aceitam **negrito** com dois asteriscos e destaque com [accent]texto[/accent]; HTML é escapado.
+O manifesto JSON contém theme, outputDir, sections e blockAssets opcional e provenanceFile (obrigatório para prepare-assets). sections é um objeto indexado pelo ID. Cada seção declara layout (hero, features, gallery ou alternating), title opcional e, opcionalmente, eyebrow, description e note. Hero usa image e alt; os demais usam entries não vazio. Cada entrada tem id, title, description, image, alt e, opcionalmente, bullets, pixelated, secondaryImage e secondaryAlt. Use pixelated para sprites. Textos aceitam **negrito** com dois asteriscos e destaque com [accent]texto[/accent]; HTML é escapado.
 
 Imagens e caminhos do manifesto resolvem relativamente ao manifesto. --output-dir resolve relativamente à pasta do comando. --overrides arquivo.json mescla objetos recursivamente e substitui arrays. --set caminho=valor é repetível e aplica depois dos overrides; índices usam ponto, como sections.collection.entries.0.title. Valores são interpretados como JSON quando válidos, ou como strings. Chaves relacionadas a protótipos são rejeitadas.
 
@@ -33,9 +35,15 @@ node cli.mjs render --manifest manifests/addon.json --section logo --width 1200 
 
 ## Tema e reutilização
 
-Copie themes/digital e selecione a pasta com --theme. theme.json contém largura padrão e tokens CSS; theme.css controla a composição completa: cores, fontes, tamanhos, alinhamentos, paddings, gaps, imagens, bordas, raios e sombras. Parâmetros explícitos de exportação têm precedência sobre o tema.
+O tema digital fica em ../media-kit/themes/digital, relativo à raiz do addon. Copie esse diretório e passe o caminho absoluto da cópia por --theme ou pelo campo theme do manifesto. Nomes de temas resolvem dentro do motor compartilhado. theme.json contém largura padrão e tokens CSS; theme.css controla a composição completa: cores, fontes, tamanhos, alinhamentos, paddings, gaps, imagens, bordas, raios e sombras. Parâmetros explícitos de exportação têm precedência sobre o tema.
 
-Para outro mod, copie a ferramenta e crie seu manifesto com imagens locais e tema próprio. Não há nomes de upgrades embutidos no renderizador e blockAssets não é obrigatório.
+Para outro mod, mantenha o manifesto e as imagens no próprio projeto e chame o mesmo motor a partir da raiz desse projeto:
+
+```powershell
+node ../media-kit/cli.mjs render --manifest tools/media-kit/manifests/mod.json --all
+```
+
+A CLI compartilhada exige --manifest e não assume conteúdo do addon. O lançador do addon mantém seu manifesto padrão. Os caminhos de imagens, JARs e saída padrão continuam relativos ao manifesto. Não há nomes de upgrades embutidos no renderizador e blockAssets não é obrigatório.
 
 ## Assets dos endpoints
 
@@ -62,3 +70,5 @@ A fonte local é Shantell Sans. As seções de upgrades não têm cabeçalho; co
 ## Banner animado
 
 Use `format: "webp"` em uma seção hero com `image` apontando para um WebP animado local. O addon usa diretamente docs/gallery/logo_animated.webp. O renderizador decodifica cada quadro, ajusta a imagem à área definida pelo tema e compõe sobre o texto e fundo renderizados pelo navegador. Preserva tempos, pausas, repetições, transparência e escala de exportação, com WebP sem perdas. A saída é logo.webp; logo.png permanece como alternativa estática determinística do primeiro quadro. preview.html incorpora a fonte animada na mesma composição. As demais seções continuam em PNG; `format: "png"` força saída estática. A animação é suportada apenas na imagem principal de hero.
+
+O campo `provenanceFile` do manifesto aponta para `../assets/blocks/provenance.json`, relativo ao manifesto. A verificação gera exportações novas no cache antes de conferir as prévias; não depende dos PNGs antigos da galeria.
