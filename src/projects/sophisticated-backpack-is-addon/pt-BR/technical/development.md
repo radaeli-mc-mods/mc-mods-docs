@@ -29,9 +29,9 @@ A partir de `targets/26.1.2`, execute um perfil isolado:
 .\gradlew.bat :neoforge:runRestartVerify -PbackendProfile=all
 ```
 
-Os perfis são `none`, `ae2`, `rs`, `toms`, `scc` e `all`. Core e Backpacks sempre são carregados; GuideME acompanha AE2. As verificações conferem os backends realmente carregados, executam JUnit com o servidor efêmero oficial e GameTests com blocos, redes e upgrades nativos, acionados pelos fluxos de menu ou tick. Perfis obrigatórios vazios ou incompletos e skips JUnit inesperados fazem o build falhar.
+Os dez perfis estão listados abaixo. Core e Backpacks sempre são carregados; GuideME acompanha AE2. As verificações conferem os backends realmente carregados, executam JUnit com o servidor efêmero oficial e GameTests com blocos, redes e upgrades nativos, acionados pelos fluxos de menu ou tick. Perfis obrigatórios vazios ou incompletos e skips JUnit inesperados fazem o build falhar.
 
-Relatórios XML e HTML JUnit ficam em `neoforge/build/test-results/<perfil>` e `neoforge/build/reports/tests/<perfil>`. Sumários e logs de integração nativa ficam em `neoforge/build/reports/integration/<perfil>`. O CI executa os seis perfis separadamente e publica os relatórios mesmo em falha.
+Relatórios XML e HTML JUnit ficam em `neoforge/build/test-results/<perfil>` e `neoforge/build/reports/tests/<perfil>`. Sumários e logs de integração nativa ficam em `neoforge/build/reports/integration/<perfil>`. O CI executa `none`, `integrated`, `full` e `all` separadamente, enquanto a verificação da raiz executa os dez perfis localmente e publica os relatórios mesmo em falha.
 
 O perfil `all` também inicia dois JVMs separados sobre o mesmo mundo de teste. O primeiro salva mochilas com reservas conhecidas e entregas incertas; o segundo verifica o conteúdo dos backends, recupera os recursos conhecidos uma vez e mantém entregas incertas em quarentena. `runRestartVerify` executa as duas fases. Relatórios XML nativos e logs ficam em `neoforge/build/reports/restart/<fase>`. Os hooks de preservação do mundo são exclusivos dos testes e não entram no JAR de produção.
 
@@ -57,3 +57,17 @@ No Forge, também inspeciona o JAR de produção reobfuscado, seu refmap Mixin, 
 Caminhos relativos no override são resolvidos a partir de `targets/1.20.1`. O artefato com nomes legíveis em `forge/build/devlibs` não é o JAR de distribuição.
 
 Verificações de artefatos e automação de servidor não comprovam aparência da GUI nem comportamento multiplayer. Valide telas, controles sincronizados, ícones e animações de vínculo e dois jogadores com permissões diferentes em uma sessão separada de cliente e servidor dedicado. Migração de mundos entre versões de Minecraft não faz parte desse contrato de build.
+
+## Integrated Dynamics no NeoForge 26.1.2
+
+Os seis artefatos de `targets/26.1.2/integrated-dependencies.lock.json` são Cyclops Core 1.31.5, Common Capabilities 2.11.8, Integrated Dynamics 1.37.1, Integrated Tunnels 1.13.2, Integrated Terminals 1.11.1 e Integrated Crafting 1.8.1. `:neoforge:verifyIntegratedDependencies` verifica cada SHA-256 antes da compilação. Não são incorporados ao addon.
+
+Os perfis são `none`, `dynamics`, `integrated`, `terminals`, `full`, `ae2`, `rs`, `toms`, `scc` e `all`. `dynamics` omite Tunnels, mantendo o adaptador ausente. `integrated` acrescenta Tunnels; `terminals` acrescenta Terminals; `full` acrescenta Crafting. `all` inclui a pilha Integrated completa e os outros quatro backends. A task VS Code **Digital Storages Expansion: Run NeoForge 26.1.2 Client (Integrated)** usa `all`. Os demais perfis de client usam diretórios separados.
+
+GameTests nativos cobrem os nove upgrades e Omni, canais, filtros de recursos, componentes, contagens long, simulação, capacidade parcial, guards de capabilities em cache e interceptadores de inserção. O suporte JUnit inicializa mundos antes do início do servidor efêmero oficial, permitindo que Cyclops inicialize seus dados salvos. Esse suporte e as fixtures GameTest são excluídos do JAR de produção. O gate de artefato confere o quinto estado de vínculo separadamente do canvas de animação.
+
+O addon 26.1.2 exige Integrated Dynamics 1.37.1 ou mais recente. A versão fixada inclui a correção upstream para partes não-tickantes após recarregar chunks. A autorização do Omni confere a posição salva exata no registro nativo de grupos carregados, inclusive após reiniciar o servidor.
+
+## Atualizações dos ingredientes do crafting remoto
+
+Nos três targets, a ponte de preenchimento remoto invalida o cache nativo da grade antes de escrever cada ingrediente. O handler Sophisticated fixado recalcula a receita dentro do método de escrita antes de limpar esse cache. A invalidação antecipada permite que uma grade parcial já exibida produza seu resultado nativo assim que o ingrediente faltante chega. A busca manual e as transferências SINGLE/MAX do visualizador usam a mesma ponte, independentemente do backend de armazenamento. A seleção do resultado, o consumo da saída e os recipientes devolvidos continuam sob responsabilidade do Sophisticated.

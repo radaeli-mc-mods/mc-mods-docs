@@ -12,10 +12,10 @@ Each remote upgrade stores its own link to one network endpoint. All nine upgrad
 1. Craft the remote upgrade you want to use.
 2. Hold it in either hand.
 3. **Shift-right-click** a compatible block belonging to the network you want to use:
-   - **AE2:** ME Wireless Access Point.
-   - **Refined Storage:** Controller.
-   - **Tom's Simple Storage:** Storage Terminal.
-   - **SCC (NeoForge 1.21.1 or 26.1.2):** Network Antenna.
+   - **AE2:** Controller, Terminal, ME Wireless Access Point, or any other online network device, except cables. For a terminal mounted on a cable, click the terminal itself. The same network must have an active ME Wireless Access Point covering your position.
+   - **Refined Storage:** Controller, Grid, or any other active device on the network, except cables.
+   - **Tom's Simple Storage:** Storage/Crafting Terminal, Inventory Connector, or another connected network device, except plain and framed cables. Functional inventory cable connectors are supported. The network must have an available terminal; its normal access rules still apply.
+   - **SCC (NeoForge 1.21.1 or 26.1.2):** Controller, Terminal, Network Antenna, or another online network device, except cables. The network must have a Network Antenna with valid coverage. On a multipart host, click the device itself.
 4. A confirmation appears when the link is saved. Put the upgrade into a backpack upgrade slot and open its tab to configure the function.
 
 ## How a linked upgrade looks
@@ -28,9 +28,17 @@ The upgrade changes appearance with its link, in slots, in hand, and in the worl
 
 When you link an upgrade, a short animation plays: the network color runs around the frame from its corner, sweeps across the screen, and settles. Switching to another network plays the same animation from the previous network's look. Unlinking by crafting returns straight to the green look without animation.
 
-<img src="https://raw.githubusercontent.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/main/docs/gallery/upgrade_link_states.png" alt="Remote Feeding Upgrade unlinked, then linked to Applied Energistics 2, Refined Storage, Tom's Simple Storage, and Super Cool Calculator" width="420">
+<img src="https://raw.githubusercontent.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/main/docs/gallery/upgrade_link_states.png" alt="Remote Feeding Upgrade unlinked, then linked to Applied Energistics 2, Refined Storage, Tom's Simple Storage, Super Cool Calculator, and Integrated Dynamics" width="504">
 
 The player must be allowed to interact with the block and access the network. Network availability, wireless range, and permissions remain controlled by the storage mod. The upgrade does not create wireless access or bypass these rules.
+
+## Integrated Dynamics on 26.1.2
+
+1. Connect an **Omni-Directional Connector** to your Integrated network and connect item or fluid interfaces to the storage you want to use.
+2. Hold a remote upgrade and **Shift-right-click the Omni**, or another connected functional part on the same network. Plain cables cannot be linked.
+3. Install the upgrade in your backpack. For example, use **Deposit** to send backpack items to the connected storage, or **Restock** to bring items back.
+
+You do not need a Portable Storage Terminal in your inventory. The link stays anchored to the selected Omni; an unavailable Omni pauses remote access. The upgrade uses the network’s channels and resource filters. Remote Crafting fetches existing ingredients and does not request autocrafting. The linked icon is Menril cyan with a small top accent.
 
 ## Change or remove a link
 
@@ -41,3 +49,5 @@ To unlink while keeping the settings, craft the upgrade by itself in a crafting 
 An upgrade can report that its network is unavailable if the backend mod is missing, the endpoint is unloaded or missing, its dimension is unavailable, or access is denied. The stored link is retained when a backend mod is absent.
 
 On 26.1.2, an uncertain Pickup delivery stays saved and pauses automatic retries. Relinking and unlinking remain blocked while that reservation exists.
+
+Integrated Tunnels is required for these transfers. All nine remote upgrades can use the linked network, including Remote Pump for fluids.

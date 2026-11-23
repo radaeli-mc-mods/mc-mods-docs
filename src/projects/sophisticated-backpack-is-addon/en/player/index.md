@@ -10,7 +10,7 @@ Install Digital Storage Expansion on both the client and server, with the matchi
 | Minecraft | Loader | Sophisticated Backpacks | Sophisticated Core |
 | --- | --- | --- | --- |
 | 26.1.2 | NeoForge 26.1.2.124+ | 3.26.20+ | 1.5.34+ |
-| 1.21.1 | NeoForge 21.1.236 or newer | 3.26.3 or newer | 1.5.1 or newer |
+| 1.21.1 | NeoForge 21.1.238 or newer | 3.26.3 or newer | 1.5.1 or newer |
 | 1.20.1 | Forge 47.4.10 or newer | 3.26.12 or newer | 1.5.10 or newer |
 
 Choose any supported storage mod and its compatible version for your game and loader:
@@ -24,7 +24,9 @@ Choose any supported storage mod and its compatible version for your game and lo
 
 For Minecraft **26.1.2**, use Java **25** and the matching versions: **AE2 26.1.13-beta** with **GuideME 26.1.14-beta**, **Refined Storage 3.2.1**, **Tom's Storage 2.10.3**, or **SCC 1.6.5**. The table above lists backend versions for the earlier game versions.
 
-Storage mods are optional dependencies. You can install more than one; each upgrade remains linked to the network you selected for it. All four networks support item upgrades where available. Remote Pump's fluid transfer works with AE2 and Refined Storage on both loaders, and SCC on NeoForge; Tom's Simple Storage is item-only.
+Storage mods are optional dependencies. You can install more than one; each upgrade remains linked to the network you selected for it. All supported networks support item upgrades where available. Remote Pump's fluid transfer works with AE2 and Refined Storage on both loaders, and SCC on NeoForge; Tom's Simple Storage is item-only.
+
+For **Integrated Dynamics on 26.1.2**, install **Integrated Dynamics 1.37.1+**, **Integrated Tunnels 1.13.2**, **Cyclops Core 1.31.5**, and **Common Capabilities 2.11.8** on both client and server. Integrated Terminals and Integrated Crafting are optional. All nine remote upgrades are supported, including Remote Pump fluids. Follow the Omni setup in [Linking](linking).
 
 ## First steps
 

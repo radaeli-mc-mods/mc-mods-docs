@@ -1,5 +1,11 @@
 # Changelog — Create: Copycat Replace!
 
+## [0.4.1] - 2026-11-18
+
+### Alterado
+
+- Ampliada a compatibilidade opcional com Copycats+: versão 3.0.5+ no Fabric 1.20.1 e 3.0.4+ no Forge 1.20.1 e NeoForge 1.21.1.
+
 ## [0.4.0] - 2026-11-07
 
 ### Adicionado

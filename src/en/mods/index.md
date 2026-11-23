@@ -62,7 +62,7 @@ Request products through the Stock Keeper using recipes and ingredient connectio
 
 [Open Create: On Demand documentation](/en/mods/create-on-demand/index.md)
 
-## Sophisticated Backpacks: Digital Storage Expansion
+## Sophisticated Backpacks - Digital Storages Expansion
 
 Connect Sophisticated Backpacks upgrades to AE2, Refined Storage, Tom's Simple Storage, or SCC on NeoForge 1.21.1.
 
@@ -78,7 +78,7 @@ Swap Copycat materials directly or apply, replace, and remove matching connected
 
 - **Minecraft:** 1.20.1 and 1.21.1
 - **Loaders:** Forge and Fabric for 1.20.1, NeoForge for 1.21.1
-- **Version:** 0.3.1
+- **Version:** 0.4.1
 - **Guides:** installation, selection modes, inventory materials, and configuration
 
 [Open Create: Copycat Replace! documentation](/en/mods/copycat-replace/)

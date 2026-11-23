@@ -1,9 +1,9 @@
 ---
-title: "Sophisticated Backpacks: Digital Storage Expansion"
+title: "Sophisticated Backpacks - Digital Storages Expansion"
 description: Vincule upgrades do Sophisticated Backpacks ao AE2, Refined Storage e Tom's Simple Storage.
 ---
 
-# Sophisticated Backpacks: Digital Storage Expansion
+# Sophisticated Backpacks - Digital Storages Expansion
 
 [![CurseForge](https://cf.way2muchnoise.eu/title/1742266.svg)](https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-digital-storage-expansion)
 
@@ -11,9 +11,11 @@ Conecte o Sophisticated Backpacks a uma rede de armazenamento digital existente.
 
 Cada upgrade se vincula a um ponto da rede e segue as regras de alcance e acesso dela. Os upgrades de itens funcionam com as quatro redes onde há suporte; Remote Pump transfere fluidos com AE2 e Refined Storage nos dois loaders e com SCC no NeoForge. Tom's Simple Storage só transfere itens.
 
-**Versão documentada:** 0.6.0
+**Versão documentada:** 0.7.0-beta.2
 
 **Minecraft:** 1.20.1 (Forge), 1.21.1 e 26.1.2 (NeoForge)
+
+No NeoForge 26.1.2, Integrated Dynamics 1.37.1+ com Integrated Tunnels também oferece suporte aos nove upgrades e à transferência de fluidos. Use um Omni-Directional Connector para vinculá-los.
 
 ## Guias para jogadores
 

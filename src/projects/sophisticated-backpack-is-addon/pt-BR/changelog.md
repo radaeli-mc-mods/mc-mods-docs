@@ -7,6 +7,22 @@ description: Histórico de versões de Digital Storage Expansion.
 
 Fonte canônica: [CHANGELOG.md no GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
+## [0.7.0-beta.2] - 2026-11-22
+
+### Adicionado
+
+- Adicionado suporte inicial a Integrated Dynamics para upgrades remotos no NeoForge 26.1.2.
+
+### Corrigido
+
+- Corrigido um problema que impedia o Remote Crafting de concluir algumas receitas.
+
+## [0.7.0-beta.1] - 2026-11-21
+
+### Adicionado
+
+- Adicionado suporte inicial a Integrated Dynamics para os upgrades remotos no NeoForge 1.21.1 e Forge 1.20.1.
+
 ## [0.6.0] - 2026-11-13
 
 ### Adicionado

@@ -67,7 +67,7 @@ export default defineConfig({
               { text: 'Create: Copycat Replace!', link: '/en/mods/copycat-replace/' },
               { text: 'Vertical Trapdoors', link: '/en/mods/vertical-trapdoors/' },
               { text: 'Hotbar Locker', link: '/en/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks: Digital Storage Expansion - 0.6.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0-beta.2', link: '/en/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -125,7 +125,7 @@ export default defineConfig({
             { text: 'For developers', items: [{ text: 'Development setup', link: '/en/mods/fly-by-instruments/technical/development' }] }
           ],
           '/en/mods/copycat-replace/': [
-            { text: 'Create: Copycat Replace! - 0.4.0', items: [
+            { text: 'Create: Copycat Replace! - 0.4.1', items: [
               { text: 'Overview', link: '/en/mods/copycat-replace/' },
               { text: 'Changelog', link: '/en/mods/copycat-replace/changelog' }
             ] },
@@ -169,7 +169,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks: Digital Storage Expansion - 0.6.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0-beta.2', items: [
               { text: 'Overview', link: '/en/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/en/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -182,7 +182,8 @@ export default defineConfig({
               { text: 'Configuration', link: '/en/mods/sophisticated-backpack-is-addon/player/configuration' }
             ] },
             { text: 'For developers', items: [
-              { text: 'Build and artifact checks', link: '/en/mods/sophisticated-backpack-is-addon/technical/development' }
+              { text: 'Build and artifact checks', link: '/en/mods/sophisticated-backpack-is-addon/technical/development' },
+              { text: 'Media kit renderer', link: '/en/mods/sophisticated-backpack-is-addon/technical/media-kit' }
             ] }
           ]
         },
@@ -207,7 +208,7 @@ export default defineConfig({
               { text: 'Create: Copycat Replace!', link: '/pt-BR/mods/copycat-replace/' },
               { text: 'Vertical Trapdoors', link: '/pt-BR/mods/vertical-trapdoors/' },
               { text: 'Hotbar Locker', link: '/pt-BR/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks: Digital Storage Expansion - 0.6.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0-beta.2', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -265,7 +266,7 @@ export default defineConfig({
             { text: 'Para desenvolvedores', items: [{ text: 'Ambiente de desenvolvimento', link: '/pt-BR/mods/fly-by-instruments/technical/development' }] }
           ],
           '/pt-BR/mods/copycat-replace/': [
-            { text: 'Create: Copycat Replace! - 0.4.0', items: [
+            { text: 'Create: Copycat Replace! - 0.4.1', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/copycat-replace/' },
               { text: 'Changelog', link: '/pt-BR/mods/copycat-replace/changelog' }
             ] },
@@ -309,7 +310,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks: Digital Storage Expansion - 0.6.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0-beta.2', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/pt-BR/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -322,7 +323,8 @@ export default defineConfig({
               { text: 'Configurações', link: '/pt-BR/mods/sophisticated-backpack-is-addon/player/configuration' }
             ] },
             { text: 'Para desenvolvedores', items: [
-              { text: 'Build e verificação do artefato', link: '/pt-BR/mods/sophisticated-backpack-is-addon/technical/development' }
+              { text: 'Build e verificação do artefato', link: '/pt-BR/mods/sophisticated-backpack-is-addon/technical/development' },
+              { text: 'Renderizador de media kit', link: '/pt-BR/mods/sophisticated-backpack-is-addon/technical/media-kit' }
             ] }
           ]
         },

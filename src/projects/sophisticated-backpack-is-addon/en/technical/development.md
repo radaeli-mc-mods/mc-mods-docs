@@ -29,9 +29,9 @@ From `targets/26.1.2`, run one isolated profile:
 .\gradlew.bat :neoforge:runRestartVerify -PbackendProfile=all
 ```
 
-Profiles are `none`, `ae2`, `rs`, `toms`, `scc`, and `all`. Core and Backpacks are always loaded; GuideME is included with AE2. Checks validate the actual loaded backend set, run JUnit with the official ephemeral test server, and run GameTests with native blocks, storage networks, installed upgrades, and native menu or tick flows. Empty or incomplete required profiles and unexpected JUnit skips fail the build.
+The ten profiles are listed below. Core and Backpacks are always loaded; GuideME is included with AE2. Checks validate the actual loaded backend set, run JUnit with the official ephemeral test server, and run GameTests with native blocks, storage networks, installed upgrades, and native menu or tick flows. Empty or incomplete required profiles and unexpected JUnit skips fail the build.
 
-JUnit XML and HTML reports are under `neoforge/build/test-results/<profile>` and `neoforge/build/reports/tests/<profile>`. Native integration summaries and logs are under `neoforge/build/reports/integration/<profile>`. CI runs all six profiles separately and uploads reports even on failure.
+JUnit XML and HTML reports are under `neoforge/build/test-results/<profile>` and `neoforge/build/reports/tests/<profile>`. Native integration summaries and logs are under `neoforge/build/reports/integration/<profile>`. CI runs `none`, `integrated`, `full`, and `all` separately, while the root check runs all ten profiles locally and uploads reports even on failure.
 
 The `all` check also starts two separate JVMs against the same test world. The first saves backpacks with known reservations and uncertain deliveries; the second verifies native backend contents, restores known resources once, and keeps uncertain deliveries quarantined. `runRestartVerify` runs both phases. Their native XML reports and logs are in `neoforge/build/reports/restart/<phase>`. Test-only world-preservation hooks are excluded from the production JAR.
 
@@ -57,3 +57,17 @@ Forge additionally inspects the reobfuscated production JAR, its Mixin refmap an
 Relative override paths are resolved from `targets/1.20.1`. The named artifact in `forge/build/devlibs` is not the distribution JAR.
 
 Artifact checks and server automation do not establish GUI appearance or multiplayer behavior. Validate screens, synchronized controls, linked icons and animations, and two players with different permissions in a separate client and dedicated-server session. World migration between Minecraft versions is outside this build contract.
+
+## Integrated Dynamics on NeoForge 26.1.2
+
+The six artifacts in `targets/26.1.2/integrated-dependencies.lock.json` are Cyclops Core 1.31.5, Common Capabilities 2.11.8, Integrated Dynamics 1.37.1, Integrated Tunnels 1.13.2, Integrated Terminals 1.11.1, and Integrated Crafting 1.8.1. `:neoforge:verifyIntegratedDependencies` verifies each SHA-256 before compilation. They are not bundled in the addon.
+
+Profiles are `none`, `dynamics`, `integrated`, `terminals`, `full`, `ae2`, `rs`, `toms`, `scc`, and `all`. `dynamics` omits Tunnels, keeping the adapter absent. `integrated` adds Tunnels; `terminals` adds Terminals; `full` adds Crafting. `all` includes the full Integrated stack and the other four backends. The VS Code task **Digital Storages Expansion: Run NeoForge 26.1.2 Client (Integrated)** uses `all`. Other client profiles use separate run directories.
+
+Native GameTests cover all nine upgrades and the Omni, channels, resource filters, components, long counts, simulation, partial capacity, cached capability guards, and insertion interceptors. JUnit support initializes worlds before the official ephemeral server starts, allowing Cyclops to initialize its saved data. This support and GameTest fixtures are excluded from the production JAR. The artifact gate checks the fifth linked state separately from the animation canvas.
+
+The 26.1.2 addon requires Integrated Dynamics 1.37.1 or newer. The pinned version includes the upstream fix for non-ticking parts after chunk reloads. Omni authorization checks the exact saved position in the native loaded-group registry, including after a server restart.
+
+## Remote crafting input updates
+
+On all three targets, the remote fill bridge invalidates the native crafting input cache before writing each ingredient. The pinned Sophisticated handler recalculates the recipe inside its write method before clearing that cache. Invalidating it first lets an already displayed partial grid produce its native result as soon as the missing ingredient arrives. Manual searches and SINGLE/MAX recipe-viewer transfers use the same bridge, independently of the storage backend. Native result selection, output consumption, and returned containers remain owned by Sophisticated.
