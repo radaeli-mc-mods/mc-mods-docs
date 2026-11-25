@@ -5,7 +5,7 @@ description: Link a remote upgrade to AE2, Refined Storage, or Tom's Simple Stor
 
 # Linking
 
-Each remote upgrade stores its own link to one network endpoint. All nine upgrade types use the same linking method; each type can link to Applied Energistics 2, Refined Storage, or Tom's Simple Storage. On NeoForge 1.21.1 with SCC 1.5.3+, or 26.1.2 with SCC 1.6.5, they can also link to Super Cool Calculator. You do not need a network-specific version of the upgrade.
+Each remote upgrade stores its own link to one network endpoint. All nine upgrade types use the same linking method; each type can link to Applied Energistics 2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels. On NeoForge 1.21.1 with SCC 1.5.3+, or 26.1.2 with SCC 1.6.5, they can also link to Super Cool Calculator. You do not need a network-specific version of the upgrade.
 
 ## Link an upgrade
 
@@ -32,7 +32,9 @@ When you link an upgrade, a short animation plays: the network color runs around
 
 The player must be allowed to interact with the block and access the network. Network availability, wireless range, and permissions remain controlled by the storage mod. The upgrade does not create wireless access or bypass these rules.
 
-## Integrated Dynamics on 26.1.2
+## Integrated Dynamics
+
+Available on Forge 1.20.1 and NeoForge 1.21.1/26.1.2 with Integrated Dynamics and Integrated Tunnels.
 
 1. Connect an **Omni-Directional Connector** to your Integrated network and connect item or fluid interfaces to the storage you want to use.
 2. Hold a remote upgrade and **Shift-right-click the Omni**, or another connected functional part on the same network. Plain cables cannot be linked.
@@ -48,6 +50,6 @@ To unlink while keeping the settings, craft the upgrade by itself in a crafting 
 
 An upgrade can report that its network is unavailable if the backend mod is missing, the endpoint is unloaded or missing, its dimension is unavailable, or access is denied. The stored link is retained when a backend mod is absent.
 
-On 26.1.2, an uncertain Pickup delivery stays saved and pauses automatic retries. Relinking and unlinking remain blocked while that reservation exists.
+If a delivery cannot be confirmed, the upgrade keeps its pending resource record and pauses automatic retries. Relinking and unlinking remain blocked while that record exists.
 
 Integrated Tunnels is required for these transfers. All nine remote upgrades can use the linked network, including Remote Pump for fluids.

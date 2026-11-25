@@ -5,7 +5,7 @@ description: O que cada upgrade de Digital Storage Expansion faz.
 
 # Catálogo de upgrades
 
-O mod adiciona nove upgrades para Sophisticated Backpacks. Cada função tem um único item universal: vincule-o ao AE2, Refined Storage ou Tom's Simple Storage; SCC 1.5.3 ou mais recente também é compatível no NeoForge 1.21.1. Não é preciso obter um item diferente para cada rede.
+O mod adiciona nove upgrades para Sophisticated Backpacks. Cada função tem um único item universal: vincule-o ao AE2, Refined Storage, Tom's Simple Storage ou Integrated Dynamics com Integrated Tunnels nos três targets compatíveis; SCC 1.5.3 ou mais recente também é compatível no NeoForge 1.21.1. Não é preciso obter um item diferente para cada rede.
 
 Os ícones abaixo mostram cada upgrade sem vínculo. Depois de vinculado, a tela do upgrade escurece e o ícone assume a cor da rede; veja [Vínculo](linking#como-fica-um-upgrade-vinculado).
 
@@ -27,3 +27,5 @@ Consulte [Vínculo](linking) para conectar um upgrade. Veja [Filtros e prioridad
 No **NeoForge 26.1.2**, os nove upgrades também funcionam com **SCC 1.6.5**, mantendo a limitação de fluidos sem componentes adicionais no Pump.
 
 Para ver controles manuais, transferências em lote e a opção de visibilidade do cliente, consulte o [guia de Remote Crafting](crafting).
+
+Restock pode buscar várias pilhas do mesmo item em um clique, até o estoque disponível e a capacidade da mochila. Pedidos muito grandes podem atingir um limite por operação; clique novamente para continuar.

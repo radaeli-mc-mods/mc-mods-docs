@@ -5,7 +5,7 @@ description: Vincule um upgrade remoto ao AE2, Refined Storage ou Tom's Simple S
 
 # Vínculo
 
-Cada upgrade remoto guarda seu próprio vínculo com um ponto da rede. Os nove tipos usam o mesmo método: podem se conectar ao Applied Energistics 2, Refined Storage ou Tom's Simple Storage. Com SCC 1.5.3+ no NeoForge 1.21.1 ou SCC 1.6.5 no NeoForge 26.1.2, também podem se conectar ao Super Cool Calculator. Não é preciso obter uma variante do upgrade para cada rede.
+Cada upgrade remoto guarda seu próprio vínculo com um ponto da rede. Os nove tipos usam o mesmo método: podem se conectar ao Applied Energistics 2, Refined Storage, Tom's Simple Storage ou Integrated Dynamics com Integrated Tunnels. Com SCC 1.5.3+ no NeoForge 1.21.1 ou SCC 1.6.5 no NeoForge 26.1.2, também podem se conectar ao Super Cool Calculator. Não é preciso obter uma variante do upgrade para cada rede.
 
 ## Vincular um upgrade
 
@@ -32,7 +32,9 @@ Ao vincular, toca uma animação curta: a cor da rede corre pelo aro a partir da
 
 O jogador precisa ter permissão para interagir com o bloco e acessar a rede. A disponibilidade da rede, o alcance sem fio e as permissões continuam sob controle do mod de armazenamento. O upgrade não cria acesso sem fio nem contorna essas regras.
 
-## Integrated Dynamics no 26.1.2
+## Integrated Dynamics
+
+Disponível no Forge 1.20.1 e NeoForge 1.21.1/26.1.2 com Integrated Dynamics e Integrated Tunnels.
 
 1. Conecte um **Omni-Directional Connector** à rede Integrated e conecte interfaces de itens ou fluidos aos armazenamentos que deseja usar.
 2. Segure um upgrade remoto e dê **Shift + clique direito no Omni**, ou em outra parte funcional conectada à mesma rede. Cabos simples não podem ser vinculados.
@@ -48,6 +50,6 @@ Para desvincular sem perder as configurações, coloque o upgrade sozinho em uma
 
 O upgrade pode indicar que a rede está indisponível se o mod de integração estiver ausente, o ponto estiver descarregado ou não existir, a dimensão estiver indisponível ou o acesso for negado. O vínculo é mantido se o mod da rede estiver ausente.
 
-Na versão 26.1.2, uma entrega de Pickup com resultado incerto permanece salva e pausa as tentativas automáticas. Troca e remoção do vínculo continuam bloqueadas enquanto essa reserva existir.
+Se uma entrega não puder ser confirmada, o upgrade mantém o registro do recurso pendente e pausa as tentativas automáticas. Troca e remoção do vínculo continuam bloqueadas enquanto esse registro existir.
 
 Integrated Tunnels é necessário para essas transferências. Os nove upgrades remotos podem usar a rede vinculada, incluindo Remote Pump para fluidos.

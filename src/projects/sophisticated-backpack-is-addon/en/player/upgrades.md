@@ -5,7 +5,7 @@ description: What each Digital Storage Expansion upgrade does.
 
 # Upgrade catalog
 
-The mod adds nine upgrades for Sophisticated Backpacks. Each is a single universal item for its function: link it to AE2, Refined Storage, or Tom's Simple Storage; SCC 1.5.3 or newer is also supported on NeoForge 1.21.1. No separate item is needed for each network.
+The mod adds nine upgrades for Sophisticated Backpacks. Each is a single universal item for its function: link it to AE2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels on all three supported targets; SCC 1.5.3 or newer is also supported on NeoForge 1.21.1. No separate item is needed for each network.
 
 The icons below show each upgrade unlinked. Once linked, an upgrade's screen darkens and its icon takes the color of its network; see [Linking](linking#how-a-linked-upgrade-looks).
 
@@ -27,3 +27,5 @@ Use [Linking](linking) to connect an upgrade. See [Filters and source priority](
 On **NeoForge 26.1.2**, all nine upgrades also support **SCC 1.6.5**, with the same plain-fluid limitation for Pump.
 
 For manual controls, batch transfers, and the client visibility setting, see the [Remote Crafting guide](crafting).
+
+Restock can retrieve several stacks of the same item in one click, up to available stock and backpack capacity. Very large requests may reach an operation limit; click again to continue.

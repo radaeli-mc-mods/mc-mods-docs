@@ -71,3 +71,9 @@ O addon 26.1.2 exige Integrated Dynamics 1.37.1 ou mais recente. A versão fixad
 ## Atualizações dos ingredientes do crafting remoto
 
 Nos três targets, a ponte de preenchimento remoto invalida o cache nativo da grade antes de escrever cada ingrediente. O handler Sophisticated fixado recalcula a receita dentro do método de escrita antes de limpar esse cache. A invalidação antecipada permite que uma grade parcial já exibida produza seu resultado nativo assim que o ingrediente faltante chega. A busca manual e as transferências SINGLE/MAX do visualizador usam a mesma ponte, independentemente do backend de armazenamento. A seleção do resultado, o consumo da saída e os recipientes devolvidos continuam sob responsabilidade do Sophisticated.
+
+## Perfis Integrated no Forge e NeoForge 1.21.1
+
+A partir de `targets/1.20.1`, execute `./gradlew :forge:check -PbackendProfile=full`; em `targets/1.21.1`, use `:neoforge:check` com a mesma propriedade. Ambos aceitam `none`, `integrated`, `full` e `all`. Os diretórios Forge de teste e servidor são isolados por perfil em `runs/1.20.1/`; os relatórios ficam em `forge/build/reports/integration/<profile>`. Os cenários obrigatórios exercitam falhas de entrega parcial, restauração da custódia, vários lotes de Restock, desserialização Omni, limpeza nativa de posições, fallback de recipientes e consultas direcionadas.
+
+As fixtures Forge contêm uma adaptação exclusiva de teste para o supplier de cliente do Tom’s 1.7.1: o ramo de cliente é ignorado no servidor dedicado de teste antes da validação de referências exclusiva do ambiente de desenvolvimento do Forge. Os JARs de produção e a execução no lado correspondente permanecem inalterados. Essa fixture e as fixtures de redes nativas ficam fora da distribuição.

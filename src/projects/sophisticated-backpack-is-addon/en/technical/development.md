@@ -71,3 +71,9 @@ The 26.1.2 addon requires Integrated Dynamics 1.37.1 or newer. The pinned versio
 ## Remote crafting input updates
 
 On all three targets, the remote fill bridge invalidates the native crafting input cache before writing each ingredient. The pinned Sophisticated handler recalculates the recipe inside its write method before clearing that cache. Invalidating it first lets an already displayed partial grid produce its native result as soon as the missing ingredient arrives. Manual searches and SINGLE/MAX recipe-viewer transfers use the same bridge, independently of the storage backend. Native result selection, output consumption, and returned containers remain owned by Sophisticated.
+
+## Forge and NeoForge 1.21.1 Integrated profiles
+
+From `targets/1.20.1`, run `./gradlew :forge:check -PbackendProfile=full`; from `targets/1.21.1`, use `:neoforge:check` with the same property. Both targets support `none`, `integrated`, `full`, and `all`. Forge test and server directories are isolated by profile under `runs/1.20.1/`; reports are under `forge/build/reports/integration/<profile>`. Required scenarios exercise partial delivery failures, custody restoration, multiple Restock batches, Omni deserialization, native position cleanup, container fallback, and directed queries.
+
+Forge fixtures include a test-only workaround for Tom’s 1.7.1 client supplier: its client branch is skipped on the dedicated test server before Forge’s development-only referent validation. Production jars and matching-side execution are unchanged. This fixture and all native network fixtures are excluded from the distribution.
