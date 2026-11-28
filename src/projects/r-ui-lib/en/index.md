@@ -6,6 +6,8 @@ outline: [2, 3]
 
 # R-Ui Lib
 
+[![CurseForge](https://cf.way2muchnoise.eu/title/1731287.svg)](https://www.curseforge.com/minecraft/mc-mods/r-ui-lib)
+
 R-Ui Lib gives Minecraft mods a shared set of reusable components for building clear, consistent screens. It adds no standalone screens, blocks, or items; players see it through the mods that depend on it.
 
 | Minecraft | Loader | Minimum version |
@@ -13,7 +15,7 @@ R-Ui Lib gives Minecraft mods a shared set of reusable components for building c
 | 1.20.1 | Forge | 47.4.20 |
 | 1.21.1 | NeoForge | 21.1.236 |
 
-**Documentation reflects R-Ui Lib 0.10.0.**
+**Documentation reflects R-Ui Lib 0.11.0.**
 
 ## For players
 

@@ -5,6 +5,21 @@ description: Histórico de versões da R-Ui Lib.
 
 # Changelog da R-Ui Lib
 
+## [0.11.0] - 2026-11-27
+
+### Adicionado
+
+- Adicionado o tema Workshop com molduras em pixels, controles rebaixados, texto nativo do Minecraft e seleção oliva.
+- Adicionadas abas laterais, ícones em pixels reutilizáveis e estado selecionado para botões de ícone.
+- Adicionadas superfícies em relevo, rebaixadas e de título, além de recorte, reticências e quebra de linha para texto formatado.
+- Adicionadas dicas de ajuda para controles desabilitados e foco pelo teclado.
+- Adicionadas páginas de referência Workshop e controles de estilo no playground.
+
+### Corrigido
+
+- Corrigida a perda do foco pelo teclado ao fechar diálogos.
+- Corrigidas notificações ocultas atrás do fundo dos diálogos.
+
 ## [0.10.0] - 2026-11-08
 
 ### Adicionado

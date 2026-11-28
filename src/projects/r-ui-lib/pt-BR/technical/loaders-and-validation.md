@@ -28,4 +28,17 @@ O repositório também documenta builds e clientes de desenvolvimento separados 
 
 Ao alterar componentes, layouts, temas ou exemplos compartilhados, valide os dois loaders. Mantenha o catálogo do playground e seus layouts incluídos alinhados e teste acesso client-side à API em um cliente de desenvolvimento.
 
-O repositório traz comandos de build e verificações de paridade no guia de Forge/NeoForge. Ao relatar a validação, registre os comandos e runtimes utilizados; uma compilação bem-sucedida, por si só, não confirma o comportamento em jogo.
+O repositório traz comandos de build e testes automatizados no guia de Forge/NeoForge. Ao relatar a validação, registre os comandos e runtimes utilizados; uma compilação bem-sucedida, por si só, não confirma o comportamento em jogo.
+
+## Testes de interação em cliente isolado
+
+Execute os clientes sequencialmente no repositório da biblioteca:
+
+~~~powershell
+.\scripts\dev.ps1 -Task :forge:runClient -Validate -WithJei
+.\scripts\dev.ps1 -Task :neoforge:runClient -Validate -WithJei
+~~~
+
+A validação opt-in usa runs/validation de cada loader; a execução comum mantém runs/client. A suíte usa os widgets reais do Minecraft, executa asserções de comportamento, grava results.json em runs/validation/ui-validation e encerra automaticamente. Asserções que falham produzem failure.txt e falham a execução. Não são geradas capturas de tela nem comparações de imagens.
+
+As verificações cobrem entrada, foco, edição de texto, seleção, controles desabilitados, scroll, inventário e JEI, edição de cor, fechamento de modal e retorno do foco, abas laterais e o contrato do tema Workshop. Os testes JVM e os exemplos de API compilados continuam em buildAll. Use o playground para revisão visual manual; a suíte não comprova IME, dispositivos físicos, resource packs de fonte ou cobertura completa do narrador.

@@ -41,3 +41,45 @@ Um slider pode ter um controle ou um intervalo com valores inferior e superior. 
 ## Filtros de itens
 
 `ItemSlot` guarda uma referência de um item e pode ser esvaziado. A integração com JEI é opcional. `InventoryGrid.playerInventory()` exibe o inventário e a hotbar do jogador; a grade também pode exibir outros contêineres. No modo de interação personalizado, o mod consumidor realiza e sincroniza as alterações.
+
+## Tema Workshop
+
+Disponível desde a R-Ui Lib 0.11.0.
+
+`UiTheme.WORKSHOP` oferece molduras em pixels cinza quente, campos rebaixados, seleção oliva, texto nativo do Minecraft em escala 1.0 e mudanças de estado imediatas. Dark e Light preservam seus renderizadores e transições. Passe o tema para uma tela individual para não alterar a aparência global de outros mods.
+
+```java
+import com.radaeli.ruilib.ui.*;
+import net.minecraft.network.chat.Component;
+
+public final class WorkshopExample {
+    public static UiScreen screen() {
+        Column content = new Column(4);
+        content.add(new Panel(new Label(Component.literal("Workshop")))
+                .setSurface(SurfaceVariant.TITLE_PLATE));
+        content.add(new Label(Component.literal("A long title stays inside its row"))
+                .setOverflow(UiText.Overflow.ELLIPSIS, 1));
+        IconButton play = new IconButton(Component.literal("Play"), UiIcons.PLAY, () -> { });
+        play.setSelected(true);
+        content.add(play);
+        Tabs tabs = new Tabs().setPlacement(Tabs.Placement.RIGHT);
+        tabs.addTab(Component.literal("Queue"), UiIcons.PLAY,
+                new Label(Component.literal("Upcoming tracks")));
+        tabs.addTab(Component.literal("Settings"), UiIcons.SETTINGS,
+                new Slider(0, 100, 50, value -> { }));
+        content.add(tabs);
+        return new UiScreen(Component.literal("Example"), new Panel(content), UiTheme.WORKSHOP);
+    }
+}
+```
+`Panel.setSurface` aceita DEFAULT, RAISED, INSET, PLAIN e TITLE_PLATE. O padding inclui a reserva da borda. `Label.setOverflow` aceita VISIBLE, CLIP, ELLIPSIS e WRAP com limite de linhas. A fonte atual do Minecraft mede o texto com seus estilos.
+
+`UiIcon` suporta glyphs e regiões de textura; `UiIcons` fornece símbolos originais em pixels. `IconButton.setIcon`, `setAccessibleName` e `setSelected` atualizam o controle montado; alterar a seleção não executa seu callback. O snapshot do mod deve continuar sendo a fonte do estado. Texturas precisam declarar as dimensões do atlas e uma região válida.
+
+`Tabs.setPlacement` aceita TOP, LEFT e RIGHT; os bounds incluem toda a faixa de abas. Nas laterais, use cima/baixo; no topo, esquerda/direita. Reserve a raiz completa em `jeiGuiBounds()` ao compor uma tela maior. `ScrollView.setSurface(PLAIN)` omite a moldura aninhada.
+
+O desenho das superfícies é delegado a `UiSkin`, com `UiSkinMetrics` e `UiVisualState`. O construtor de dois argumentos `UiTheme(palette, tokens)` continua usando o renderizador original. O record também expõe a skin: confira reflexão/serialização de records ao integrar versões. Controles desabilitados continuam inativos, mas sua explicação pode ser inspecionada.
+
+Use Font e ItemPreview do jogo; não copie um atlas de fonte ou textura de item para reproduzir Workshop. Cores dos itens, amostras de cor e valores matemáticos dos gráficos são preservados.
+
+No diálogo Style, o padding de Panel reserva a moldura e ProgressBar pode ocultar o valor em trilhos finos. As setas de Stepper mostram disponibilidade independente nos limites; canStep(direction) consulta isso sem executar o callback. Nomes de botões alimentam o texto de ajuda; isso não acrescenta integração completa com o narrador Minecraft.

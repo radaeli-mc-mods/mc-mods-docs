@@ -13,6 +13,7 @@ Encontre guias de instalação e uso, detalhes de compatibilidade e referências
 
 Uma biblioteca de interface client-side para mods de Minecraft.
 
+- **Versão:** 0.11.0
 - **Minecraft:** 1.20.1 e 1.21.1
 - **Loaders:** Forge e NeoForge
 - **Guias:** instalação, requisitos, integração, componentes, temas e exemplos

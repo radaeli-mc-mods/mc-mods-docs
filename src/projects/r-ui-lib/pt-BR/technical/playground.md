@@ -24,3 +24,11 @@ Com o JEI instalado, slots compatíveis podem aceitar itens arrastados. O exempl
 Salve um layout nomeado pela barra superior. Os layouts ficam em `config/r_ui_lib/ui-playground/` dentro da pasta do jogo. A janela **Load** lista os exemplos incluídos e os layouts salvos. Callbacks demonstrativos são criados pelo playground e não são gravados no JSON.
 
 Os layouts usam a versão de esquema `1`. Arquivos inválidos são rejeitados com uma mensagem na tela para que o jogo continue aberto.
+
+## Conferir Workshop no playground
+
+Pressione F7 no cliente de desenvolvimento, escolha **Theme → Workshop** e depois **Load → Workshop — Reference composition**. Ative **Preview** para interagir. Os exemplos embutidos funcionam antes de qualquer Save e preservam os layouts do usuário. Confira Basic, Input, Layout, Data, Status e Scroll com o mesmo tema. Há exemplos de inventário picker, Select, ajuda, diálogo e toast.
+
+No modo Edit, selecione um componente e use **Style** para escolher superfície, overflow/limite de linhas, ícone, estado selecionado ou posição das abas, conforme o componente. A toolbar e os campos do inspector incluem widgets nativos do editor Minecraft; o preview do canvas contém os componentes da lib. O seletor altera o tema global da sessão de desenvolvimento; telas com override explícito preservam seu tema.
+
+Style também expõe padding de Panel e a opção de ocultar o valor em trilhos finos de ProgressBar.

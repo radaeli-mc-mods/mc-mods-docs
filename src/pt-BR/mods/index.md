@@ -11,6 +11,7 @@ O catálogo cresce conforme a documentação de cada projeto é revisada e publi
 
 Uma biblioteca de interface client-side para outros mods de Minecraft.
 
+- **Versão:** 0.11.0
 - **Minecraft:** 1.20.1 e 1.21.1
 - **Loaders:** Forge e NeoForge
 - **Para jogadores:** instalação, requisitos e visão geral da biblioteca

@@ -13,6 +13,7 @@ Find installation and gameplay guides, compatibility details, and technical refe
 
 A reusable client-side interface library for Minecraft mods.
 
+- **Version:** 0.11.0
 - **Minecraft:** 1.20.1 and 1.21.1
 - **Loaders:** Forge and NeoForge
 - **Guides:** installation, requirements, integration, components, themes, and examples

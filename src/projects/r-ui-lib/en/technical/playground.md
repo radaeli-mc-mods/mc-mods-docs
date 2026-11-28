@@ -24,3 +24,11 @@ JEI can provide item drag-and-drop for supported item slots when installed. The 
 Save a named layout from the toolbar. Layouts are written to `config/r_ui_lib/ui-playground/` in the game directory. The **Load** picker lists bundled examples and saved layouts. Demonstration callbacks are created by the playground and are not written into layout JSON.
 
 Layouts use schema version `1`. Invalid files are rejected with an on-screen error so the game can remain open.
+
+## Review Workshop in the playground
+
+Press F7 in a development client, choose **Theme → Workshop**, then **Load → Workshop — Reference composition**. Enable **Preview** to use the controls. Built-in layouts work before any Save; user layouts are preserved. Review Basic, Input, Layout, Data, Status and Scroll with the same theme. Inventory picker, Select, help, dialog and toast examples are included.
+
+In Edit mode select a component and use **Style** to choose surface variant, text overflow/line count, icon, selected state or tab placement where applicable. Toolbars and inspector fields include native Minecraft editor widgets; the canvas preview contains the library components. The theme picker changes the global theme of the development session, while screens with explicit overrides keep their own theme.
+
+Style also exposes Panel padding and a value-label switch for thin ProgressBar tracks.

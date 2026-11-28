@@ -6,6 +6,8 @@ outline: [2, 3]
 
 # R-Ui Lib
 
+[![CurseForge](https://cf.way2muchnoise.eu/title/1731287.svg)](https://www.curseforge.com/minecraft/mc-mods/r-ui-lib)
+
 A R-Ui Lib oferece aos mods de Minecraft um conjunto compartilhado de componentes reutilizáveis para criar telas claras e consistentes. Ela não adiciona telas, blocos ou itens próprios; os jogadores a veem por meio dos mods que dependem dela.
 
 | Minecraft | Loader | Versão mínima |
@@ -13,7 +15,7 @@ A R-Ui Lib oferece aos mods de Minecraft um conjunto compartilhado de componente
 | 1.20.1 | Forge | 47.4.20 |
 | 1.21.1 | NeoForge | 21.1.236 |
 
-**Documentação referente à versão 0.10.0 da R-Ui Lib.**
+**Documentação referente à versão 0.11.0 da R-Ui Lib.**
 
 ## Para jogadores
 
