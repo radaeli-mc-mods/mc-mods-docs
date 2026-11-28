@@ -65,8 +65,9 @@ Solicite produtos pelo Stock Keeper usando receitas e conexões de ingredientes 
 
 ## Sophisticated Backpacks - Digital Storages Expansion
 
-Conecte upgrades do Sophisticated Backpacks ao AE2, Refined Storage, Tom's Simple Storage ou SCC no NeoForge 1.21.1.
+Conecte upgrades de mochila ao AE2, Refined Storage, Tom's Simple Storage, Integrated Dynamics ou SCC nas versões compatíveis.
 
+- **Versão:** 0.7.0
 - **Minecraft:** 1.20.1, 1.21.1 e 26.1.2
 - **Loaders:** Forge para 1.20.1; NeoForge para 1.21.1 e 26.1.2
 - **Para jogadores:** vínculo, filtros, Remote Crafting e configurações

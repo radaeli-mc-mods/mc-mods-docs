@@ -9,13 +9,13 @@ description: Vincule upgrades do Sophisticated Backpacks ao AE2, Refined Storage
 
 Conecte o Sophisticated Backpacks a uma rede de armazenamento digital existente. O mod adiciona nove upgrades funcionais, todos com o mesmo sistema de vínculo para Applied Energistics 2, Refined Storage ou Tom's Simple Storage. SCC 1.5.3+ é compatível com NeoForge 1.21.1; use SCC 1.6.5 no NeoForge 26.1.2. Remote Crafting preenche os espaços vazios da bancada com itens da mochila e da rede vinculada para uma receita escolhida. Com JEI instalado, o botão de transferência de receitas também funciona no Forge 1.20.1 e NeoForge 1.21.1/26.1.2. A visibilidade dos controles manuais pode ser automática, sempre exibida ou sempre oculta. O mod não adiciona uma rede própria.
 
-Cada upgrade se vincula a um ponto da rede e segue as regras de alcance e acesso dela. Os upgrades de itens funcionam com as quatro redes onde há suporte; Remote Pump transfere fluidos com AE2 e Refined Storage nos dois loaders e com SCC no NeoForge. Tom's Simple Storage só transfere itens.
+Cada upgrade se vincula a um ponto da rede e segue as regras de alcance e acesso dela. Os upgrades de itens funcionam com as cinco redes onde há suporte; Remote Pump transfere fluidos com AE2, Refined Storage e Integrated Dynamics em todas as versões compatíveis e com SCC no NeoForge. Tom's Simple Storage só transfere itens.
 
-**Versão documentada:** 0.7.0-beta.2
+**Versão documentada:** 0.7.0
 
 **Minecraft:** 1.20.1 (Forge), 1.21.1 e 26.1.2 (NeoForge)
 
-No NeoForge 26.1.2, Integrated Dynamics 1.37.1+ com Integrated Tunnels também oferece suporte aos nove upgrades e à transferência de fluidos. Use um Omni-Directional Connector para vinculá-los.
+No Forge 1.20.1 e NeoForge 1.21.1/26.1.2, Integrated Dynamics com Integrated Tunnels oferece suporte aos nove upgrades e à transferência de fluidos. Use um Omni-Directional Connector para vinculá-los.
 
 ## Guias para jogadores
 

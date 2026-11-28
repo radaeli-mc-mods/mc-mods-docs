@@ -24,9 +24,17 @@ Choose any supported storage mod and its compatible version for your game and lo
 
 For Minecraft **26.1.2**, use Java **25** and the matching versions: **AE2 26.1.13-beta** with **GuideME 26.1.14-beta**, **Refined Storage 3.2.1**, **Tom's Storage 2.10.3**, or **SCC 1.6.5**. The table above lists backend versions for the earlier game versions.
 
-Storage mods are optional dependencies. You can install more than one; each upgrade remains linked to the network you selected for it. All supported networks support item upgrades where available. Remote Pump's fluid transfer works with AE2 and Refined Storage on both loaders, and SCC on NeoForge; Tom's Simple Storage is item-only.
+Storage mods are optional dependencies. You can install more than one; each upgrade remains linked to the network you selected for it. All supported networks support item upgrades where available. Remote Pump's fluid transfer works with AE2 and Refined Storage on both loaders, and SCC on NeoForge; Integrated Dynamics with Integrated Tunnels supports fluids on every supported target. Tom's Simple Storage is item-only.
 
-For **Integrated Dynamics on 26.1.2**, install **Integrated Dynamics 1.37.1+**, **Integrated Tunnels 1.13.2**, **Cyclops Core 1.31.5**, and **Common Capabilities 2.11.8** on both client and server. Integrated Terminals and Integrated Crafting are optional. All nine remote upgrades are supported, including Remote Pump fluids. Follow the Omni setup in [Linking](linking).
+For **Integrated Dynamics**, install the matching versions below on both client and server, alongside Integrated Tunnels. These are the dependency sets used by the current addon branch. Integrated Terminals and Integrated Crafting are optional. All nine remote upgrades are supported, including Remote Pump fluids. Follow the Omni setup in [Linking](linking).
+
+| Minecraft | Integrated Dynamics | Integrated Tunnels | Cyclops Core | Common Capabilities |
+| --- | --- | --- | --- | --- |
+| 1.20.1 | 1.31.4 | 1.9.0 | 1.22.5 | 2.9.11 |
+| 1.21.1 | 1.38.2 | 1.13.0 | 1.30.0 | 2.11.6 |
+| 26.1.2 | 1.37.1 | 1.13.2 | 1.31.5 | 2.11.8 |
+
+On Forge **1.20.1** and NeoForge **1.21.1 / 26.1.2**, craft a Sophisticated backpack with one **Crystalized Menril Chunk** from Integrated Dynamics to apply its cyan backpack appearance. The backpack keeps its contents and upgrades. Dyeing it again removes this appearance. The variant is also available in the creative tab and its recipe is shown in JEI when those mods are installed.
 
 ## First steps
 

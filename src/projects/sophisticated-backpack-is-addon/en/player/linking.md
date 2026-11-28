@@ -23,7 +23,7 @@ Each remote upgrade stores its own link to one network endpoint. All nine upgrad
 The upgrade changes appearance with its link, in slots, in hand, and in the world:
 
 - **Unlinked:** a green screen with the upgrade's icon in its original colors.
-- **Linked:** a dark screen, and the icon takes the color of the network: purple for Applied Energistics 2, blue for Refined Storage, oak brown for Tom's Simple Storage, and gold for Super Cool Calculator.
+- **Linked:** a dark screen, and the icon takes the color of the network: purple for Applied Energistics 2, blue for Refined Storage, oak brown for Tom's Simple Storage, gold for Super Cool Calculator, and Menril cyan for Integrated Dynamics.
 - **Corners:** the four corners always show the supported networks, one each (AE2 top left, SCC top right, Tom's Simple Storage bottom left, Refined Storage bottom right).
 
 When you link an upgrade, a short animation plays: the network color runs around the frame from its corner, sweeps across the screen, and settles. Switching to another network plays the same animation from the previous network's look. Unlinking by crafting returns straight to the green look without animation.

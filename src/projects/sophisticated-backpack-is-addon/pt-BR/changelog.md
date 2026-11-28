@@ -7,6 +7,16 @@ description: Histórico de versões de Digital Storage Expansion.
 
 Fonte canônica: [CHANGELOG.md no GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
+## [0.7.0] - 2026-11-22
+
+### Alterado
+
+- Aprimorado o suporte a Integrated Dynamics para upgrades remotos em todos os loaders.
+
+### Adicionado
+
+- Adicionada a variante de mochila Integrated Dynamics que faltava no 1.20.1 e 26.2.1.
+
 ## [0.7.0-beta.2] - 2026-11-22
 
 ### Adicionado

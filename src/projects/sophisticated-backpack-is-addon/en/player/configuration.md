@@ -14,6 +14,10 @@ Digital Storage Expansion provides a client configuration file on Forge 1.20.1 a
 - **Who it affects:** the client where the file is stored; it does not change server settings.
 - **Purpose:** controls whether Remote Crafting’s manual recipe selector and **Fetch ingredients** button are shown.
 
+The loader creates this file when client configuration loads. Close and restart the client after manual edits. The in-game visibility toggle saves and applies its choice immediately. Invalid enum values use the default `AUTO`.
+
+Forge 1.20.1 / NeoForge 1.21.1 / NeoForge 26.1.2:
+
 ```toml
 [crafting]
 	#Controls when the recipe selector and Fetch ingredients button are shown.

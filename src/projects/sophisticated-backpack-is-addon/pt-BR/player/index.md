@@ -26,7 +26,15 @@ Para Minecraft **26.1.2**, use Java **25** e as versões correspondentes: **AE2 
 
 Os mods de armazenamento são dependências opcionais. Você pode instalar mais de um; cada upgrade continua vinculado à rede escolhida. As redes compatíveis oferecem upgrades de itens onde há suporte. Remote Pump transfere fluidos com AE2 e Refined Storage nos dois loaders e com SCC no NeoForge; Tom's Simple Storage só transfere itens.
 
-Para **Integrated Dynamics no 26.1.2**, instale **Integrated Dynamics 1.37.1+**, **Integrated Tunnels 1.13.2**, **Cyclops Core 1.31.5** e **Common Capabilities 2.11.8** no cliente e no servidor. Integrated Terminals e Integrated Crafting são opcionais. Os nove upgrades remotos são compatíveis, incluindo fluidos do Remote Pump. Siga a configuração do Omni em [Vínculo](linking).
+Para **Integrated Dynamics**, instale as versões correspondentes abaixo no cliente e no servidor, junto com Integrated Tunnels. São os conjuntos de dependências usados pela branch atual do addon. Integrated Terminals e Integrated Crafting são opcionais. Os nove upgrades remotos são compatíveis, incluindo fluidos no Remote Pump. Siga a configuração do Omni em [Vínculo](linking).
+
+| Minecraft | Integrated Dynamics | Integrated Tunnels | Cyclops Core | Common Capabilities |
+| --- | --- | --- | --- | --- |
+| 1.20.1 | 1.31.4 | 1.9.0 | 1.22.5 | 2.9.11 |
+| 1.21.1 | 1.38.2 | 1.13.0 | 1.30.0 | 2.11.6 |
+| 26.1.2 | 1.37.1 | 1.13.2 | 1.31.5 | 2.11.8 |
+
+No Forge **1.20.1** e no NeoForge **1.21.1 / 26.1.2**, combine uma mochila Sophisticated com um **Crystalized Menril Chunk** (menril cristalizado) do Integrated Dynamics na grade de crafting para aplicar o visual ciano. A mochila mantém seu conteúdo e upgrades. Tingir a mochila novamente remove esse visual. A variante também aparece na aba criativa e sua receita é exibida no JEI quando esses mods estão instalados.
 
 ## Primeiros passos
 

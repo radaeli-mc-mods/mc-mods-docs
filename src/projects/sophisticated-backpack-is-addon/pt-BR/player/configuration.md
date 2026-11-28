@@ -14,6 +14,10 @@ Digital Storage Expansion oferece um arquivo de configuração do cliente no For
 - **Quem é afetado:** o cliente onde o arquivo está salvo; as configurações do servidor não mudam.
 - **Finalidade:** controla se o seletor manual de receitas do Remote Crafting e o botão **Buscar ingredientes** aparecem.
 
+O loader cria o arquivo ao carregar as configurações do cliente. Feche e reinicie o cliente após edições manuais. O botão de visibilidade na interface salva e aplica sua escolha imediatamente. Valores de enum inválidos usam o padrão `AUTO`.
+
+Forge 1.20.1 / NeoForge 1.21.1 / NeoForge 26.1.2:
+
 ```toml
 [crafting]
 	#Controls when the recipe selector and Fetch ingredients button are shown.
