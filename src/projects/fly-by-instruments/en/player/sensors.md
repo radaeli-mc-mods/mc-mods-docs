@@ -30,7 +30,7 @@ The scanner reports the closest detected obstacle. Normal mapping is strongest n
 
 The Advanced scanner has independent `front`, `left`, and `right` channels. Its **Aperture** can be set from 30° to 180° in 5° steps and starts at 90°. The screen shows a Front, Left and Right section, each with its own distance range and optional Create Redstone Link frequencies. Side channels activate only above a 50° aperture; below that their section shows "Needs aperture above 50°". Like the Basic scanner, it has a **Looks at** setting.
 
-Each channel uses the same proximity scale as the Basic scanner: normal mapping gives 15 at or nearer than the lower bound, 0 at or beyond the upper bound, and a scaled value between them. **Inverted** swaps those signals independently for Front, Left, and Right. Defaults are 4–32 blocks per channel. The Advanced scanner routes each channel to the matching forward, left, or right horizontal face when using block-face output.
+Each channel uses the same proximity scale as the Basic scanner: normal mapping gives 15 at or nearer than the lower bound, 0 at or beyond the upper bound, and a scaled value between them. **Inverted** swaps those signals independently for Front, Left, and Right. Defaults are 4–32 blocks per channel. With block-face output, the Advanced scanner sends the `front` channel through its rear face, opposite the lens; `left` and `right` use the corresponding side faces.
 
 All supported apertures work with the [GPWS](avionics-computer#low-flight-and-terrain-ahead), including 35°. A narrower view reduces the area observed without indicating INOP. The GPWS filters ground below the projected flight path; the scanner’s own distance readings and redstone outputs still include that ground.
 

@@ -30,7 +30,7 @@ O scanner considera o obstáculo detectado mais próximo. No mapeamento normal, 
 
 O Advanced possui canais independentes `front`, `left` e `right`. Sua **Abertura** pode ser ajustada entre 30° e 180°, de 5 em 5°, e começa em 90°. A tela mostra uma seção Frente, Esquerda e Direita, cada uma com a própria faixa de distância e frequências opcionais de Redstone Link do Create. Os canais laterais só são ativados acima de 50° de abertura; abaixo disso a seção deles mostra "Exige abertura acima de 50°". Como o scanner Basic, ele tem a opção **Olha para**.
 
-Cada canal usa a mesma escala de proximidade do scanner Basic: no mapeamento normal, 15 no limite inferior ou mais perto, 0 no limite superior ou mais longe e intensidade escalada entre os dois. **Invertido** troca os sinais de forma independente para Frente, Esquerda e Direita. O padrão é de 4–32 blocos por canal. Com saída pelas faces, o Advanced direciona cada canal à face horizontal correspondente: frente, esquerda ou direita.
+Cada canal usa a mesma escala de proximidade do scanner Basic: no mapeamento normal, 15 no limite inferior ou mais perto, 0 no limite superior ou mais longe e intensidade escalada entre os dois. **Invertido** troca os sinais de forma independente para Frente, Esquerda e Direita. O padrão é de 4–32 blocos por canal. Com saída pelas faces, o Advanced envia o canal `front` pela face traseira, oposta à lente; `left` e `right` usam as faces laterais correspondentes.
 
 Todas as aberturas aceitas funcionam com o [GPWS](avionics-computer#voo-baixo-e-terreno-a-frente), inclusive 35°. Um campo menor reduz a área observada sem indicar INOP. O GPWS filtra o chão abaixo da trajetória projetada; as distâncias e saídas de redstone do próprio scanner continuam incluindo esse chão.
 

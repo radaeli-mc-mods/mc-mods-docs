@@ -5,6 +5,16 @@ description: "Histórico de versões de Aeronautics: Fly by Instruments."
 
 # Changelog de Aeronautics: Fly by Instruments
 
+## [0.4.3] - 2026-11-15
+
+### Alterado
+
+- Adicionada a opção de inverter o sinal de redstone dos sensores.
+
+### Corrigido
+
+- Corrigida a saída de redstone do Advanced Terrain Scanner, que usava a face frontal em vez da traseira.
+
 ## [0.4.2] - 2026-11-14
 
 ### Adicionado

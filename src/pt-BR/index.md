@@ -26,7 +26,7 @@ Sensores aviônicos, instrumentos de atitude e interfaces CC:Tweaked para Create
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Versão:** 0.4.2
+- **Versão:** 0.4.3
 - **Guias:** sensores, instrumentos de atitude, aviônicos, cabeamento, tutoriais Ponder, configurações e Computer Craft
 
 [Abrir a documentação de Aeronautics: Fly by Instruments](/pt-BR/mods/fly-by-instruments/)

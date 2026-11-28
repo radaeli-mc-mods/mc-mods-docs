@@ -5,6 +5,16 @@ description: "Release history for Aeronautics: Fly by Instruments."
 
 # Aeronautics: Fly by Instruments changelog
 
+## [0.4.3] - 2026-11-15
+
+### Changed
+
+- Added the option to invert Sensors Redstone signal.
+
+### Fixed
+
+- Fixed Advanced Terrain Scanner outputting Redstone thorough front face instead of back.
+
 ## [0.4.2] - 2026-11-14
 
 ### Added
