@@ -11,7 +11,8 @@
       "slug": "better-radio",
       "name": "Better Radio",
       "kind": "mod",
-      "status": "planned"
+      "status": "planned",
+      "documentedVersion": "0.3.0"
     },
     {
       "slug": "cc-aeroworks",

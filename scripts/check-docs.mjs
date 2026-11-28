@@ -299,6 +299,26 @@ for (const locale of locales) {
 }
 if (new Set(roadweaverConfigBlocks).size > 1) failures.push('RoadWeaver translated configuration defaults differ')
 
+// Better Radio: required translations and identical configuration defaults.
+const radioBlocks = []
+for (const locale of locales) {
+  for (const page of ['index.md', 'changelog.md', 'player/index.md', 'player/configuration.md']) {
+    const path = join(sourceRoot, 'projects', 'better-radio', locale, page)
+    if (!existsSync(path)) failures.push('Missing Better Radio page: ' + relative(root, path))
+  }
+  const path = join(sourceRoot, 'projects', 'better-radio', locale, 'player/configuration.md')
+  if (existsSync(path)) {
+    const body = readFileSync(path, 'utf8')
+    const blocks = [...body.matchAll(/```json\n([\s\S]*?)\n```/g)].map(match => JSON.parse(match[1]))
+    radioBlocks.push(JSON.stringify(blocks))
+    if (blocks.length !== 1 || blocks[0].version !== 1 || blocks[0].playlistFrequency !== 'NON_STOP') failures.push('Invalid Better Radio defaults: ' + locale)
+    for (const key of ['showNowPlaying','playlist[].id','playlist[].biomeIds','playlist[].sourceIds','pausedTrack', ...Object.keys(blocks[0] ?? {})]) {
+      if (!body.includes('| ' + key + ' |')) failures.push('Missing Better Radio configuration key: ' + locale + ' ' + key)
+    }
+  }
+}
+if (new Set(radioBlocks).size > 1) failures.push('Better Radio translated defaults differ')
+
 if (failures.length) {
   console.error(failures.map((failure) => `- ${failure}`).join('\n'))
   process.exitCode = 1

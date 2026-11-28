@@ -60,6 +60,7 @@ export default defineConfig({
             text: 'Mods',
             items: [
               { text: 'Project catalog', link: '/en/mods/' },
+              { text: 'Better Radio', link: '/en/mods/better-radio/' },
               { text: 'R-Ui Lib', link: '/en/mods/r-ui-lib/' },
               { text: 'Aeronautics: Fly by Instruments', link: '/en/mods/fly-by-instruments/' },
               { text: 'Create: On Demand', link: '/en/mods/create-on-demand/' },
@@ -72,6 +73,16 @@ export default defineConfig({
           }
         ],
         sidebar: {
+          '/en/mods/better-radio/': [
+            { text: 'Better Radio - 0.3.0', items: [
+              { text: 'Overview', link: '/en/mods/better-radio/' },
+              { text: 'Changelog', link: '/en/mods/better-radio/changelog' }
+            ] },
+            { text: 'For players', items: [
+              { text: 'Install and use', link: '/en/mods/better-radio/player/' },
+              { text: 'Configuration', link: '/en/mods/better-radio/player/configuration' }
+            ] }
+          ],
           '/en/mods/vertical-trapdoors/': [
             { text: 'Vertical Trapdoors - 0.1.2', items: [
               { text: 'Overview', link: '/en/mods/vertical-trapdoors/' },
@@ -201,6 +212,7 @@ export default defineConfig({
             text: 'Mods',
             items: [
               { text: 'Catálogo de projetos', link: '/pt-BR/mods/' },
+              { text: 'Better Radio', link: '/pt-BR/mods/better-radio/' },
               { text: 'R-Ui Lib', link: '/pt-BR/mods/r-ui-lib/' },
               { text: 'Aeronautics: Fly by Instruments', link: '/pt-BR/mods/fly-by-instruments/' },
               { text: 'Create: On Demand', link: '/pt-BR/mods/create-on-demand/' },
@@ -213,6 +225,16 @@ export default defineConfig({
           }
         ],
         sidebar: {
+          '/pt-BR/mods/better-radio/': [
+            { text: 'Better Radio - 0.3.0', items: [
+              { text: 'Visão geral', link: '/pt-BR/mods/better-radio/' },
+              { text: 'Changelog', link: '/pt-BR/mods/better-radio/changelog' }
+            ] },
+            { text: 'Para jogadores', items: [
+              { text: 'Instalação e uso', link: '/pt-BR/mods/better-radio/player/' },
+              { text: 'Configurações', link: '/pt-BR/mods/better-radio/player/configuration' }
+            ] }
+          ],
           '/pt-BR/mods/vertical-trapdoors/': [
             { text: 'Vertical Trapdoors - 0.1.2', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/vertical-trapdoors/' },

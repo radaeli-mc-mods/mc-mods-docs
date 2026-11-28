@@ -103,3 +103,11 @@ Estradas entre estruturas com terreno do Tectonic 3.0.28.
 - **Versão:** 2.4.1-1.21.1
 
 [Abrir documentação do fork](/pt-BR/mods/roadweaver-tectonic3/)
+
+## Better Radio
+
+Player pessoal para músicas ambientes e discos.
+
+Minecraft 1.20.1 (Forge) · 1.21.1 (NeoForge) · 0.3.0 · R-Ui Lib 0.11.0+
+
+[Better Radio](/pt-BR/mods/better-radio/)
