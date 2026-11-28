@@ -84,7 +84,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/vertical-trapdoors/': [
-            { text: 'Vertical Trapdoors - 0.1.2', items: [
+            { text: 'Vertical Trapdoors - 0.1.3', items: [
               { text: 'Overview', link: '/en/mods/vertical-trapdoors/' },
               { text: 'Changelog', link: '/en/mods/vertical-trapdoors/changelog' }
             ] },
@@ -236,7 +236,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/vertical-trapdoors/': [
-            { text: 'Vertical Trapdoors - 0.1.2', items: [
+            { text: 'Vertical Trapdoors - 0.1.3', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/vertical-trapdoors/' },
               { text: 'Changelog', link: '/pt-BR/mods/vertical-trapdoors/changelog' }
             ] },

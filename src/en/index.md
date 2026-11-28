@@ -92,7 +92,7 @@ Place trapdoors upright against walls and choose which way they open.
 - **Minecraft 1.20.1** · Forge and Fabric
 - **Minecraft 1.21.1** · NeoForge and Fabric
 - **Minecraft 26.1.2, 26.2, and 26.3** · NeoForge and Fabric
-- **Documented version** · 0.1.2
+- **Documented version** · 0.1.3
 
 [Open Vertical Trapdoors documentation](/en/mods/vertical-trapdoors/)
 

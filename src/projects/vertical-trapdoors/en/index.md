@@ -8,7 +8,7 @@ title: Vertical Trapdoors
 
 Place trapdoors upright against walls and choose which way they open. You can also use trapdoors added by other mods.
 
-**Documented version** 0.1.2
+**Documented version** 0.1.3
 
 | Minecraft | Loaders |
 | --- | --- |

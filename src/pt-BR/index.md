@@ -92,7 +92,7 @@ Coloque alçapões na vertical junto a paredes e escolha para que lado eles abre
 - **Minecraft 1.20.1** · Forge e Fabric
 - **Minecraft 1.21.1** · NeoForge e Fabric
 - **Minecraft 26.1.2, 26.2 e 26.3** · NeoForge e Fabric
-- **Versão documentada** · 0.1.2
+- **Versão documentada** · 0.1.3
 
 [Abrir a documentação do Vertical Trapdoors](/pt-BR/mods/vertical-trapdoors/)
 

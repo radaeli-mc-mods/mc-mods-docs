@@ -6,6 +6,18 @@ title: Vertical Trapdoors changelog
 
 [Abrir o changelog original](https://github.com/radaeli-mc-mods/mc-vertical-trapdoors/blob/main/CHANGELOG.md)
 
+## [0.1.3] - 2026-11-10
+
+### Adicionado
+
+- Adicionado suporte a Forge e Fabric no Minecraft 1.20.1.
+- Adicionado suporte a Fabric e NeoForge no Minecraft 26.2.
+- Adicionado suporte a Fabric e NeoForge no Minecraft 26.3.
+
+### Corrigido
+
+- Corrigida a renderização de alçapões com dados de modelo personalizados no Forge 1.20.1.
+
 ## [0.1.2] - 2026-11-11
 
 ### Adicionado
