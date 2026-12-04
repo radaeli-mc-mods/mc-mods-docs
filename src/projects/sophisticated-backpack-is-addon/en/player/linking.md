@@ -5,7 +5,7 @@ description: Link a remote upgrade to AE2, Refined Storage, or Tom's Simple Stor
 
 # Linking
 
-Each remote upgrade stores its own link to one network endpoint. All nine upgrade types use the same linking method; each type can link to Applied Energistics 2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels. On NeoForge 1.21.1 with SCC 1.5.3+, or 26.1.2 with SCC 1.6.5, they can also link to Super Cool Calculator. You do not need a network-specific version of the upgrade.
+Each remote upgrade stores its own link to one network endpoint. All eleven upgrade types use the same linking method; each type can link to Applied Energistics 2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels. On NeoForge 1.21.1 with SCC 1.5.3+, or 26.1.2 with SCC 1.6.5, they can also link to Super Cool Calculator. You do not need a network-specific version of the upgrade.
 
 ## Link an upgrade
 
@@ -52,4 +52,4 @@ An upgrade can report that its network is unavailable if the backend mod is miss
 
 If a delivery cannot be confirmed, the upgrade keeps its pending resource record and pauses automatic retries. Relinking and unlinking remain blocked while that record exists.
 
-Integrated Tunnels is required for these transfers. All nine remote upgrades can use the linked network, including Remote Pump for fluids.
+Integrated Tunnels is required for these transfers. All eleven remote upgrades can use the linked network, including Remote Pump for fluids.

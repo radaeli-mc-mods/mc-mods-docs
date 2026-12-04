@@ -26,4 +26,4 @@ Upgrades that can use both the backpack and its linked network provide a priorit
 
 For example, Remote Refill set to Backpack first takes the requested item from the backpack when possible, then fetches any remaining amount from the network. Remote Pickup set to Linked network first routes a collected item into the network when possible, then falls back to the backpack. Filters still apply whichever source or destination is tried.
 
-Priority is available on Pickup, Magnet, Refill, Feeding, Alchemy, and Pump. Deposit always moves items from the backpack to the network, and Restock always moves items from the network to the backpack, so those two have a fixed direction instead.
+Priority is available on Pickup, Magnet, Refill, Feeding, Alchemy, Pump, XP Pump, and Auto-Smelting. Deposit always moves items from the backpack to the network, and Restock always moves items from the network to the backpack, so those two have a fixed direction instead.

@@ -7,6 +7,18 @@ description: Histórico de versões de Digital Storage Expansion.
 
 Fonte canônica: [CHANGELOG.md no GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
+## [Não lançado]
+
+### Adicionado
+
+- Adicionado o Remote Auto-Smelting Upgrade: funde itens da mochila usando combustível da mochila ou da rede vinculada e envia os produtos para um dos dois.
+
+## [0.8.0] - 2026-12-02
+
+### Adicionado
+
+- Adicionado o XP Pump Upgrade: armazena e recupera XP do jogador como fluido usando a rede vinculada ou o tanque da mochila e repara itens com Remendo.
+
 ## [0.7.0] - 2026-11-22
 
 ### Alterado

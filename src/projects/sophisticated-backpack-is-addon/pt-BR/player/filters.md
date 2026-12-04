@@ -26,4 +26,4 @@ Upgrades que podem usar tanto a mochila quanto a rede vinculada oferecem um cont
 
 Por exemplo, Remote Refill em Backpack first retira primeiro da mochila o item solicitado, se disponível, e busca na rede a quantidade restante. Remote Pickup em Linked network first envia o item coletado à rede primeiro, se possível, e usa a mochila como alternativa. Os filtros continuam valendo para cada origem ou destino consultado.
 
-A prioridade está disponível em Pickup, Magnet, Refill, Feeding, Alchemy e Pump. Deposit sempre envia itens da mochila à rede e Restock sempre traz itens da rede para a mochila; esses dois têm direção fixa.
+A prioridade está disponível em Pickup, Magnet, Refill, Feeding, Alchemy, Pump, XP Pump e Auto-Smelting. Deposit sempre envia itens da mochila à rede e Restock sempre traz itens da rede para a mochila; esses dois têm direção fixa.

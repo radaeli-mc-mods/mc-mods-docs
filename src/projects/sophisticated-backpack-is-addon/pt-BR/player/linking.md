@@ -5,7 +5,7 @@ description: Vincule um upgrade remoto ao AE2, Refined Storage ou Tom's Simple S
 
 # Vínculo
 
-Cada upgrade remoto guarda seu próprio vínculo com um ponto da rede. Os nove tipos usam o mesmo método: podem se conectar ao Applied Energistics 2, Refined Storage, Tom's Simple Storage ou Integrated Dynamics com Integrated Tunnels. Com SCC 1.5.3+ no NeoForge 1.21.1 ou SCC 1.6.5 no NeoForge 26.1.2, também podem se conectar ao Super Cool Calculator. Não é preciso obter uma variante do upgrade para cada rede.
+Cada upgrade remoto guarda seu próprio vínculo com um ponto da rede. Os onze tipos usam o mesmo método: podem se conectar ao Applied Energistics 2, Refined Storage, Tom's Simple Storage ou Integrated Dynamics com Integrated Tunnels. Com SCC 1.5.3+ no NeoForge 1.21.1 ou SCC 1.6.5 no NeoForge 26.1.2, também podem se conectar ao Super Cool Calculator. Não é preciso obter uma variante do upgrade para cada rede.
 
 ## Vincular um upgrade
 
@@ -52,4 +52,4 @@ O upgrade pode indicar que a rede está indisponível se o mod de integração e
 
 Se uma entrega não puder ser confirmada, o upgrade mantém o registro do recurso pendente e pausa as tentativas automáticas. Troca e remoção do vínculo continuam bloqueadas enquanto esse registro existir.
 
-Integrated Tunnels é necessário para essas transferências. Os nove upgrades remotos podem usar a rede vinculada, incluindo Remote Pump para fluidos.
+Integrated Tunnels é necessário para essas transferências. Os onze upgrades remotos podem usar a rede vinculada, incluindo Remote Pump para fluidos.

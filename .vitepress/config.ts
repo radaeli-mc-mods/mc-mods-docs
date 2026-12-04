@@ -69,7 +69,7 @@ export default defineConfig({
               { text: 'Create: Copycat Replace!', link: '/en/mods/copycat-replace/' },
               { text: 'Vertical Trapdoors', link: '/en/mods/vertical-trapdoors/' },
               { text: 'Hotbar Locker', link: '/en/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -191,7 +191,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', items: [
               { text: 'Overview', link: '/en/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/en/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -232,7 +232,7 @@ export default defineConfig({
               { text: 'Create: Copycat Replace!', link: '/pt-BR/mods/copycat-replace/' },
               { text: 'Vertical Trapdoors', link: '/pt-BR/mods/vertical-trapdoors/' },
               { text: 'Hotbar Locker', link: '/pt-BR/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -354,7 +354,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.7.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/pt-BR/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
