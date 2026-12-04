@@ -25,7 +25,7 @@ Sensores aviônicos, instrumentos de atitude e interfaces CC:Tweaked para Create
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Versão:** 0.4.3
+- **Versão:** 0.5.0-beta.1
 - **Para jogadores:** sensores, instrumentos de atitude, Avionics Computer e GPWS, Modular Table, Avionics Wire, tutoriais Ponder, configurações e Computer Craft
 
 [Abrir a documentação de Aeronautics: Fly by Instruments](/pt-BR/mods/fly-by-instruments/index.md)
@@ -51,6 +51,17 @@ Altere a curva de pressão do ar do Sable ao vivo, por dimensão, sem reiniciar 
 - **Para desenvolvedores:** a API da curva de pressão
 
 [Abrir a documentação de Create: Aeronautics Easy Pressure Curve](/pt-BR/mods/create-aeronautics-easy-pressure-curve/index.md)
+
+## Create: More Gyroscopes
+
+Giroscópios autonivelantes em quatro formatos para construções do Create Aeronautics.
+
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Versão:** 0.1.0
+- **Para jogadores:** formatos de giroscópio, controle por redstone e configurações
+
+[Abrir a documentação de Create: More Gyroscopes](/pt-BR/mods/create-more-gyroscopes/index.md)
 
 ## Create: On Demand
 

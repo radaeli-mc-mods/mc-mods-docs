@@ -26,7 +26,7 @@ Avionics sensors, attitude instruments and CC:Tweaked interfaces for Create Aero
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Version:** 0.4.3
+- **Version:** 0.5.0-beta.1
 - **Guides:** sensors, attitude instruments, avionics, wiring, Ponder tutorials, configuration, and Computer Craft
 
 [Open Aeronautics: Fly by Instruments documentation](/en/mods/fly-by-instruments/)
@@ -51,6 +51,17 @@ Change the Sable air pressure curve live, per dimension, without a reboot or a f
 - **Guides:** the `/pressurecurve` command, configuration, and the developer API
 
 [Open Create: Aeronautics Easy Pressure Curve documentation](/en/mods/create-aeronautics-easy-pressure-curve/)
+
+### Create: More Gyroscopes
+
+Self-leveling gyroscopes in four shapes for Create Aeronautics builds.
+
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Version:** 0.1.0
+- **Guides:** gyroscope shapes, redstone control, and configuration
+
+[Open Create: More Gyroscopes documentation](/en/mods/create-more-gyroscopes/)
 
 ### Create: On Demand
 

@@ -59,6 +59,13 @@
       "status": "planned"
     },
     {
+      "slug": "create-more-gyroscopes",
+      "name": "Create: More Gyroscopes",
+      "kind": "mod",
+      "status": "planned",
+      "documentedVersion": "0.1.0"
+    },
+    {
       "slug": "create-on-demand",
       "name": "Create: On Demand",
       "kind": "mod",
@@ -88,7 +95,7 @@
       "name": "Aeronautics: Fly by Instruments",
       "kind": "mod",
       "status": "planned",
-      "documentedVersion": "0.4.3"
+      "documentedVersion": "0.5.0-beta.1"
     },
     {
       "slug": "hotbar-locker",

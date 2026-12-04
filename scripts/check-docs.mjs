@@ -143,6 +143,13 @@ for (const locale of locales) {
   }
 }
 
+for (const locale of locales) {
+  for (const page of ['index.md', 'player/index.md', 'player/gyroscopes.md', 'player/configuration.md']) {
+    const path = join(sourceRoot, 'projects', 'create-more-gyroscopes', locale, page)
+    if (!existsSync(path)) failures.push(`Missing ${locale} Create: More Gyroscopes page: ${relative(root, path)}`)
+  }
+}
+
 const config = readFileSync(join(root, '.vitepress', 'config.ts'), 'utf8')
 if (!config.includes("source.match(/^projects\\/([^/]+)\\/(en|pt-BR)\\/(.+)$/)")) {
   failures.push('VitePress project rewrite does not match projects/<slug>/<locale>/... source paths.')
@@ -175,6 +182,12 @@ for (const locale of locales) {
     if (!existsSync(join(sourceRoot, 'projects', 'vertical-trapdoors', locale, sourcePage))) {
       failures.push(`Missing ${locale} Vertical Trapdoors page ${sourcePage}.`)
     }
+  }
+}
+
+for (const locale of locales) {
+  for (const page of ['', 'player/', 'player/gyroscopes', 'player/configuration']) {
+    if (!config.includes(`'/${locale}/mods/create-more-gyroscopes/${page}'`)) failures.push(`Missing ${locale} Create: More Gyroscopes navigation for ${page}.`)
   }
 }
 
@@ -298,6 +311,7 @@ for (const locale of locales) {
   }
 }
 if (new Set(roadweaverConfigBlocks).size > 1) failures.push('RoadWeaver translated configuration defaults differ')
+
 
 // Better Radio: required translations and identical configuration defaults.
 const radioBlocks = []

@@ -6,7 +6,7 @@ title: Modular Table
 
 ![Uma Modular Table com um módulo FMS, uma lâmpada vermelha acesa, uma lâmpada âmbar e um buzzer](../../assets/modular-table.png)
 
-A Modular Table (no jogo em português, Base da Mesa Modular) é o painel do cockpit. É uma placa fina de latão e madeira com um grid de 3 × 3 células. Nas células você instala **módulos**: lâmpadas de alerta, um buzzer e o Flight Management System (FMS). As lâmpadas e o buzzer mostram os alertas do [Avionics Computer](avionics-computer).
+A Modular Table (no jogo em português, Base da Mesa Modular) é o painel do cockpit. É uma placa fina de latão e madeira com um grid de 3 × 3 células. Nas células você instala **módulos**: lâmpadas de alerta, um buzzer, controles de cockpit e o Flight Management System (FMS). As lâmpadas e o buzzer mostram os alertas do [Avionics Computer](avionics-computer).
 
 ## Colocar mesas
 
@@ -27,16 +27,20 @@ Monte uma mesa **diretamente em qualquer face de um Avionics Computer**, em cima
 | Módulo | Tamanho | O que faz |
 | --- | --- | --- |
 | **Lamp Module (1×1)** | 1 célula | Luz de alerta, vermelha ou âmbar |
-| **Lamp Module (2×1)** | 2 células | Luz de alerta longa. Role o scroll mirando na mesa para deixá-la em pé (1×2) |
+| **Lamp Module (2×1)** | 2 células | Luz de alerta longa. Gire antes de montar para deixá-la em pé (1×2) |
 | **Buzzer Module (1×1)** | 1 célula | Apita nos alertas, a partir da posição do módulo no mundo |
+| **Módulo de Chave (1×1)** | 1 célula | [Controle de cockpit](#controles-de-cockpit) de duas posições |
+| **Módulo de Botão (1×1)** | 1 célula | [Controle de cockpit](#controles-de-cockpit) de pulso |
+| **Dial Knob (1×1)** | 1 célula | [Controle de cockpit](#controles-de-cockpit) de várias posições |
 | **FMS (2×3)** | 2 × 3 células | Flight Management System: waypoints e bússola de proa |
 | **Attitude Indicator** | 2 × 2 células | Horizonte artificial alimentado pela Attitude Reference Unit |
 
 ### Instalar e remover
 
-1. Segure um módulo na mão principal e mire na mesa. O grid mostra o espaço do módulo: verde se cabe, vermelho se colide ou passa da borda.
-2. Clique com o botão direito para instalar. No sobrevivência gasta um item; no criativo ele fica.
-3. Clique com o botão direito num módulo instalado usando a **Wrench** do Create para removê-lo. O item volta para o inventário, ou cai se ele estiver cheio.
+1. Segure um módulo na mão principal e mire na mesa. O grid mostra o espaço do módulo e uma prévia translúcida dele: verde se cabe, vermelho se colide ou passa da borda.
+2. Role o scroll para girar o módulo um quarto de volta. Todo módulo pode ser girado, então o FMS também pode ficar deitado. A rotação é lembrada por jogador e tipo de módulo.
+3. Clique com o botão direito para instalar. No sobrevivência gasta um item; no criativo ele fica.
+4. Clique com o botão direito num módulo instalado usando a **Wrench** do Create para removê-lo. O item volta para o inventário, ou cai se ele estiver cheio.
 
 Quebrar a mesa derruba os módulos dela. Agache e clique com a Wrench na mesa para recolhê-la pela ação do próprio Create.
 
@@ -50,10 +54,15 @@ Cada lâmpada ou buzzer escolhe **o que indica**, numa lista curta, como os anun
 | Atenção GPWS (padrão) | Qualquer função está em Atenção ou Alerta | Âmbar |
 | GPWS INOP | O computador está INOP, ou nenhum computador responde numa rede completa | Âmbar |
 | Função específica | Uma função: Terrain ahead, Pull up, Sink rate, Don't sink, Too low ou Bank angle | Âmbar, vermelho em Alerta |
+| Redstone Link (só lâmpadas) | O sinal recebido na frequência própria da lâmpada atinge a força mínima | Vermelho ou âmbar, à sua escolha |
+
+Em **Redstone Link**, defina na configuração da lâmpada os dois slots de frequência, o **sinal mínimo** (1–15, padrão 1) e a cor da lente (padrão âmbar). A lâmpada fica apagada até haver uma frequência.
 
 O buzzer toca em **Atenção GPWS** (padrão, todo alerta) ou em **Alerta GPWS** (só os vermelhos), no volume que você escolher. O bip é rápido em Alerta e lento em Atenção. A 100% dá para ouvir a até 16 blocos; volumes menores alcançam menos.
 
-| Com a mão principal vazia | Resultado |
+Módulos instalados respondem com qualquer item na mão principal, e o item segurado não é usado. A Wrench mantém as próprias ações. Abrir o painel por uma célula vazia exige a mão principal vazia.
+
+| Ação | Resultado |
 | --- | --- |
 | Clique direito numa lâmpada apagada ou num buzzer em silêncio | Abre a configuração do módulo. As mudanças aplicam na hora |
 | Clique direito numa lâmpada acesa ou num buzzer tocando | Reconhece o alerta e silencia os buzzers do painel, como um Master Warning. Um alerta novo ou pior volta a tocar |
@@ -64,6 +73,22 @@ Com a **Wrench** do Create, role o scroll sobre uma lâmpada para alternar entre
 
 A mesa também emite um pouco de luz de bloco a partir da lâmpada acesa mais forte (opção do servidor `lampLightLevel`, padrão 5, `0` desliga).
 
+## Controles de cockpit
+
+![Chave, botão e seletor de cockpit](../../assets/controls.png)
+
+Clique com o botão direito num controle para usá-lo. **Agachar + clique direito** abre a configuração. Os modos de Redstone Link usam dois slots de frequência e não enviam nada até haver uma frequência. O modo **Entrada Lua** aparece nas três telas de configuração, mas ainda não faz nada.
+
+| Controle | Clique direito | Modos (o primeiro é o padrão) |
+| --- | --- | --- |
+| **Chave** | Alterna entre ligada e desligada | **Redstone Link**: envia força 15 enquanto ligada; **Invertido** envia enquanto desligada. **Inibir GPWS**: enquanto ligada, inibe todas as funções do GPWS ou a que você escolher |
+| **Botão** | Pressiona | **Silenciar painel**; **Autoteste GPWS** (testa o painel se não achar um computador); **FMS próximo waypoint**; **FMS limpar destino**; **Pulso Redstone Link**: força 15 por 5–40 ticks, de 5 em 5 (padrão 10) |
+| **Dial Knob** | Avança uma posição e volta a zero depois da última | **Redstone Link**: 2–15 passos (padrão 15), convertidos num sinal de 0–15. **Sensibilidade GPWS**: baixa, normal ou alta |
+
+Também dá para rolar o scroll sobre um Dial Knob instalado para subir ou descer uma posição, desde que você não esteja segurando um módulo. O scroll para nas pontas.
+
+Os modos de GPWS agem num [Avionics Computer](avionics-computer) alcançado pela rede aviônica do painel. Os botões de FMS usam primeiro um FMS do mesmo painel; senão, um da mesma rede.
+
 ## Flight Management System
 
 ![O módulo FMS](../../assets/fms-module.png)
@@ -71,11 +96,12 @@ A mesa também emite um pouco de luz de bloco a partir da lâmpada acesa mais fo
 Clique com o botão direito em qualquer célula do FMS para abri-lo. Tudo fica num só painel e cada clique vale na hora.
 
 - **Destino:** o topo do painel mostra **Direto para** o waypoint ativo, com distância, rumo e posição. Um waypoint em outra dimensão mostra "Outra dimensão" no lugar da distância. Sem destino, o painel avisa e a tela do FMS na mesa fica escura.
+- **Referência:** escolhe como o rumo é lido. **Norte** (padrão) vai de 000 a 359° no sentido horário a partir do norte, de onde você está. **Aeronave** é a curva à esquerda ou à direita a partir do nariz, como `030° E` ou `030° D`, com 000° em frente. A linha **Nariz** mostra de onde vem o nariz: uma [Attitude Reference Unit](attitude-instruments) utilizável na rede de cabos da mesa e na mesma aeronave; senão, a forma como o FMS foi montado. A escolha fica salva no módulo e não muda os canais de dados nem as leituras em Lua.
 - **Waypoints:** a lista mostra cada waypoint com sua distância. Clique num deles para voar direto até ele; clique de novo no ativo para limpar o destino. Clique com o botão direito num waypoint para editá-lo. A lista rola a partir de sete waypoints.
 - **Novo waypoint:** abre o editor já preenchido com a sua posição e com o nome pronto para digitar. **Usar minha posição** preenche de novo onde você está. As coordenadas são blocos inteiros; decimais arredondam para baixo. Waypoints novos usam a dimensão atual. Para apagar um waypoint, abra-o e clique em **Excluir** e depois em **Confirmar exclusão**.
 - **Limpar destino** remove o waypoint ativo.
 
-Com um destino definido, a tela do FMS na mesa mostra uma bússola que gira com a proa da aeronave e marca o waypoint.
+Com um destino definido, a tela do FMS na mesa mostra uma bússola que gira com o nariz da aeronave e marca o waypoint.
 
 ### Bússola FMS
 

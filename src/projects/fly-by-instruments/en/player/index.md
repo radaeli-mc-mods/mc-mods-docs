@@ -36,6 +36,9 @@ All blocks are in the **Aeronautics: Fly by Instruments** creative tab. Only the
 | Lamp Module (1×1) | A redstone lamp, brass sheets, an electron tube and a precision mechanism |
 | Lamp Module (2×1) | Two Lamp Modules (1×1), shapeless |
 | Buzzer Module (1×1) | A note block, iron sheets, electron tubes, a block of industrial iron and a precision mechanism |
+| Toggle Switch Module (1×1) | A lever, iron sheets, an electron tube and a block of industrial iron |
+| Pushbutton Module (1×1) | A polished blackstone button, iron sheets, an electron tube and a block of industrial iron |
+| Dial Knob (1×1) | A brass sheet, iron sheets, a precision mechanism and a block of industrial iron |
 | FMS | A compass, brass and iron sheets, electron tubes, a precision mechanism and a button |
 | FMS Compass | A compass, brass sheets, an electron tube, precision mechanisms and iron nuggets |
 | Avionics Wire (×8) | Dried kelp wrapped in brass sheets |

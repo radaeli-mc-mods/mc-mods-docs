@@ -63,6 +63,7 @@ export default defineConfig({
               { text: 'Better Radio', link: '/en/mods/better-radio/' },
               { text: 'R-Ui Lib', link: '/en/mods/r-ui-lib/' },
               { text: 'Aeronautics: Fly by Instruments', link: '/en/mods/fly-by-instruments/' },
+              { text: 'Create: More Gyroscopes', link: '/en/mods/create-more-gyroscopes/' },
               { text: 'Create: On Demand', link: '/en/mods/create-on-demand/' },
               { text: 'Create: Aeronautics Easy Pressure Curve', link: '/en/mods/create-aeronautics-easy-pressure-curve/' },
               { text: 'Create: Copycat Replace!', link: '/en/mods/copycat-replace/' },
@@ -118,7 +119,7 @@ export default defineConfig({
             },
           ],
           '/en/mods/fly-by-instruments/': [
-            { text: 'Aeronautics: Fly by Instruments - 0.4.3', items: [
+            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.1', items: [
               { text: 'Overview', link: '/en/mods/fly-by-instruments/' },
               { text: 'Changelog', link: '/en/mods/fly-by-instruments/changelog' }
             ] },
@@ -169,6 +170,16 @@ export default defineConfig({
               { text: 'Developer API', link: '/en/mods/create-aeronautics-easy-pressure-curve/technical/api' }
             ] }
           ],
+          '/en/mods/create-more-gyroscopes/': [
+            { text: 'Create: More Gyroscopes - 0.1.0', items: [
+              { text: 'Overview', link: '/en/mods/create-more-gyroscopes/' }
+            ] },
+            { text: 'For players', items: [
+              { text: 'Install and use', link: '/en/mods/create-more-gyroscopes/player/' },
+              { text: 'Gyroscopes', link: '/en/mods/create-more-gyroscopes/player/gyroscopes' },
+              { text: 'Configuration', link: '/en/mods/create-more-gyroscopes/player/configuration' }
+            ] }
+          ],
           '/en/mods/create-on-demand/': [
             { text: 'Create: On Demand - 0.1.1', items: [
               { text: 'Overview', link: '/en/mods/create-on-demand/' },
@@ -215,6 +226,7 @@ export default defineConfig({
               { text: 'Better Radio', link: '/pt-BR/mods/better-radio/' },
               { text: 'R-Ui Lib', link: '/pt-BR/mods/r-ui-lib/' },
               { text: 'Aeronautics: Fly by Instruments', link: '/pt-BR/mods/fly-by-instruments/' },
+              { text: 'Create: More Gyroscopes', link: '/pt-BR/mods/create-more-gyroscopes/' },
               { text: 'Create: On Demand', link: '/pt-BR/mods/create-on-demand/' },
               { text: 'Create: Aeronautics Easy Pressure Curve', link: '/pt-BR/mods/create-aeronautics-easy-pressure-curve/' },
               { text: 'Create: Copycat Replace!', link: '/pt-BR/mods/copycat-replace/' },
@@ -270,7 +282,7 @@ export default defineConfig({
             },
           ],
           '/pt-BR/mods/fly-by-instruments/': [
-            { text: 'Aeronautics: Fly by Instruments - 0.4.3', items: [
+            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.1', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/fly-by-instruments/' },
               { text: 'Changelog', link: '/pt-BR/mods/fly-by-instruments/changelog' }
             ] },
@@ -319,6 +331,16 @@ export default defineConfig({
             ] },
             { text: 'Para desenvolvedores', items: [
               { text: 'API para desenvolvedores', link: '/pt-BR/mods/create-aeronautics-easy-pressure-curve/technical/api' }
+            ] }
+          ],
+          '/pt-BR/mods/create-more-gyroscopes/': [
+            { text: 'Create: More Gyroscopes - 0.1.0', items: [
+              { text: 'Visão geral', link: '/pt-BR/mods/create-more-gyroscopes/' }
+            ] },
+            { text: 'Para jogadores', items: [
+              { text: 'Instalação e uso', link: '/pt-BR/mods/create-more-gyroscopes/player/' },
+              { text: 'Giroscópios', link: '/pt-BR/mods/create-more-gyroscopes/player/gyroscopes' },
+              { text: 'Configurações', link: '/pt-BR/mods/create-more-gyroscopes/player/configuration' }
             ] }
           ],
           '/pt-BR/mods/create-on-demand/': [

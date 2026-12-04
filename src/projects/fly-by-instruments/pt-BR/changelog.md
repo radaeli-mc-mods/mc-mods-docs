@@ -5,6 +5,27 @@ description: "Histórico de versões de Aeronautics: Fly by Instruments."
 
 # Changelog de Aeronautics: Fly by Instruments
 
+## [0.5.0-beta.1] - 2026-12-04
+
+### Adicionado
+
+- Adicionado o módulo fabricável **Toggle Switch** para Modular Tables, que pode enviar um sinal de Redstone Link, opcionalmente invertido, ou inibir funções do GPWS.
+- Adicionado o módulo fabricável **Pushbutton** para Modular Tables, que pode silenciar o painel, rodar o autoteste do GPWS, selecionar o próximo waypoint do FMS, limpar o destino do FMS ou enviar um pulso de Redstone Link com duração ajustável.
+- Adicionado o módulo fabricável **Dial Knob** para Modular Tables, um controle por posições que pode enviar um sinal analógico de Redstone Link ou definir a sensibilidade do GPWS.
+- Adicionada a indicação Redstone Link para as lâmpadas da mesa, com frequência própria, força mínima do sinal e lente vermelha ou âmbar.
+- Adicionada ao **FMS** a opção de mostrar o rumo do waypoint como uma curva à esquerda ou à direita a partir do nariz da aeronave, em vez de a partir do norte. O nariz, também usado pela bússola do FMS, vem de uma **Attitude Reference Unit** conectada ou da forma como o FMS foi montado.
+
+### Alterado
+
+- Todos os módulos de mesa agora podem ser girados antes da montagem, rolando o scroll com o módulo na mão e mirando numa mesa, então o **FMS** também pode ficar deitado.
+- O destaque de posicionamento agora inclui uma prévia translúcida do módulo, verde quando cabe e vermelha quando não cabe.
+- Os módulos instalados agora respondem com qualquer item na mão principal, sem usar o item segurado. A Wrench continua removendo módulos.
+- As telas de configuração têm mais espaço em volta das seções, e telas mais altas que a janela agora encolhem ou rolam para caber.
+
+### Corrigido
+
+- Corrigido o compartilhamento de dados de **Modular Tables** unidas com a rede aviônica, que exigia um fio em cada mesa.
+
 ## [0.4.3] - 2026-11-15
 
 ### Alterado

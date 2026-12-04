@@ -36,6 +36,9 @@ Todos os blocos estão na aba criativa **Aeronautics: Fly by Instruments**. Some
 | Módulo de Lâmpada (1×1) | Uma lâmpada de redstone, chapas de latão, uma válvula eletrônica e um mecanismo de precisão |
 | Módulo de Lâmpada (2×1) | Dois Módulos de Lâmpada (1×1), sem forma |
 | Módulo de Buzzer (1×1) | Um bloco musical, chapas de ferro, válvulas eletrônicas, um bloco de ferro industrial e um mecanismo de precisão |
+| Módulo de Chave (1×1) | Uma alavanca, chapas de ferro, uma válvula eletrônica e um bloco de ferro industrial |
+| Módulo de Botão (1×1) | Um botão de blackstone polida, chapas de ferro, uma válvula eletrônica e um bloco de ferro industrial |
+| Dial Knob (1×1) | Uma chapa de latão, chapas de ferro, um mecanismo de precisão e um bloco de ferro industrial |
 | FMS | Uma bússola, chapas de latão e de ferro, válvulas eletrônicas, um mecanismo de precisão e um botão |
 | Bússola FMS | Uma bússola, chapas de latão, uma válvula eletrônica, mecanismos de precisão e pepitas de ferro |
 | Fio Aviônico (×8) | Alga seca envolta em chapas de latão |

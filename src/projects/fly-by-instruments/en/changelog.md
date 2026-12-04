@@ -5,6 +5,27 @@ description: "Release history for Aeronautics: Fly by Instruments."
 
 # Aeronautics: Fly by Instruments changelog
 
+## [0.5.0-beta.1] - 2026-12-04
+
+### Added
+
+- Added the craftable **Toggle Switch** module for Modular Tables, which can send a Redstone Link signal, optionally inverted, or inhibit GPWS functions.
+- Added the craftable **Pushbutton** module for Modular Tables, which can silence the panel, run the GPWS self-test, select the next FMS waypoint, clear the FMS destination or send a Redstone Link pulse of adjustable length.
+- Added the craftable **Dial Knob** module for Modular Tables, a stepped control that can send an analog Redstone Link signal or set the GPWS sensitivity.
+- Added a Redstone Link indication for table lamps, with its own frequency, minimum signal strength and red or amber lens.
+- Added an **FMS** option to show the waypoint bearing as a left or right turn from the airship's nose instead of from north. The nose, also used by the FMS compass, comes from a connected **Attitude Reference Unit**, or from the way the FMS is mounted.
+
+### Changed
+
+- Every table module can now be turned before it is mounted by scrolling while holding it and aiming at a table, so the **FMS** can also lie sideways.
+- The placement highlight now includes a translucent preview of the module, tinted green when it fits and red when it does not.
+- Installed table modules now respond with any item in the main hand, without using the held item. The Wrench still removes modules.
+- Configuration screens have more room around their sections, and screens taller than the window now shrink or scroll to fit.
+
+### Fixed
+
+- Fixed joined **Modular Tables** not sharing their data with the avionics network unless each table was wired.
+
 ## [0.4.3] - 2026-11-15
 
 ### Changed
