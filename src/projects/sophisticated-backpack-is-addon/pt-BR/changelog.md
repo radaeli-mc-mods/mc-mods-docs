@@ -7,6 +7,12 @@ description: Histórico de versões de Digital Storage Expansion.
 
 Fonte canônica: [CHANGELOG.md no GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
+## [0.10.0] - 2026-12-09
+
+### Adicionado
+
+- Adicionado o Remote Terminal Upgrade - Navegue pelos itens da rede vinculada a partir da mochila e mova-os com Shift+clique configurável.
+
 ## [0.9.0] - 2026-12-04
 
 ### Adicionado

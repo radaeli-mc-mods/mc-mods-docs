@@ -71,7 +71,7 @@ export default defineConfig({
               { text: 'Vertical Trapdoors', link: '/en/mods/vertical-trapdoors/' },
               { text: 'Grates and Crates', link: '/en/mods/copycat-grate/' },
               { text: 'Hotbar Locker', link: '/en/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -219,7 +219,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', items: [
               { text: 'Overview', link: '/en/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/en/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -229,6 +229,7 @@ export default defineConfig({
               { text: 'Filters and source priority', link: '/en/mods/sophisticated-backpack-is-addon/player/filters' },
               { text: 'Upgrade catalog', link: '/en/mods/sophisticated-backpack-is-addon/player/upgrades' },
               { text: 'Remote Crafting', link: '/en/mods/sophisticated-backpack-is-addon/player/crafting' },
+              { text: 'Remote Terminal', link: '/en/mods/sophisticated-backpack-is-addon/player/terminal' },
               { text: 'Configuration', link: '/en/mods/sophisticated-backpack-is-addon/player/configuration' }
             ] },
             { text: 'For developers', items: [
@@ -262,7 +263,7 @@ export default defineConfig({
               { text: 'Vertical Trapdoors', link: '/pt-BR/mods/vertical-trapdoors/' },
               { text: 'Grates and Crates', link: '/pt-BR/mods/copycat-grate/' },
               { text: 'Hotbar Locker', link: '/pt-BR/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -410,7 +411,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/pt-BR/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -420,6 +421,7 @@ export default defineConfig({
               { text: 'Filtros e prioridade de origem', link: '/pt-BR/mods/sophisticated-backpack-is-addon/player/filters' },
               { text: 'Catálogo de upgrades', link: '/pt-BR/mods/sophisticated-backpack-is-addon/player/upgrades' },
               { text: 'Remote Crafting', link: '/pt-BR/mods/sophisticated-backpack-is-addon/player/crafting' },
+              { text: 'Remote Terminal', link: '/pt-BR/mods/sophisticated-backpack-is-addon/player/terminal' },
               { text: 'Configurações', link: '/pt-BR/mods/sophisticated-backpack-is-addon/player/configuration' }
             ] },
             { text: 'Para desenvolvedores', items: [

@@ -5,7 +5,7 @@ description: What each Digital Storage Expansion upgrade does.
 
 # Upgrade catalog
 
-The mod adds eleven upgrades for Sophisticated Backpacks. Each is a single universal item for its function: link it to AE2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels on all three supported targets; SCC 1.5.3 or newer is also supported on NeoForge 1.21.1. No separate item is needed for each network.
+The mod adds twelve upgrades for Sophisticated Backpacks. Each is a single universal item for its function: link it to AE2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels on all three supported targets; SCC 1.5.3 or newer is also supported on NeoForge 1.21.1. No separate item is needed for each network.
 
 The icons below show each upgrade unlinked. Once linked, an upgrade's screen darkens and its icon takes the color of its network; see [Linking](linking#how-a-linked-upgrade-looks).
 
@@ -22,6 +22,7 @@ The icons below show each upgrade unlinked. Once linked, an upgrade's screen dar
 | <img src="https://raw.githubusercontent.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/main/docs/gallery/upgrades/remote_xp_pump_upgrade.png" alt="Remote XP Pump" width="32"> | **Remote XP Pump** | Store and retrieve player XP as fluid using the linked network or backpack tank, and repair Mending items. Tom's Simple Storage does not support fluid transfers. |
 | <img src="https://raw.githubusercontent.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/main/docs/gallery/upgrades/remote_auto_smelting_upgrade.png" alt="Remote Auto-Smelting" width="32"> | **Remote Auto-Smelting** | Smelt items from the backpack, fetch fuel from the backpack or network, and send the results to either one. |
 | <img src="https://raw.githubusercontent.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/main/docs/gallery/upgrades/remote_crafting_upgrade.png" alt="Remote Crafting" width="32"> | **Remote Crafting** | Choose a recipe in the backpack and fill its empty crafting slots with ingredients from the backpack and linked network. Ingredients already in the grid stay in place. |
+| | **Remote Terminal** | Browse and search the linked network from a backpack tab, take or insert items, and choose where Shift + click sends stacks. See the [guide](terminal). |
 
 ## Remote Auto-Smelting
 
@@ -39,7 +40,7 @@ Empty containers, such as the bucket left by a lava bucket, return to the networ
 With JEI installed on Forge 1.20.1 or NeoForge 1.21.1/26.1.2, Remote Crafting can fill its grid from the backpack, player inventory, and linked network. Hold Shift while using the recipe transfer button to fill as many recipe batches as available items allow. When `Refill crafting grid` is enabled, crafting also retrieves a consumed ingredient from the linked network after local sources run out.
 
 Use [Linking](linking) to connect an upgrade. See [Filters and source priority](filters) for allow/block filters, stored-item matching, and Backpack first versus Linked network first.
-On **NeoForge 26.1.2**, all eleven upgrades also support **SCC 1.6.5**, with the same plain-fluid limitation for Pump.
+On **NeoForge 26.1.2**, all twelve upgrades also support **SCC 1.6.5**, with the same plain-fluid limitation for Pump.
 
 For manual controls, batch transfers, and the client visibility setting, see the [Remote Crafting guide](crafting).
 

@@ -90,7 +90,7 @@ Solicite produtos pelo Stock Keeper usando receitas e conexões de ingredientes 
 
 Conecte upgrades de mochila ao AE2, Refined Storage, Tom's Simple Storage, Integrated Dynamics ou SCC nas versões compatíveis.
 
-- **Versão:** 0.9.0
+- **Versão:** 0.10.0
 - **Minecraft:** 1.20.1, 1.21.1 e 26.1.2
 - **Loaders:** Forge para 1.20.1; NeoForge para 1.21.1 e 26.1.2
 - **Guias:** vínculo, filtros, Remote Crafting e configurações

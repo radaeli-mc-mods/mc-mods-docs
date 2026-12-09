@@ -7,6 +7,12 @@ description: Release history for Digital Storage Expansion.
 
 Canonical source: [CHANGELOG.md on GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
+## [0.10.0] - 2026-12-09
+
+### Added
+
+- Added the Remote Terminal Upgrade - Browse the linked network's items from the backpack and move them with configurable Shift+click.
+
 ## [0.9.0] - 2026-12-04
 
 ### Added
