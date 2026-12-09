@@ -83,6 +83,16 @@ Axes follow the ship's block grid.
 
 No signal keeps full correction. Strength 15 releases that gyroscope's whole share; values in between release part of it. On a mixed ship each gyroscope's share is proportional to its units and speed. A **Mini Gyroscope** ignores the side it is mounted on. The strips on the base plate light up with the signal.
 
+## Configuration screen
+
+Right-click a gyroscope with an empty hand to open its screen.
+
+- **Status**: **Stability**, **Fleet capacity**, **Power** and **Standard units** for this gyroscope.
+- **Enabled**: **On** or **Off**. When off, this gyroscope contributes no authority to the ship.
+- **X strength** and **Z strength**: the maximum stiffness on each axis.
+
+Neighbouring redstone still applies: if its signal gives a lower cap, the redstone wins, and the screen shows **Redstone cap active** with the X and Z values. If a [Gyro Controller](gyro-controller) governs the ship, its stiffness overrides these values and the screen says **Ship Gyro Controller overrides stiffness**.
+
 ## Goggle readings
 
 | Reading | Meaning |
@@ -97,6 +107,6 @@ No signal keeps full correction. Strength 15 releases that gyroscope's whole sha
 ## Limits and troubleshooting
 
 - Gyroscopes act only on assembled ships. In the world they just spin.
-- They do not hold a heading or a chosen tilt angle.
+- On their own they do not hold a heading or a chosen tilt angle. Add a [Gyro Controller](gyro-controller) for that.
 - If the ship reacts weakly, check that every gyroscope is powered and compare the installed and needed units.
 - Do not use these and Aeroworks gyroscopes on the same ship: each mod controls the ship on its own.

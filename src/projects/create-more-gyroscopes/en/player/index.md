@@ -11,6 +11,7 @@ description: Requirements, installation and a first stabilized build.
 - Create 6.0.10 or newer
 - Create Aeronautics 1.3 or newer
 - Sable 2.0.5 or newer, below 2.1
+- R-Ui Lib on the client (needed for the Gyro Controller and gyroscope screens)
 
 ## Installation
 

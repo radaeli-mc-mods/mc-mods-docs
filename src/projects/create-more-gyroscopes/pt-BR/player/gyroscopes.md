@@ -83,6 +83,16 @@ Os eixos seguem a grade de blocos da nave.
 
 Sem sinal, a correção é total. Intensidade 15 libera toda a parcela daquele giroscópio; valores intermediários liberam parte dela. Em uma nave mista, a parcela de cada giroscópio é proporcional às suas unidades e à velocidade. O **Mini Giroscópio** ignora o lado em que está montado. As faixas da base acendem com o sinal.
 
+## Tela de configuração
+
+Clique com o botão direito em um giroscópio com a mão vazia para abrir a tela dele.
+
+- **Estado**: **Estabilidade**, **Capacidade da frota**, **Potência** e **Unidades padrão** deste giroscópio.
+- **Ativado**: **Ligado** ou **Desligado**. Quando desligado, este giroscópio não contribui com força.
+- **Força X** e **Força Z**: a rigidez máxima de cada eixo.
+
+A redstone vizinha continua valendo: se o sinal dá um limite menor, a redstone prevalece, e a tela mostra **Redstone ativa** com os valores de X e Z. Se um [Controlador de Giroscópios](gyro-controller) governa a nave, a rigidez dele sobrescreve estes valores e a tela diz **Controlador da nave sobrescreve rigidez**.
+
 ## Leituras dos óculos
 
 | Leitura | Significado |
@@ -97,6 +107,6 @@ Sem sinal, a correção é total. Intensidade 15 libera toda a parcela daquele g
 ## Limites e solução de problemas
 
 - Os giroscópios só agem em naves montadas. No mundo eles apenas giram.
-- Eles não mantêm um rumo nem um ângulo de inclinação escolhido.
+- Sozinhos, eles não mantêm um rumo nem um ângulo de inclinação escolhido. Adicione um [Controlador de Giroscópios](gyro-controller) para isso.
 - Se a nave reage pouco, confira se todos estão alimentados e compare as unidades instaladas e necessárias.
 - Não use estes e os giroscópios do Aeroworks na mesma nave: cada mod controla a nave por conta própria.

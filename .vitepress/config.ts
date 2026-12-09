@@ -204,6 +204,7 @@ export default defineConfig({
             { text: 'For players', items: [
               { text: 'Install and use', link: '/en/mods/create-more-gyroscopes/player/' },
               { text: 'Gyroscopes', link: '/en/mods/create-more-gyroscopes/player/gyroscopes' },
+              { text: 'Gyro Controller', link: '/en/mods/create-more-gyroscopes/player/gyro-controller' },
               { text: 'Configuration', link: '/en/mods/create-more-gyroscopes/player/configuration' }
             ] }
           ],
@@ -394,6 +395,7 @@ export default defineConfig({
             { text: 'Para jogadores', items: [
               { text: 'Instalação e uso', link: '/pt-BR/mods/create-more-gyroscopes/player/' },
               { text: 'Giroscópios', link: '/pt-BR/mods/create-more-gyroscopes/player/gyroscopes' },
+              { text: 'Controlador de Giroscópios', link: '/pt-BR/mods/create-more-gyroscopes/player/gyro-controller' },
               { text: 'Configurações', link: '/pt-BR/mods/create-more-gyroscopes/player/configuration' }
             ] }
           ],

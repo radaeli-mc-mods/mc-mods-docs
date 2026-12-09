@@ -21,6 +21,7 @@ Install the mod on both the client and the server.
 
 - [Install and use](player/): requirements and a first stabilized build.
 - [Gyroscopes](player/gyroscopes): shapes, placement, recipes, redstone control and goggles.
+- [Gyro Controller](player/gyro-controller): target tilt, yaw behavior and response for a whole ship.
 - [Configuration](player/configuration): strength, stress and control settings.
 - [Changelog](changelog): release notes.
 

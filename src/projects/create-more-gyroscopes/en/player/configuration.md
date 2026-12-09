@@ -82,6 +82,8 @@ In multiplayer, the server's file decides how ships are stabilized. This file is
 		stressMultiplier = 0.25
 ```
 
+The [Gyro Controller](gyro-controller) cannot exceed these limits: its **Omega** is capped by `gyroscope.omegaTarget` and its **Damping** by `gyroscope.dampingRatio`. Presets scale within those caps.
+
 ## Options
 
 Ranges include both ends. NeoForge corrects missing or out-of-range values when it loads the file. The standard gyroscope is the unit of measure, so it has no multipliers.

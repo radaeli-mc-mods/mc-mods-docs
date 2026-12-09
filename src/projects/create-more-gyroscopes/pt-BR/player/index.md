@@ -11,6 +11,7 @@ description: Requisitos, instalação e uma primeira construção estabilizada.
 - Create 6.0.10 ou mais recente
 - Create Aeronautics 1.3 ou mais recente
 - Sable 2.0.5 ou mais recente, abaixo de 2.1
+- R-Ui Lib no cliente (necessário para as telas do Controlador e dos giroscópios)
 
 ## Instalação
 

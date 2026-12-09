@@ -82,6 +82,8 @@ No multiplayer, o arquivo do servidor define como as naves são estabilizadas. E
 		stressMultiplier = 0.25
 ```
 
+O [Controlador de Giroscópios](gyro-controller) não passa destes limites: o **Omega** dele é limitado por `gyroscope.omegaTarget` e o **Amortecimento** por `gyroscope.dampingRatio`. Os presets ficam dentro desses tetos.
+
 ## Opções
 
 Os intervalos incluem as duas pontas. O NeoForge corrige valores ausentes ou fora do intervalo ao carregar o arquivo. O giroscópio padrão é a unidade de medida, por isso não tem multiplicadores.

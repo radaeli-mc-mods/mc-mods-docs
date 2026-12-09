@@ -21,6 +21,7 @@ Instale o mod no cliente e no servidor.
 
 - [Instalação e uso](player/): requisitos e uma primeira construção estabilizada.
 - [Giroscópios](player/gyroscopes): formatos, posicionamento, receitas, controle por redstone e óculos.
+- [Controlador de Giroscópios](player/gyro-controller): inclinação alvo, yaw e resposta de uma nave inteira.
 - [Configurações](player/configuration): força, stress e ajustes do controle.
 - [Changelog](changelog): notas de versão.
 
