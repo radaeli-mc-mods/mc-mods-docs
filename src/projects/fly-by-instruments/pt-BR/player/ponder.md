@@ -26,6 +26,11 @@ Passe o mouse sobre um item compatível no inventário e segure a tecla **Ponder
 | Definindo o referencial da aeronave | Attitude Reference Unit |
 | Lendo o horizonte artificial | Attitude Indicator |
 | Fontes, fitas e bandeiras ATT | Attitude Indicator |
+| Segurando mesas com o Suporte de Mesa | Suporte de Mesa, Modular Table |
+| Vestindo uma Mesa Modular Copycat | Mesa Modular Copycat, Modular Table |
+| Mostrando leituras em telas do Create | Radar Altimeter, qualquer Terrain Scanner, Avionics Computer, Attitude Reference Unit, Modular Table |
+| Monitorando tanques e baterias | System Probe, Gauge Module |
+| Lendo níveis no Gauge Module | System Probe, Gauge Module |
 
 Para a primeira cabine, assista à instalação dos fios e depois a **Montando sua primeira proteção GPWS**. Acrescente os tutoriais de scanners e painel conforme a cabine crescer. Para navegação, siga o tutorial do FMS até vincular a bússola e inseri-la numa Navigation Table do Aeronautics.
 

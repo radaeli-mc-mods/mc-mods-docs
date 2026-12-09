@@ -70,6 +70,12 @@ Press **V** to toggle the Wiring View. You can rebind it under Controls → Aero
 
 A **Modular Table** mounted directly on any face of an **Avionics Computer**, on top or on a side, is docked to it. The two act as one device on the network, with no wire between them. See [Modular Table](modular-table#dock-a-table-on-the-computer).
 
+## Other things you can wire
+
+- **Create Speedometer and Stressometer:** mount a Wire Connector on any face. They feed the [Systems alerts](aircraft-systems) and the Gauge Module.
+- **System Probe:** it is its own connector. Click it with the Avionics Wire to start or end a wire on its cap, up to 4 wires.
+- **Table Holder:** a Wire Connector on the holder connects the whole [panel it carries](modular-table#table-holder).
+
 ## Limits
 
 - The network never loads chunks. If it reaches an unloaded area it is **incomplete**, and devices behind that area are not counted.

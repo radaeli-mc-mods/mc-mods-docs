@@ -19,7 +19,7 @@ Use a matching loader for your Minecraft version. Fabric installations also requ
 ## Install
 
 1. Choose the Vertical Trapdoors file that matches your Minecraft version and loader.
-2. Put it in the `mods` folder. For multiplayer, install it on both the client and server. On Fabric, install Fabric API on both as well.
+2. Put it in the `mods` folder. For multiplayer, install the same Vertical Trapdoors version on both the client and server. On Fabric, install Fabric API on both as well.
 
 ## Place a trapdoor upright
 
@@ -27,5 +27,15 @@ Use a matching loader for your Minecraft version. Fabric installations also requ
 2. Hold **Shift** to place the trapdoor so it opens from left to right, or **Alt** so it opens from right to left.
 
 For example, place two trapdoors side by side against a wall and use a different key for each to give them opposite opening directions. Placement works as usual when you use neither key or click the top or bottom of a block.
+
+## Turn the Shift and Alt modifiers off
+
+You can switch vertical placement off for a while, for example to sneak and place a flat trapdoor against a chest or a furnace.
+
+1. Open **Options → Controls → Key Binds** and, under **Vertical Trapdoors**, assign a key to **Toggle vertical placement modifiers**. It is unbound by default.
+2. Press that key in game. The action bar shows **Vertical placement modifiers disabled** and a sound plays. Holding **Shift** or **Alt** now places trapdoors normally.
+3. Press it again to see **Vertical placement modifiers enabled**.
+
+The toggle only affects you, and it starts enabled again each time you join a world or server.
 
 See [Configuration](configuration) for details on placement controls.

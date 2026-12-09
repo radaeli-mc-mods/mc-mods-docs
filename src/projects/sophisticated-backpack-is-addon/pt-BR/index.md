@@ -11,7 +11,7 @@ Conecte o Sophisticated Backpacks a uma rede de armazenamento digital existente.
 
 Cada upgrade se vincula a um ponto da rede e segue as regras de alcance e acesso dela. Os upgrades de itens funcionam com as cinco redes onde há suporte; Remote Pump transfere fluidos com AE2, Refined Storage e Integrated Dynamics em todas as versões compatíveis e com SCC no NeoForge. Tom's Simple Storage só transfere itens.
 
-**Versão documentada:** 0.8.0
+**Versão documentada:** 0.9.0
 
 **Minecraft:** 1.20.1 (Forge), 1.21.1 e 26.1.2 (NeoForge)
 

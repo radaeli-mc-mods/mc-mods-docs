@@ -7,7 +7,7 @@ description: Release history for Digital Storage Expansion.
 
 Canonical source: [CHANGELOG.md on GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
-## [Unreleased]
+## [0.9.0] - 2026-12-04
 
 ### Added
 

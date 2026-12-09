@@ -5,6 +5,57 @@ description: "Release history for Aeronautics: Fly by Instruments."
 
 # Aeronautics: Fly by Instruments changelog
 
+## [0.5.0-beta.6] - 2026-12-08
+
+### Added
+
+- Added **module models**: every table module has new finishes and most also a new shape, picked from the **Model** button on its screen with a 3D preview.
+- Added the craftable **Copycat Modular Table**, a Modular Table whose rim and top can each be dressed in a block of your choice, with its own Ponder scene.
+- Added the craftable **Table Holder**, a support for floors, walls and ceilings that holds whole panels, even over empty space, and connects them to the avionics network, with its own Ponder scene.
+
+## [0.5.0-beta.5] - 2026-12-08
+
+### Added
+
+- Added the craftable **Attitude Indicator 3×3**, a table module that fills a whole Modular Table with a wider display, a finer pitch ladder with numbered lines, and its own desk and wall models; it is crafted from the 2×2 module and covered in the Attitude Indicator Ponder scenes.
+- Added a **Day / Night / Auto** display setting to Attitude Indicators, chosen on the module screen or from CC:Tweaked; existing modules keep following the day cycle.
+
+### Changed
+
+- Restyled every mod screen and module label with a brass and industrial-iron theme: framed panels, title plates with a status light, and brass section titles.
+- Redrew the Attitude Indicator display with a bezel and clearer speed and altitude tapes, and the FMS compass as a compass card with a brass heading bug and an aircraft symbol.
+
+## [0.5.0-beta.4] - 2026-12-06
+
+### Added
+
+- Added the craftable **System Probe**: mounted on any face of a tank or battery (Create and addons), it watches fluid or FE, warns at levels you set under a name you choose (**Fuel** or **Battery** by default), outputs redstone, works with CC:Tweaked, takes Avionics Wires directly on its cap and has a Ponder scene.
+- Added **Systems** alerts to the **Avionics Computer**, apart from the GPWS: **Overstress** from Create Stressometers and one alert per probe name, each with its own inhibition, screen section and CC:Tweaked events; Create **Speedometers** and **Stressometers** now join the avionics network through a Wire Connector.
+- Added Systems indications to table lamps and buzzers, per alert group, per probe name, or together with the GPWS.
+- Added the craftable **Gauge Module**, a lit 2×1 bar for Modular Tables that shows a probe, Stressometer or Speedometer coloured by alert level, on every table face and rotation, with its own Ponder scene.
+- Added **Display Link** sources for the System Probe and the Avionics Computer's Systems status.
+
+## [0.5.0-beta.3] - 2026-12-05
+
+### Added
+
+- Added native Create **Display Link** support: the **Radar Altimeter**, both **Terrain Scanners**, the **Attitude Reference Unit**, the **Avionics Computer** and the **FMS** of a Modular Table can write their readings to signs, **Display Boards** and **Nixie Tubes**, with a compact format for Nixie Tubes, `---` or `INOP` when there is no reading, and a Ponder scene. Holding a Display Link over a table module places the link instead of operating the module.
+
+## [0.5.0-beta.2] - 2026-12-05
+
+### Added
+
+- Added native **Lua** indication mode (`lua`) for 1×1 and 2×1 Lamp Modules on Modular Tables, selectable in the lamp screen and Wrench scroll cycle.
+- Added CC:Tweaked `modular_table` lamp controls (`setLampState`, `clearLampState`, `getLampState`) supporting `amber`/`red` colors, `solid`/`slow`/`fast` blink modes and brightness `0..15`.
+- Added CC:Tweaked `modular_table` input module APIs (`getInputs`, `getInputState`) and single-transition events (`modular_table_switch_toggled`, `modular_table_button_pressed`, `modular_table_dial_changed`).
+- Added GPWS transition events (`gpws_state_changed`, `gpws_alert_changed`) and inhibition inspection/batch control (`getInhibited`, `setInhibited("all", ...)`) on the `avionics_computer` peripheral.
+- Added an interactive Lua cockpit example script at `docs/examples/interactive-cockpit.lua`.
+
+### Fixed
+
+- Fixed a server simulation deadlock when connecting a **Network Bridge** to a CC:Tweaked computer over a Wired Modem (`attach()` no longer queries world chunks off the server thread).
+- Fixed **Network Bridge** `getConnectedDevices()` missing joined Modular Tables, `getSignals()` dropping channel metadata, and peripheral unregistration on block removal/chunk unload.
+
 ## [0.5.0-beta.1] - 2026-12-04
 
 ### Added

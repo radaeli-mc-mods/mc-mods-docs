@@ -1,13 +1,15 @@
 ---
-title: "Create: More Gyroscopes"
+title: "Create Aeronautics: More Gyroscopes"
 description: "Giroscópios autonivelantes em quatro formatos para construções do Create Aeronautics."
 ---
 
-# Create: More Gyroscopes
+# Create Aeronautics: More Gyroscopes
 
-Create: More Gyroscopes nivela suas naves do Create Aeronautics com giroscópios que combinam com a construção. Escolha o **bloco inteiro**, a **meia-laje**, o modelo **em linha**, com mancais de ferro abertos, que fica no meio de uma linha de eixos ou o **mini** giroscópio que gruda em qualquer face. Formatos menores estabilizam menos e consomem menos stress, e todos os giroscópios de uma nave trabalham juntos.
+[![CurseForge](https://cf.way2muchnoise.eu/title/1840426.svg)](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-more-gyroscopes)
 
-**Esta documentação corresponde à versão 0.1.0 de Create: More Gyroscopes.**
+Create Aeronautics: More Gyroscopes nivela suas naves do Create Aeronautics com giroscópios que combinam com a construção. Escolha o **bloco inteiro**, a **meia-laje**, o modelo **em linha**, com mancais de ferro abertos, que fica no meio de uma linha de eixos ou o **mini** giroscópio que gruda em qualquer face. Formatos menores estabilizam menos e consomem menos stress, e todos os giroscópios de uma nave trabalham juntos.
+
+**Esta documentação corresponde à versão 0.1.0-beta.1 de Create Aeronautics: More Gyroscopes.**
 
 | Minecraft | Loader | Requisitos |
 | --- | --- | --- |
@@ -20,6 +22,7 @@ Instale o mod no cliente e no servidor.
 - [Instalação e uso](player/): requisitos e uma primeira construção estabilizada.
 - [Giroscópios](player/gyroscopes): formatos, posicionamento, receitas, controle por redstone e óculos.
 - [Configurações](player/configuration): força, stress e ajustes do controle.
+- [Changelog](changelog): notas de versão.
 
 ## Créditos
 

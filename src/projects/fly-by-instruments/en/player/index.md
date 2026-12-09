@@ -44,6 +44,11 @@ All blocks are in the **Aeronautics: Fly by Instruments** creative tab. Only the
 | Avionics Wire (×8) | Dried kelp wrapped in brass sheets |
 | Wire Connector (×4) | Brass sheets, brass ingots, an electron tube and an iron nugget |
 | Wire Support (×8) | Iron sheets and a block of industrial iron |
+| System Probe | An electron tube, copper ingots, a fluid pipe and a brass sheet |
+| Gauge Module | Brass sheets, a glass pane, iron sheets and an electron tube |
+| Attitude Indicator 3×3 | An Attitude Indicator module, display boards, brass sheets and a precision mechanism |
+| Copycat Modular Table | A Modular Table Base and a Create Copycat Panel, shapeless |
+| Table Holder | Iron sheets, a brass sheet and a block of industrial iron |
 
 ## Computers
 

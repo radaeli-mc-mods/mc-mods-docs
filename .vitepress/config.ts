@@ -61,21 +61,34 @@ export default defineConfig({
             items: [
               { text: 'Project catalog', link: '/en/mods/' },
               { text: 'Better Radio', link: '/en/mods/better-radio/' },
+              { text: 'Easy Block Palettes', link: '/en/mods/easy-block-palettes/' },
               { text: 'R-Ui Lib', link: '/en/mods/r-ui-lib/' },
               { text: 'Aeronautics: Fly by Instruments', link: '/en/mods/fly-by-instruments/' },
-              { text: 'Create: More Gyroscopes', link: '/en/mods/create-more-gyroscopes/' },
+              { text: 'Create Aeronautics: More Gyroscopes', link: '/en/mods/create-more-gyroscopes/' },
               { text: 'Create: On Demand', link: '/en/mods/create-on-demand/' },
               { text: 'Create: Aeronautics Easy Pressure Curve', link: '/en/mods/create-aeronautics-easy-pressure-curve/' },
               { text: 'Create: Copycat Replace!', link: '/en/mods/copycat-replace/' },
               { text: 'Vertical Trapdoors', link: '/en/mods/vertical-trapdoors/' },
+              { text: 'Grates and Crates', link: '/en/mods/copycat-grate/' },
               { text: 'Hotbar Locker', link: '/en/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
         sidebar: {
+          '/en/mods/easy-block-palettes/': [
+            { text: 'Easy Block Palettes - 0.1.0', items: [
+              { text: 'Overview', link: '/en/mods/easy-block-palettes/' },
+              { text: 'Changelog', link: '/en/mods/easy-block-palettes/changelog' }
+            ] },
+            { text: 'For players', items: [
+              { text: 'Install and use', link: '/en/mods/easy-block-palettes/player/' },
+              { text: 'Palette editor', link: '/en/mods/easy-block-palettes/player/palette-editor' },
+              { text: 'Configuration', link: '/en/mods/easy-block-palettes/player/configuration' }
+            ] }
+          ],
           '/en/mods/better-radio/': [
-            { text: 'Better Radio - 0.3.0', items: [
+            { text: 'Better Radio - 0.3.1', items: [
               { text: 'Overview', link: '/en/mods/better-radio/' },
               { text: 'Changelog', link: '/en/mods/better-radio/changelog' }
             ] },
@@ -84,8 +97,19 @@ export default defineConfig({
               { text: 'Configuration', link: '/en/mods/better-radio/player/configuration' }
             ] }
           ],
+          '/en/mods/copycat-grate/': [
+            { text: 'Grates and Crates - 0.4.0', items: [
+              { text: 'Overview', link: '/en/mods/copycat-grate/' },
+              { text: 'Changelog', link: '/en/mods/copycat-grate/changelog' }
+            ] },
+            { text: 'For players', items: [
+              { text: 'Install and use', link: '/en/mods/copycat-grate/player/' },
+              { text: 'Copycats and slabs', link: '/en/mods/copycat-grate/player/copycats' },
+              { text: 'Configuration', link: '/en/mods/copycat-grate/player/configuration' }
+            ] }
+          ],
           '/en/mods/vertical-trapdoors/': [
-            { text: 'Vertical Trapdoors - 0.1.3', items: [
+            { text: 'Vertical Trapdoors - 0.2.0', items: [
               { text: 'Overview', link: '/en/mods/vertical-trapdoors/' },
               { text: 'Changelog', link: '/en/mods/vertical-trapdoors/changelog' }
             ] },
@@ -102,7 +126,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/r-ui-lib/': [
-            { text: 'R-Ui Lib - 0.11.0', items: [
+            { text: 'R-Ui Lib - 0.13.0', items: [
               { text: 'Overview', link: '/en/mods/r-ui-lib/' },
               { text: 'Changelog', link: '/en/mods/r-ui-lib/changelog' }
             ] },
@@ -119,12 +143,14 @@ export default defineConfig({
             },
           ],
           '/en/mods/fly-by-instruments/': [
-            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.1', items: [
+            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.6', items: [
               { text: 'Overview', link: '/en/mods/fly-by-instruments/' },
               { text: 'Changelog', link: '/en/mods/fly-by-instruments/changelog' }
             ] },
             { text: 'For players', items: [
               { text: 'Install and use', link: '/en/mods/fly-by-instruments/player/' },
+              { text: 'Aircraft systems', link: '/en/mods/fly-by-instruments/player/aircraft-systems' },
+              { text: 'Display Link', link: '/en/mods/fly-by-instruments/player/display-link' },
               { text: 'Ponder tutorials', link: '/en/mods/fly-by-instruments/player/ponder' },
               { text: 'Attitude instruments', link: '/en/mods/fly-by-instruments/player/attitude-instruments' },
               { text: 'Sensors', link: '/en/mods/fly-by-instruments/player/sensors' },
@@ -148,7 +174,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/hotbar-locker/': [
-            { text: 'Hotbar Locker - 0.4.0', items: [
+            { text: 'Hotbar Locker - 0.5.0', items: [
               { text: 'Overview', link: '/en/mods/hotbar-locker/' },
               { text: 'Changelog', link: '/en/mods/hotbar-locker/changelog' }
             ] },
@@ -171,8 +197,9 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/create-more-gyroscopes/': [
-            { text: 'Create: More Gyroscopes - 0.1.0', items: [
-              { text: 'Overview', link: '/en/mods/create-more-gyroscopes/' }
+            { text: 'Create Aeronautics: More Gyroscopes - 0.1.0-beta.1', items: [
+              { text: 'Overview', link: '/en/mods/create-more-gyroscopes/' },
+              { text: 'Changelog', link: '/en/mods/create-more-gyroscopes/changelog' }
             ] },
             { text: 'For players', items: [
               { text: 'Install and use', link: '/en/mods/create-more-gyroscopes/player/' },
@@ -191,7 +218,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', items: [
               { text: 'Overview', link: '/en/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/en/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -224,21 +251,34 @@ export default defineConfig({
             items: [
               { text: 'Catálogo de projetos', link: '/pt-BR/mods/' },
               { text: 'Better Radio', link: '/pt-BR/mods/better-radio/' },
+              { text: 'Easy Block Palettes', link: '/pt-BR/mods/easy-block-palettes/' },
               { text: 'R-Ui Lib', link: '/pt-BR/mods/r-ui-lib/' },
               { text: 'Aeronautics: Fly by Instruments', link: '/pt-BR/mods/fly-by-instruments/' },
-              { text: 'Create: More Gyroscopes', link: '/pt-BR/mods/create-more-gyroscopes/' },
+              { text: 'Create Aeronautics: More Gyroscopes', link: '/pt-BR/mods/create-more-gyroscopes/' },
               { text: 'Create: On Demand', link: '/pt-BR/mods/create-on-demand/' },
               { text: 'Create: Aeronautics Easy Pressure Curve', link: '/pt-BR/mods/create-aeronautics-easy-pressure-curve/' },
               { text: 'Create: Copycat Replace!', link: '/pt-BR/mods/copycat-replace/' },
               { text: 'Vertical Trapdoors', link: '/pt-BR/mods/vertical-trapdoors/' },
+              { text: 'Grates and Crates', link: '/pt-BR/mods/copycat-grate/' },
               { text: 'Hotbar Locker', link: '/pt-BR/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
         sidebar: {
+          '/pt-BR/mods/easy-block-palettes/': [
+            { text: 'Easy Block Palettes - 0.1.0', items: [
+              { text: 'Visão geral', link: '/pt-BR/mods/easy-block-palettes/' },
+              { text: 'Changelog', link: '/pt-BR/mods/easy-block-palettes/changelog' }
+            ] },
+            { text: 'Para jogadores', items: [
+              { text: 'Instalação e uso', link: '/pt-BR/mods/easy-block-palettes/player/' },
+              { text: 'Editor de paletas', link: '/pt-BR/mods/easy-block-palettes/player/palette-editor' },
+              { text: 'Configurações', link: '/pt-BR/mods/easy-block-palettes/player/configuration' }
+            ] }
+          ],
           '/pt-BR/mods/better-radio/': [
-            { text: 'Better Radio - 0.3.0', items: [
+            { text: 'Better Radio - 0.3.1', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/better-radio/' },
               { text: 'Changelog', link: '/pt-BR/mods/better-radio/changelog' }
             ] },
@@ -247,8 +287,19 @@ export default defineConfig({
               { text: 'Configurações', link: '/pt-BR/mods/better-radio/player/configuration' }
             ] }
           ],
+          '/pt-BR/mods/copycat-grate/': [
+            { text: 'Grates and Crates - 0.4.0', items: [
+              { text: 'Visão geral', link: '/pt-BR/mods/copycat-grate/' },
+              { text: 'Changelog', link: '/pt-BR/mods/copycat-grate/changelog' }
+            ] },
+            { text: 'Para jogadores', items: [
+              { text: 'Instalação e uso', link: '/pt-BR/mods/copycat-grate/player/' },
+              { text: 'Copycats e lajes', link: '/pt-BR/mods/copycat-grate/player/copycats' },
+              { text: 'Configurações', link: '/pt-BR/mods/copycat-grate/player/configuration' }
+            ] }
+          ],
           '/pt-BR/mods/vertical-trapdoors/': [
-            { text: 'Vertical Trapdoors - 0.1.3', items: [
+            { text: 'Vertical Trapdoors - 0.2.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/vertical-trapdoors/' },
               { text: 'Changelog', link: '/pt-BR/mods/vertical-trapdoors/changelog' }
             ] },
@@ -265,7 +316,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/r-ui-lib/': [
-            { text: 'R-Ui Lib - 0.11.0', items: [
+            { text: 'R-Ui Lib - 0.13.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/r-ui-lib/' },
               { text: 'Changelog', link: '/pt-BR/mods/r-ui-lib/changelog' }
             ] },
@@ -282,12 +333,14 @@ export default defineConfig({
             },
           ],
           '/pt-BR/mods/fly-by-instruments/': [
-            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.1', items: [
+            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.6', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/fly-by-instruments/' },
               { text: 'Changelog', link: '/pt-BR/mods/fly-by-instruments/changelog' }
             ] },
             { text: 'Para jogadores', items: [
               { text: 'Instalação e uso', link: '/pt-BR/mods/fly-by-instruments/player/' },
+              { text: 'Sistemas da aeronave', link: '/pt-BR/mods/fly-by-instruments/player/aircraft-systems' },
+              { text: 'Display Link', link: '/pt-BR/mods/fly-by-instruments/player/display-link' },
               { text: 'Tutoriais Ponder', link: '/pt-BR/mods/fly-by-instruments/player/ponder' },
               { text: 'Instrumentos de atitude', link: '/pt-BR/mods/fly-by-instruments/player/attitude-instruments' },
               { text: 'Sensors', link: '/pt-BR/mods/fly-by-instruments/player/sensors' },
@@ -311,7 +364,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/hotbar-locker/': [
-            { text: 'Hotbar Locker - 0.4.0', items: [
+            { text: 'Hotbar Locker - 0.5.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/hotbar-locker/' },
               { text: 'Changelog', link: '/pt-BR/mods/hotbar-locker/changelog' }
             ] },
@@ -334,8 +387,9 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/create-more-gyroscopes/': [
-            { text: 'Create: More Gyroscopes - 0.1.0', items: [
-              { text: 'Visão geral', link: '/pt-BR/mods/create-more-gyroscopes/' }
+            { text: 'Create Aeronautics: More Gyroscopes - 0.1.0-beta.1', items: [
+              { text: 'Visão geral', link: '/pt-BR/mods/create-more-gyroscopes/' },
+              { text: 'Changelog', link: '/pt-BR/mods/create-more-gyroscopes/changelog' }
             ] },
             { text: 'Para jogadores', items: [
               { text: 'Instalação e uso', link: '/pt-BR/mods/create-more-gyroscopes/player/' },
@@ -354,7 +408,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.8.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.9.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/pt-BR/mods/sophisticated-backpack-is-addon/changelog' }
             ] },

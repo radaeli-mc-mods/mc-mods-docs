@@ -5,6 +5,33 @@ description: Histórico de versões da R-Ui Lib.
 
 # Changelog da R-Ui Lib
 
+## [0.13.0] - 2026-12-07
+
+### Adicionado
+
+- Adicionadas variantes semânticas de destaque para botões (`DEFAULT`, `PRIMARY`, `SUCCESS`, `DANGER` e `GHOST`) e suporte a ícones iniciais opcionais em botões.
+- Adicionado o componente compacto `Badge` em formato de pílula de status com tonalidade semântica translúcida e estilo de texto configurável.
+- Adicionadas faixas de destaque nas bordas internas (`AccentEdge`) para painéis e cards, recortadas de forma limpa aos cantos arredondados.
+- Adicionados o cálculo de largura e a renderização de ícones iniciais em abas no topo.
+- Adicionados os ícones em pixels integrados `HOME`, `REFRESH` e `TRANSFER`.
+- Adicionado o papel de cor `accentText` à paleta (com construtor compatível em código-fonte) nos temas Workshop, Dark e Light, além de ganchos opcionais em `UiSkin` para desenhar botões por variante, cards e segmentos de aba.
+
+### Alterado
+
+- Alterados o texto de botões selecionados e os rótulos das abas superiores ativas em temas não pixelados para usar as cores de contraste de destaque do tema (`accentText` e `accent`).
+
+## [0.12.0] - 2026-12-05
+
+### Adicionado
+
+- Componentes próprios podem mostrar a tooltip vanilla do item sob o cursor.
+
+### Corrigido
+
+- Tooltips de controles clicados não ficam mais na tela depois que o cursor sai deles; tooltips de foco agora acompanham apenas a navegação pelo teclado.
+- Cards de item, slots de item e grades de inventário não mostram mais a tooltip do item junto com a própria tooltip.
+- Steppers do tema Workshop não escondem mais o valor no tamanho natural.
+
 ## [0.11.0] - 2026-11-27
 
 ### Adicionado

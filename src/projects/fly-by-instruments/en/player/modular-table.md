@@ -34,6 +34,8 @@ Mount a table **directly on any face of an Avionics Computer**, on top or on a s
 | **Dial Knob (1×1)** | 1 cell | A stepped [cockpit control](#cockpit-controls) |
 | **FMS (2×3)** | 2 × 3 cells | Flight Management System: waypoints and a heading compass |
 | **Attitude Indicator** | 2 × 2 cells | Artificial horizon fed by an Attitude Reference Unit |
+| **Attitude Indicator 3×3** | 3 × 3 cells | The same instrument filling a whole table, with a wider display |
+| **Gauge Module** | 2 × 1 cells | A lit bar for a [probe, Stressometer or Speedometer](aircraft-systems#gauge-module) |
 
 ### Install and remove
 
@@ -55,10 +57,14 @@ Each lamp or buzzer chooses **what it indicates**, from a short list like a real
 | GPWS INOP | The computer is INOP, or no computer answers on a complete network | Amber |
 | Single function | One function: Terrain ahead, Pull up, Sink rate, Don't sink, Too low or Bank angle | Amber, red in Warning |
 | Redstone Link (lamps only) | The signal received on the lamp's own frequency reaches the minimum strength | Red or amber, your choice |
+| Systems warning / caution | Any [Systems alert](aircraft-systems) is in Warning / in Caution or higher | Red / amber |
+| Systems group or probe | Overstress, low fluid, low energy, or one probe name on the network is active | Amber, red in Warning |
+| GPWS and Systems | Any alert of either system, in Warning / in Caution or higher | Red / amber |
+| Lua (lamps only) | A [computer](computer-craft#lamps-driven-by-lua) switches the lamp on | Red or amber, set by Lua |
 
 For **Redstone Link**, set the two frequency slots, the **minimum signal** (1–15, default 1) and the lens colour (default amber) in the lamp's settings. The lamp stays dark until a frequency is set.
 
-The buzzer sounds on **GPWS caution** (default, every alert) or **GPWS warning** (red alerts only), at a volume you choose. It beeps fast in a Warning and slowly in a Caution. At 100% it can be heard up to 16 blocks away; lower volumes reach less.
+The buzzer answers to **GPWS** (default), **Systems** or both, either on every alert from Caution up (default) or only on red Warnings, at a volume you choose. It beeps fast in a Warning and slowly in a Caution. At 100% it can be heard up to 16 blocks away; lower volumes reach less.
 
 Installed modules respond with any item in the main hand, and the held item is not used. The Wrench keeps its own actions. Opening the panel from an empty cell needs an empty main hand.
 
@@ -69,7 +75,7 @@ Installed modules respond with any item in the main hand, and the held item is n
 | Sneak + right-click a lit lamp or a sounding buzzer | Opens its settings |
 | Right-click an empty cell | Opens the panel: computer state, modules, lit lamps, **Test panel** and **Silence** |
 
-With a Create **Wrench**, scroll over a lamp to switch between GPWS warning and GPWS caution, or over a buzzer to change the volume in steps of 10%. A label next to the crosshair shows the current and next setting.
+With a Create **Wrench**, scroll over a lamp to cycle through GPWS warning, GPWS caution, Systems warning, Systems caution, Redstone Link and Lua, or over a buzzer to change the volume in steps of 10%. A label next to the crosshair shows the current and next setting.
 
 The table also gives off a little block light from its brightest lit lamp (`lampLightLevel` server option, default 5, `0` turns it off).
 
@@ -77,7 +83,7 @@ The table also gives off a little block light from its brightest lit lamp (`lamp
 
 ![Toggle Switch, Pushbutton and Dial Knob](../../assets/controls.png)
 
-Right-click a control to use it. **Sneak + right-click** opens its settings. Redstone Link modes use two frequency slots and send nothing until a frequency is set. The **Lua input** mode appears in all three settings screens, but it does not do anything yet.
+Right-click a control to use it. **Sneak + right-click** opens its settings. Redstone Link modes use two frequency slots and send nothing until a frequency is set. Computers can read the state of the three controls and receive an event on each change; see [Computer Craft](computer-craft#cockpit-control-inputs).
 
 | Control | Right-click | Modes (first is the default) |
 | --- | --- | --- |
@@ -110,3 +116,40 @@ The **FMS Compass** section shows the first FMS Compass in your inventory: not i
 Put the linked compass in an Aeronautics **Navigation Table** and it steers toward the active waypoint. On the same ship as the FMS the range is unlimited; otherwise the table and the FMS must be within 256 blocks. The FMS must be loaded and the waypoint in the same dimension.
 
 Waypoints, the selected destination and the module's identity travel with the FMS item when you remove it.
+
+## Module models
+
+Every table module comes in several looks. Open the module's settings and press **Model** to pick one with a 3D preview. The model is cosmetic: functional colors and behaviour do not change, and the choice stays with the module item when you remove it.
+
+All modules offer **Standard**, **Classic Brass** and **Andesite**. Lamps, buzzer, switch, button, dial and gauge also offer **Industrial Iron** and one alternative shape:
+
+| Module | Alternative shape |
+| --- | --- |
+| Lamp (1×1) | Jewel Lens |
+| Lamp (2×1) | Annunciator |
+| Buzzer | Horn |
+| Toggle Switch | Guarded |
+| Pushbutton | Mushroom |
+| Dial Knob | Chicken Head |
+| Gauge Module | Needle Dial |
+
+The FMS and the Attitude Indicators are already iron in the Standard look.
+
+## Copycat Modular Table
+
+A Modular Table whose **rim** and **top** can each wear a different block, like Create's copycats. It works as a normal table in every other way: it joins normal tables into mixed panels, sits on a Table Holder or an Avionics Computer, joins the network and accepts the same modules.
+
+1. Craft it from a Modular Table Base and a Create Copycat Panel.
+2. Hold a full block and click a free area of the table. The outline shows which part you are aiming at. Sides and underside are the rim; on the front, the part under the crosshair is used. One block is consumed in survival and the previous one returns to you.
+3. Use a **Wrench** on a dressed part to remove only that material. Modules stay.
+
+Slabs, fences and other partial shapes, blocks with their own data, Create copycats and the table itself are refused. Sneak to place the held block next to the table instead. Breaking the table drops the table, its modules and both materials.
+
+## Table Holder
+
+A pedestal that holds a table on floors, walls or ceilings, even with nothing behind it.
+
+- To place one directly under an existing table, click the table's back face.
+- A joined panel stays up while any one of its tables sits on a holder or has solid support, so you can extend tables over empty space from the one on the holder. Remove the last support and the unsupported tables drop with their modules.
+- A holder is not a device of its own. Put a [Wire Connector](avionics-network) on it and one wire feeds the whole panel it carries.
+- Rotate it with a Wrench; sneak + Wrench picks it up.

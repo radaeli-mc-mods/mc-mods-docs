@@ -6,6 +6,12 @@ title: Vertical Trapdoors changelog
 
 [Abrir o changelog original](https://github.com/radaeli-mc-mods/mc-vertical-trapdoors/blob/main/CHANGELOG.md)
 
+## [0.2.0] - 2026-12-07
+
+### Adicionado
+
+- Adicionada uma tecla configurável (**Toggle vertical placement modifiers**, sem tecla por padrão) para ligar ou desligar os modificadores de colocação vertical Shift e Alt em todas as versões do Minecraft e loaders suportados.
+
 ## [0.1.3] - 2026-11-10
 
 ### Adicionado

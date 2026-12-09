@@ -6,7 +6,7 @@ Controle as músicas ambientes e de discos com um player pessoal, histórico e p
 
 | Minecraft | Loader | Versão documentada |
 | --- | --- | --- |
-| 1.20.1 | Forge 47.4.20 | 0.3.0 |
-| 1.21.1 | NeoForge 21.1.236 | 0.3.0 |
+| 1.20.1 | Forge 47.4.20 | 0.3.1 |
+| 1.21.1 | NeoForge 21.1.236 | 0.3.1 |
 
 [Instalação e uso](./player/) · [Configurações](./player/configuration) · [Changelog](./changelog)

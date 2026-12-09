@@ -13,7 +13,7 @@ Find installation and gameplay guides, compatibility details, and technical refe
 
 A reusable client-side interface library for Minecraft mods.
 
-- **Version:** 0.11.0
+- **Version:** 0.13.0
 - **Minecraft:** 1.20.1 and 1.21.1
 - **Loaders:** Forge and NeoForge
 - **Guides:** installation, requirements, integration, components, themes, and examples
@@ -26,17 +26,29 @@ Avionics sensors, attitude instruments and CC:Tweaked interfaces for Create Aero
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Version:** 0.5.0-beta.1
+- **Version:** 0.5.0-beta.6
 - **Guides:** sensors, attitude instruments, avionics, wiring, Ponder tutorials, configuration, and Computer Craft
 
 [Open Aeronautics: Fly by Instruments documentation](/en/mods/fly-by-instruments/)
+
+### Easy Block Palettes
+
+Discover blocks that look good together and refine a palette for your next build.
+
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Version:** 0.1.0
+- **For players:** installation, the palette editor, and configuration
+
+[Open Easy Block Palettes documentation](/en/mods/easy-block-palettes/)
 
 ### Hotbar Locker
 
 Protect selected hotbar slots from automatic item replacement.
 
-- **Minecraft:** 1.20.1 and 1.21.1
-- **Loaders:** Forge for 1.20.1; Fabric, Forge, and NeoForge for 1.21.1
+- **Version:** 0.5.0
+- **Minecraft:** 1.20.1, 1.21.1, 26.1.2, 26.2, and 26.3
+- **Loaders:** Forge and Fabric for 1.20.1; Fabric, Forge, and NeoForge for 1.21.1; NeoForge and Fabric for 26.1.2, 26.2, and 26.3
 - **Guides:** installation, slot locks, and settings
 
 [Open Hotbar Locker documentation](/en/mods/hotbar-locker/)
@@ -52,16 +64,16 @@ Change the Sable air pressure curve live, per dimension, without a reboot or a f
 
 [Open Create: Aeronautics Easy Pressure Curve documentation](/en/mods/create-aeronautics-easy-pressure-curve/)
 
-### Create: More Gyroscopes
+### Create Aeronautics: More Gyroscopes
 
 Self-leveling gyroscopes in four shapes for Create Aeronautics builds.
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Version:** 0.1.0
+- **Version:** 0.1.0-beta.1
 - **Guides:** gyroscope shapes, redstone control, and configuration
 
-[Open Create: More Gyroscopes documentation](/en/mods/create-more-gyroscopes/)
+[Open Create Aeronautics: More Gyroscopes documentation](/en/mods/create-more-gyroscopes/)
 
 ### Create: On Demand
 
@@ -78,7 +90,7 @@ Request products through the Stock Keeper using recipes and ingredient connectio
 
 Connect backpack upgrades to AE2, Refined Storage, Tom's Simple Storage, Integrated Dynamics, or SCC where supported.
 
-- **Version:** 0.8.0
+- **Version:** 0.9.0
 - **Minecraft:** 1.20.1, 1.21.1, and 26.1.2
 - **Loaders:** Forge for 1.20.1; NeoForge for 1.21.1 and 26.1.2
 - **Guides:** linking, filters, Remote Crafting, and configuration
@@ -96,6 +108,16 @@ Swap Copycat materials directly or apply, replace, and remove matching connected
 
 [Open Create: Copycat Replace! documentation](/en/mods/copycat-replace/)
 
+### Grates and Crates
+
+Decorative grates, wooden crates and, with Create, Copycat grates, crates and slabs.
+
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Version:** 0.4.0
+
+[Open Grates and Crates documentation](/en/mods/copycat-grate/)
+
 ### Vertical Trapdoors
 
 Place trapdoors upright against walls and choose which way they open.
@@ -103,7 +125,7 @@ Place trapdoors upright against walls and choose which way they open.
 - **Minecraft 1.20.1** · Forge and Fabric
 - **Minecraft 1.21.1** · NeoForge and Fabric
 - **Minecraft 26.1.2, 26.2, and 26.3** · NeoForge and Fabric
-- **Documented version** · 0.1.3
+- **Documented version** · 0.2.0
 
 [Open Vertical Trapdoors documentation](/en/mods/vertical-trapdoors/)
 
@@ -121,6 +143,6 @@ Roads between structures with Tectonic 3.0.28 terrain.
 
 Personal player for background music and music discs.
 
-Minecraft 1.20.1 (Forge) · 1.21.1 (NeoForge) · 0.3.0 · R-Ui Lib 0.11.0+
+Minecraft 1.20.1 (Forge) · 1.21.1 (NeoForge) · 0.3.1 · R-Ui Lib 0.12.0+
 
 [Better Radio](/en/mods/better-radio/)

@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.1] - 2026-12-07
+
+### Corrigido
+
+- Corrigida a falha na música ao abrir e fechar interfaces com o player pausado.
+
+### Alterado
+
+- A versão mínima do R-UI Lib passou a ser 0.12.0, o que corrige problemas nos tooltips.
+
 ## [0.3.0] - 2026-11-27
 
 ### Adicionado

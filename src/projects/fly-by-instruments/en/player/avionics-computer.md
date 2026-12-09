@@ -90,3 +90,7 @@ The computer never scans terrain itself and never loads chunks. It uses what the
 ## Older worlds
 
 The GPWS Computer from earlier builds loads as an Avionics Computer and keeps its sensitivity. Profiles, modes and custom rules are gone. Lua programs must use the `avionics_computer` peripheral instead of `gpws`.
+
+## Systems alerts
+
+Below the GPWS, the computer screen has a separate **Systems** section for the health of the craft: Create overstress and the fluid and energy levels read by System Probes. Each group can be inhibited on its own. See [Aircraft systems](aircraft-systems).

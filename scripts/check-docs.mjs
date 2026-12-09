@@ -24,6 +24,8 @@ const flightSafetyPages = [
   'player/avionics-computer.md',
   'player/modular-table.md',
   'player/avionics-network.md',
+  'player/aircraft-systems.md',
+  'player/display-link.md',
   'player/ponder.md',
   'player/configuration.md',
   'player/computer-craft.md',
@@ -41,6 +43,14 @@ const pressureCurvePages = [
   'player/index.md',
   'player/configuration.md',
   'technical/api.md'
+]
+
+const easyBlockPalettesPages = [
+  'index.md',
+  'changelog.md',
+  'player/index.md',
+  'player/palette-editor.md',
+  'player/configuration.md'
 ]
 
 const createOnDemandPages = [
@@ -144,9 +154,16 @@ for (const locale of locales) {
 }
 
 for (const locale of locales) {
-  for (const page of ['index.md', 'player/index.md', 'player/gyroscopes.md', 'player/configuration.md']) {
+  for (const page of ['index.md', 'changelog.md', 'player/index.md', 'player/gyroscopes.md', 'player/configuration.md']) {
     const path = join(sourceRoot, 'projects', 'create-more-gyroscopes', locale, page)
-    if (!existsSync(path)) failures.push(`Missing ${locale} Create: More Gyroscopes page: ${relative(root, path)}`)
+    if (!existsSync(path)) failures.push(`Missing ${locale} Create Aeronautics: More Gyroscopes page: ${relative(root, path)}`)
+  }
+}
+
+for (const locale of locales) {
+  for (const page of easyBlockPalettesPages) {
+    const path = join(sourceRoot, 'projects', 'easy-block-palettes', locale, page)
+    if (!existsSync(path)) failures.push(`Missing ${locale} Easy Block Palettes page: ${relative(root, path)}`)
   }
 }
 
@@ -163,6 +180,7 @@ for (const locale of locales) {
   if (!config.includes(`'/${locale}/mods/create-aeronautics-easy-pressure-curve/`)) failures.push(`Missing ${locale} Create: Aeronautics Easy Pressure Curve navigation or sidebar.`)
   if (!config.includes(`'/${locale}/mods/create-aeronautics-easy-pressure-curve/player/configuration'`)) failures.push(`Missing ${locale} Create: Aeronautics Easy Pressure Curve configuration page navigation.`)
   if (!config.includes(`'/${locale}/mods/create-on-demand/`)) failures.push(`Missing ${locale} Create: On Demand navigation or sidebar.`)
+  if (!config.includes(`'/${locale}/mods/easy-block-palettes/player/configuration'`)) failures.push(`Missing ${locale} Easy Block Palettes configuration page navigation.`)
   if (!config.includes(`'/${locale}/mods/create-on-demand/player/configuration'`)) failures.push(`Missing ${locale} Create: On Demand configuration page navigation.`)
   if (!config.includes(`'/${locale}/mods/sophisticated-backpack-is-addon/`)) failures.push(`Missing ${locale} Digital Storage Expansion navigation or sidebar.`)
 }
@@ -186,8 +204,20 @@ for (const locale of locales) {
 }
 
 for (const locale of locales) {
-  for (const page of ['', 'player/', 'player/gyroscopes', 'player/configuration']) {
-    if (!config.includes(`'/${locale}/mods/create-more-gyroscopes/${page}'`)) failures.push(`Missing ${locale} Create: More Gyroscopes navigation for ${page}.`)
+  for (const page of ['', 'changelog', 'player/', 'player/gyroscopes', 'player/configuration']) {
+    if (!config.includes(`'/${locale}/mods/create-more-gyroscopes/${page}'`)) failures.push(`Missing ${locale} Create Aeronautics: More Gyroscopes navigation for ${page}.`)
+  }
+}
+
+for (const locale of locales) {
+  for (const page of ['', 'changelog', 'player/', 'player/copycats', 'player/configuration']) {
+    if (!config.includes(`'/${locale}/mods/copycat-grate/${page}'`)) {
+      failures.push(`Missing ${locale} Grates and Crates navigation for ${page}.`)
+    }
+    const sourcePage = page === '' || page.endsWith('/') ? `${page}index.md` : `${page}.md`
+    if (!existsSync(join(sourceRoot, 'projects', 'copycat-grate', locale, sourcePage))) {
+      failures.push(`Missing ${locale} Grates and Crates page ${sourcePage}.`)
+    }
   }
 }
 
@@ -213,10 +243,10 @@ for (const project of manifest.projects.filter((entry) => entry.documentedVersio
     }
   }
 }
-for (const slug of ['r-ui-lib', 'fly-by-instruments', 'hotbar-locker', 'create-on-demand', 'create-aeronautics-easy-pressure-curve', 'sophisticated-backpack-is-addon', 'copycat-replace']) {
+for (const slug of ['r-ui-lib', 'fly-by-instruments', 'hotbar-locker', 'create-on-demand', 'create-aeronautics-easy-pressure-curve', 'sophisticated-backpack-is-addon', 'copycat-replace', 'easy-block-palettes']) {
   for (const locale of locales) {
     const changelog = join(sourceRoot, 'projects', slug, locale, 'changelog.md')
-    if (existsSync(changelog) && !preReleaseProjects.has(slug) && !/^## \[\d+\.\d+\.\d+\]/m.test(readFileSync(changelog, 'utf8'))) {
+    if (existsSync(changelog) && !preReleaseProjects.has(slug) && !/^## \[\d+\.\d+\.\d+(?:-[0-9A-Za-z.]+)?\]/m.test(readFileSync(changelog, 'utf8'))) {
       failures.push(`The ${locale} changelog page for ${slug} must include release entries in its body.`)
     }
   }

@@ -70,6 +70,12 @@ Aperte **V** para ligar e desligar a Wiring View. Dá para trocar a tecla em Con
 
 Uma **Modular Table** montada diretamente em qualquer face de um **Avionics Computer**, em cima ou numa lateral, fica acoplada a ele. Os dois contam como um dispositivo só na rede, sem fio entre eles. Veja [Modular Table](modular-table#acoplar-uma-mesa-ao-computador).
 
+## Outras coisas que você pode ligar
+
+- **Speedometer e Stressometer do Create:** coloque um Wire Connector em qualquer face. Eles alimentam os [alertas Systems](aircraft-systems) e o Gauge Module.
+- **System Probe:** ele é o próprio conector. Clique nele com o Avionics Wire para começar ou terminar um fio na tampa, até 4 fios.
+- **Suporte de Mesa:** um Wire Connector no suporte liga todo o [painel que ele sustenta](modular-table#suporte-de-mesa).
+
 ## Limites
 
 - A rede nunca carrega chunks. Se chega a uma área descarregada, fica **incompleta**, e os dispositivos além dela não contam.

@@ -24,9 +24,9 @@ Receita com formato:
 
 |   |   |   |
 | --- | --- | --- |
-| — | Barra de ferro | — |
-| Barra de ferro | Bússola | Barra de ferro |
-| — | Pó de redstone | — |
+| — | Flywheel do Create | — |
+| Metal Girder | Gyroscopic Mechanism | Metal Girder |
+| — | Eixo (Shaft) | — |
 
 ## Giroscópio Meia-Laje
 
@@ -36,8 +36,8 @@ Receita com formato:
 
 |   |   |   |
 | --- | --- | --- |
-| Barra de ferro | Bússola | Barra de ferro |
-| — | Pó de redstone | — |
+| Bloco de ferro industrial | Gyroscopic Mechanism | Bloco de ferro industrial |
+| — | Eixo (Shaft) | — |
 
 ## Giroscópio em Linha
 
@@ -50,7 +50,7 @@ Receita com formato:
 |   |   |   |
 | --- | --- | --- |
 | — | Eixo (Shaft) | — |
-| Barra de ferro | Bússola | Barra de ferro |
+| Chapa de ferro | Gyroscopic Mechanism | Chapa de ferro |
 | — | Eixo (Shaft) | — |
 
 ## Mini Giroscópio
@@ -61,14 +61,16 @@ Receita com formato:
 
 |   |   |   |
 | --- | --- | --- |
-| Pepita de ferro | Bússola | Pepita de ferro |
-| — | Pó de redstone | — |
+| Chapa de latão | Gyroscopic Mechanism |  |
+| — | Eixo (Shaft) |  |
 
 ## Alimentação
 
 Um giroscópio atinge força total a 256 RPM; velocidades menores dão força proporcionalmente menor, e o sentido da rotação não importa. Ele acelera aos poucos depois de uma mudança de velocidade.
 
 Todos os giroscópios de uma nave alimentam um único controlador, então a posição deles na nave não importa. Um giroscópio sem alimentação continua contando no tamanho instalado: ele pode enfraquecer a resposta na proporção das suas unidades.
+
+O Gyroscopic Mechanism das receitas vem do Create Aeronautics. A dica de cada item de giroscópio mostra o fator de potência padrão, a força de nivelamento comparada à do giroscópio padrão no mesmo RPM: 100%, 50%, 75% e 25%.
 
 ## Controle por redstone
 

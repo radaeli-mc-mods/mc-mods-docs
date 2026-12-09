@@ -8,7 +8,7 @@ title: Vertical Trapdoors
 
 Coloque alçapões na vertical junto a paredes e escolha para que lado eles abrem. Você também pode usar alçapões adicionados por outros mods.
 
-**Versão documentada** 0.1.3
+**Versão documentada** 0.2.0
 
 | Minecraft | Loaders |
 | --- | --- |

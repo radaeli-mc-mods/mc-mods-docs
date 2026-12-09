@@ -346,3 +346,73 @@ if taxas.status == "valid" then
     taxas.turnRate, taxas.verticalSpeed, taxas.slip))
 end
 ```
+
+## Lâmpadas controladas por Lua
+
+Defina a indicação da lâmpada como **Lua** (na tela, com a Wrench ou com `setIndication(column, row, "lua")`). Depois:
+
+| Método de `modular_table` | Efeito |
+| --- | --- |
+| `setLampState(column, row, lit [, color [, blink [, intensity]]])` | `color` é `amber` ou `red`; `blink` é `solid`, `slow` ou `fast`; `intensity` vai de 0 a 15. Gera erro se a lâmpada não estiver em modo Lua |
+| `clearLampState(column, row)` | Apaga a lâmpada e restaura o estado inicial |
+| `getLampState(column, row)` | Retorna `{lit, color, blink, intensity, indication}` |
+
+```lua
+local panel = assert(peripheral.find("modular_table"), "Table missing")
+local column, row = 1, 1 -- célula de uma lâmpada instalada
+panel.setIndication(column, row, "lua")
+panel.setLampState(column, row, true, "red", "fast", 15)
+sleep(5)
+panel.clearLampState(column, row)
+```
+
+## Entradas dos controles
+
+`getInputs()` lista chaves, botões e dials com `{type, column, row, mode, state ou value, maxSteps?}`. `getInputState(column, row)` retorna booleano para chave ou botão e número para dial.
+
+Os eventos trazem o nome do anexo e a célula: `modular_table_switch_toggled(side, column, row, state)`, `modular_table_button_pressed(side, column, row)` e `modular_table_dial_changed(side, column, row, value, maxSteps)`.
+
+```lua
+while true do
+  local event, side, column, row, value = os.pullEvent()
+  if event == "modular_table_switch_toggled" then
+    print("switch", column, row, value)
+  elseif event == "modular_table_button_pressed" then
+    print("button", column, row)
+  end
+end
+```
+
+## Mostrador de atitude e modelos dos módulos
+
+`getAttitudeDisplayMode(column, row)` retorna `auto`, `day` ou `night` do Attitude Indicator que cobre a célula, e `setAttitudeDisplayMode(column, row, mode)` altera, retornando `false` se já estava assim. `getModules()`, `getSlot()` e `getOutputs()` também informam `variant`, somente leitura, com o modelo do módulo.
+
+## Eventos e inibição do GPWS
+
+`getInhibited()` no `avionics_computer` retorna um booleano por função do GPWS; `getInhibited(function)` retorna um só. `setInhibited("all", value)` altera todas as funções que podem ser inibidas. `gpws_state_changed(side, previous, current)` e `gpws_alert_changed(side, functionId, previousSeverity, currentSeverity)` disparam uma vez por transição.
+
+## Systems e System Probe API
+
+O peripheral `system_probe`:
+
+| Método | Retorna ou faz |
+| --- | --- |
+| `getReading()` | `{label, status, kind, unit, gameTime, amount?, capacity?, ratio?, percent?, severity, redstone}`; `status` é `ok`, `no_target` ou `unavailable` |
+| `getConfiguration()` | `{label, mode, caution, warning, inverted}` |
+| `setLabel(name)` | Renomeia; `""` restaura o padrão |
+| `setMode(mode)` | `auto`, `fluid` ou `energy` |
+| `setThresholds(caution, warning)` | Gera erro se a ordem não combinar com o modo invertido |
+| `setInverted(value)` | Alerta quando o recipiente enche |
+
+Os eventos são `system_probe_reading` e `system_probe_configuration`.
+
+No `avionics_computer`, `getSystems()` retorna `{state, groups, alerts, sources}`, em que `state` é `none`, `normal`, `caution` ou `warning`. `setSystemInhibited(group, value)` aceita `overstress`, `low_fluid`, `low_energy` ou `all`, e `getSystemInhibited()` retorna os três estados.
+
+```lua
+local avionics = assert(peripheral.find("avionics_computer"), "Avionics Computer missing")
+print(avionics.getSystems().state)
+while true do
+  local _, _, id, before, now = os.pullEvent("system_alert_changed")
+  print(id, before, "->", now) -- id é "overstress" ou "probe:<nome>"
+end
+```

@@ -16,7 +16,7 @@ description: Requirements, installation and a first stabilized build.
 
 1. Install the requirements.
 2. Put the mod JAR in the `mods` folder of the client and of the server.
-3. Start the game. The gyroscopes are in the **Functional Blocks** creative tab.
+3. Start the game. The gyroscopes are in the **Create Aeronautics: More Gyroscopes** creative tab and also in **Functional Blocks**.
 
 ## First stabilized build
 

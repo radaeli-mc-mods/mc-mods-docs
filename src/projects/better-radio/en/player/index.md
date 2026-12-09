@@ -1,6 +1,6 @@
 # Install and use
 
-Install Better Radio and **R-UI Lib 0.11.0 or newer** on the client, matching Minecraft and loader. The server does not need the mod.
+Install Better Radio and **R-UI Lib 0.12.0 or newer** on the client, matching Minecraft and loader. The server does not need the mod.
 
 Press **F6** to open the player. The side tabs open **Queue**, **Playlist**, **Library**, **History**, and **Settings**. The playback display stays visible in every tab, with track details, a disc thumbnail when available, position, duration, and playback controls. Long names have tooltips.
 

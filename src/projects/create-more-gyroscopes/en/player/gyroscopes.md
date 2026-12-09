@@ -24,9 +24,9 @@ Shaped recipe:
 
 |   |   |   |
 | --- | --- | --- |
-| — | Iron Ingot | — |
-| Iron Ingot | Compass | Iron Ingot |
-| — | Redstone Dust | — |
+| — | Create Flywheel | — |
+| Metal Girder | Gyroscopic Mechanism | Metal Girder |
+| — | Shaft | — |
 
 ## Slab Gyroscope
 
@@ -36,8 +36,8 @@ Shaped recipe:
 
 |   |   |   |
 | --- | --- | --- |
-| Iron Ingot | Compass | Iron Ingot |
-| — | Redstone Dust | — |
+| Block of Industrial Iron | Gyroscopic Mechanism | Block of Industrial Iron |
+| — | Shaft | — |
 
 ## Inline Gyroscope
 
@@ -50,7 +50,7 @@ Shaped recipe:
 |   |   |   |
 | --- | --- | --- |
 | — | Shaft | — |
-| Iron Ingot | Compass | Iron Ingot |
+| Iron Sheet | Gyroscopic Mechanism | Iron Sheet |
 | — | Shaft | — |
 
 ## Mini Gyroscope
@@ -61,14 +61,16 @@ Shaped recipe:
 
 |   |   |   |
 | --- | --- | --- |
-| Iron Nugget | Compass | Iron Nugget |
-| — | Redstone Dust | — |
+| Brass Sheet | Gyroscopic Mechanism |  |
+| — | Shaft |  |
 
 ## Power
 
 A gyroscope reaches full strength at 256 RPM; slower speeds give proportionally less, and the direction of rotation does not matter. It spins up gradually after the speed changes.
 
 Every gyroscope on a ship feeds one shared controller, so their position on the ship does not matter. A gyroscope without power still counts toward the installed size: it can weaken the response in proportion to its units.
+
+The Gyroscopic Mechanism in the recipes comes from Create Aeronautics. Each gyroscope item's tooltip shows its default power factor, the leveling strength compared with a standard Gyroscope at the same RPM: 100%, 50%, 75% and 25%.
 
 ## Redstone control
 

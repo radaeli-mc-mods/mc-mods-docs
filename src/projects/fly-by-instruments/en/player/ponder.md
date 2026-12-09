@@ -26,6 +26,11 @@ Hover a supported item in your inventory and hold the **Ponder** key shown by Cr
 | Setting the aircraft frame | Attitude Reference Unit |
 | Reading the artificial horizon | Attitude Indicator |
 | Sources, tapes and ATT flags | Attitude Indicator |
+| Holding tables with a Table Holder | Table Holder, Modular Table |
+| Dressing a Copycat Modular Table | Copycat Modular Table, Modular Table |
+| Showing readings on Create displays | Radar Altimeter, either Terrain Scanner, Avionics Computer, Attitude Reference Unit, Modular Table |
+| Monitoring tanks and batteries | System Probe, Gauge Module |
+| Reading levels on the Gauge Module | System Probe, Gauge Module |
 
 For a first cockpit, watch the wire installation scene, then **Building your first GPWS protection**. Add the scanner expansion and panel tutorials as your cockpit grows. For navigation, follow the FMS tutorial through linking the compass and inserting it into an Aeronautics Navigation Table.
 

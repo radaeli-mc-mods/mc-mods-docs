@@ -1,6 +1,6 @@
 # Instalação e uso
 
-Instale Better Radio e **R-UI Lib 0.11.0 ou superior** no cliente, com o mesmo Minecraft e loader. O servidor não precisa do mod.
+Instale Better Radio e **R-UI Lib 0.12.0 ou superior** no cliente, com o mesmo Minecraft e loader. O servidor não precisa do mod.
 
 Pressione **F6** para abrir o player. As abas laterais abrem **Fila**, **Playlist**, **Biblioteca**, **Histórico** e **Configurações**. O visor de reprodução permanece visível em todas as abas, com detalhes da faixa, miniatura do disco quando disponível, posição, duração e controles de reprodução. Nomes longos têm tooltips.
 

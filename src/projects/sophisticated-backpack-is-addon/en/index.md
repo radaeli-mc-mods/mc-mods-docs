@@ -11,7 +11,7 @@ Connect Sophisticated Backpacks to an existing digital storage network. The mod 
 
 Each upgrade links to one network endpoint and follows that network's range and access rules. Item upgrades work with all five networks where supported; Remote Pump supports fluids with AE2, Refined Storage, and Integrated Dynamics on all supported targets, and SCC on NeoForge. Tom's Simple Storage is item-only.
 
-**Documented version:** 0.8.0
+**Documented version:** 0.9.0
 
 **Minecraft:** 1.20.1 (Forge), 1.21.1 and 26.1.2 (NeoForge)
 

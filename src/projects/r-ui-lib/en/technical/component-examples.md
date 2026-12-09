@@ -114,6 +114,22 @@ Run an action after the player activates a button.
 Button save = new Button(Component.literal("Save"), this::saveSettings);
 ```
 
+Since 0.13.0, add emphasis and a leading icon:
+
+```java
+Button refresh = new Button(Component.literal("Refresh"), this::reload)
+    .setVariant(ButtonVariant.PRIMARY)
+    .setIcon(UiIcons.REFRESH);
+```
+
+### Badge
+
+Show a short, non-clickable status. Since 0.13.0.
+
+```java
+Badge status = new Badge(Component.literal("Online"), UiTheme.DARK.palette().success());
+```
+
 ### IconButton
 
 Provide a visible icon and a separate accessible name.
@@ -142,6 +158,13 @@ content.add(new Label(Component.literal("Audio")));
 Panel panel = new Panel(content, Insets.all(8));
 ```
 
+Since 0.13.0, mark one edge with an accent color:
+
+```java
+Panel highlighted = new Panel(new Label(Component.literal("Audio")))
+    .setAccentStripe(AccentEdge.LEFT, UiTheme.DARK.palette().accent());
+```
+
 ### Card
 
 Present content as a titled, optionally selectable card.
@@ -150,6 +173,13 @@ Present content as a titled, optionally selectable card.
 Column details = new Column(4);
 details.add(new Label(Component.literal("High")));
 Card card = new Card(Component.literal("Quality"), details);
+```
+
+Since 0.13.0, mark one edge with an accent color:
+
+```java
+Card warning = new Card(Component.literal("Storage"), new Label(Component.literal("Almost full")))
+    .setAccentStripe(AccentEdge.TOP, UiTheme.DARK.palette().warning(), 3);
 ```
 
 ### SelectableCard
@@ -203,6 +233,14 @@ Switch between content panels while keeping them in one screen.
 Tabs tabs = new Tabs()
     .addTab(Component.literal("General"), new Label(Component.literal("General settings")))
     .addTab(Component.literal("Audio"), new Label(Component.literal("Audio settings")));
+```
+
+Since 0.13.0, tab icons also show in the top strip:
+
+```java
+Tabs iconTabs = new Tabs()
+    .addTab(Component.literal("Home"), UiIcons.HOME, new Label(Component.literal("Overview")))
+    .addTab(Component.literal("Transfers"), UiIcons.TRANSFER, new Label(Component.literal("Queue")));
 ```
 
 ### Select

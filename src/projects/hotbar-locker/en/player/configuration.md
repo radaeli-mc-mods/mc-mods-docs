@@ -5,7 +5,7 @@ description: Hotbar Locker settings and key binding.
 
 # Configuration
 
-Hotbar Locker 0.4.0 has no editable configuration files. It does not generate a mod-specific TOML, JSON, or server configuration file.
+Hotbar Locker 0.5.0 has no editable configuration files. It does not generate a mod-specific TOML, JSON, or server configuration file.
 
 ## Key binding
 

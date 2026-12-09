@@ -9,7 +9,7 @@ description: Proteja itens escolhidos da hotbar contra substituições automáti
 
 Hotbar Locker protege os slots da hotbar que você escolher contra substituições automáticas de itens. O pick block e os equipamentos da Create Toolbox compatível usam um slot desbloqueado disponível, enquanto você ainda pode selecionar, usar, mover e consumir itens travados.
 
-**Documentação referente ao Hotbar Locker 0.4.0** · Minecraft 1.20.1 (Forge) e 1.21.1 (Fabric, Forge, NeoForge).
+**Documentação referente ao Hotbar Locker 0.5.0** · Minecraft 1.20.1 (Fabric, Forge), 1.21.1 (Fabric, Forge, NeoForge), 26.1.2 (Fabric, NeoForge), 26.2 (Fabric, NeoForge) e 26.3 (Fabric, NeoForge).
 
 Trave um slot com uma tecla configurada por você. Uma moldura dourada contorna o slot e um pequeno cadeado aparece sem cobrir o item, a quantidade ou a barra de durabilidade. O contorno do slot selecionado também fica dourado enquanto ele está travado. As travas acompanham seu jogador ao salvar, reconectar e renascer.
 

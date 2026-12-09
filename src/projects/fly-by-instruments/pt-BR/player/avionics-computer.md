@@ -90,3 +90,7 @@ O computador nunca varre o terreno sozinho nem carrega chunks. Ele usa o que os 
 ## Mundos antigos
 
 O GPWS Computer das versões anteriores carrega como Avionics Computer e mantém a sensibilidade. Perfis, modos e regras próprias deixaram de existir. Programas Lua precisam usar o peripheral `avionics_computer` em vez de `gpws`.
+
+## Alertas Systems
+
+Além do GPWS, a tela do computador tem uma seção **Systems** separada para a saúde da aeronave: sobrecarga do Create e os níveis de fluido e energia lidos pelos System Probes. Cada grupo pode ser inibido separadamente. Veja [Sistemas da aeronave](aircraft-systems).

@@ -114,6 +114,22 @@ Execute uma ação quando o jogador ativar o botão.
 Button save = new Button(Component.literal("Salvar"), this::saveSettings);
 ```
 
+Desde a 0.13.0, adicione ênfase e um ícone antes do rótulo:
+
+```java
+Button refresh = new Button(Component.literal("Refresh"), this::reload)
+    .setVariant(ButtonVariant.PRIMARY)
+    .setIcon(UiIcons.REFRESH);
+```
+
+### Badge
+
+Mostre um status curto e não clicável. Desde a 0.13.0.
+
+```java
+Badge status = new Badge(Component.literal("Online"), UiTheme.DARK.palette().success());
+```
+
 ### IconButton
 
 Exiba um ícone com um nome acessível separado.
@@ -142,6 +158,13 @@ content.add(new Label(Component.literal("Áudio")));
 Panel panel = new Panel(content, Insets.all(8));
 ```
 
+Desde a 0.13.0, marque uma borda com uma cor de destaque:
+
+```java
+Panel highlighted = new Panel(new Label(Component.literal("Audio")))
+    .setAccentStripe(AccentEdge.LEFT, UiTheme.DARK.palette().accent());
+```
+
 ### Card
 
 Apresente conteúdo em um cartão com título e seleção opcional.
@@ -150,6 +173,13 @@ Apresente conteúdo em um cartão com título e seleção opcional.
 Column details = new Column(4);
 details.add(new Label(Component.literal("Alta")));
 Card card = new Card(Component.literal("Qualidade"), details);
+```
+
+Desde a 0.13.0, marque uma borda com uma cor de destaque:
+
+```java
+Card warning = new Card(Component.literal("Storage"), new Label(Component.literal("Almost full")))
+    .setAccentStripe(AccentEdge.TOP, UiTheme.DARK.palette().warning(), 3);
 ```
 
 ### SelectableCard
@@ -203,6 +233,14 @@ Alterne entre painéis de conteúdo na mesma tela.
 Tabs tabs = new Tabs()
     .addTab(Component.literal("Geral"), new Label(Component.literal("Opções gerais")))
     .addTab(Component.literal("Áudio"), new Label(Component.literal("Opções de áudio")));
+```
+
+Desde a 0.13.0, os ícones das abas aparecem também na faixa superior:
+
+```java
+Tabs iconTabs = new Tabs()
+    .addTab(Component.literal("Início"), UiIcons.HOME, new Label(Component.literal("Visão geral")))
+    .addTab(Component.literal("Transferências"), UiIcons.TRANSFER, new Label(Component.literal("Fila")));
 ```
 
 ### Select

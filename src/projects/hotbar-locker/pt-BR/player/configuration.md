@@ -5,7 +5,7 @@ description: Opções e tecla de atalho do Hotbar Locker.
 
 # Configurações
 
-Hotbar Locker 0.4.0 não possui arquivos de configuração editáveis. O mod não gera arquivos TOML, JSON ou de configuração de servidor próprios.
+Hotbar Locker 0.5.0 não possui arquivos de configuração editáveis. O mod não gera arquivos TOML, JSON ou de configuração de servidor próprios.
 
 ## Tecla de atalho
 

@@ -1,13 +1,15 @@
 ---
-title: "Create: More Gyroscopes"
+title: "Create Aeronautics: More Gyroscopes"
 description: "Self-leveling gyroscopes in four shapes for Create Aeronautics builds."
 ---
 
-# Create: More Gyroscopes
+# Create Aeronautics: More Gyroscopes
 
-Create: More Gyroscopes levels your Create Aeronautics ships with gyroscopes that fit the build. Pick a **full block**, a **half-block slab**, an **inline** gyroscope with open iron bearings that sits in a shaft line, or a **mini** gyroscope that sticks to any face. Smaller shapes stabilize less and cost less stress, and every gyroscope on a ship works together.
+[![CurseForge](https://cf.way2muchnoise.eu/title/1840426.svg)](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-more-gyroscopes)
 
-**Documentation reflects Create: More Gyroscopes 0.1.0.**
+Create Aeronautics: More Gyroscopes levels your Create Aeronautics ships with gyroscopes that fit the build. Pick a **full block**, a **half-block slab**, an **inline** gyroscope with open iron bearings that sits in a shaft line, or a **mini** gyroscope that sticks to any face. Smaller shapes stabilize less and cost less stress, and every gyroscope on a ship works together.
+
+**Documentation reflects Create Aeronautics: More Gyroscopes 0.1.0-beta.1.**
 
 | Minecraft | Loader | Requires |
 | --- | --- | --- |
@@ -20,6 +22,7 @@ Install the mod on both the client and the server.
 - [Install and use](player/): requirements and a first stabilized build.
 - [Gyroscopes](player/gyroscopes): shapes, placement, recipes, redstone control and goggles.
 - [Configuration](player/configuration): strength, stress and control settings.
+- [Changelog](changelog): release notes.
 
 ## Credits
 

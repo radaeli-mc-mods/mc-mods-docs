@@ -5,6 +5,57 @@ description: "Histórico de versões de Aeronautics: Fly by Instruments."
 
 # Changelog de Aeronautics: Fly by Instruments
 
+## [0.5.0-beta.6] - 2026-12-08
+
+### Adicionado
+
+- Adicionados **modelos de módulos**: todos os módulos de mesa têm novos acabamentos e a maioria também uma nova forma, escolhidos no botão **Modelo** da tela, com prévia 3D.
+- Adicionada a **Mesa Modular Copycat** fabricável, uma Modular Table cujo aro e tampo podem vestir o bloco que você escolher, com cena Ponder própria.
+- Adicionado o **Suporte de Mesa** fabricável, um apoio para chão, parede e teto que sustenta painéis inteiros, mesmo sobre o vazio, e os conecta à rede aviônica, com cena Ponder própria.
+
+## [0.5.0-beta.5] - 2026-12-08
+
+### Adicionado
+
+- Adicionado o **Attitude Indicator 3×3** fabricável, um módulo que ocupa a Modular Table inteira com mostrador mais largo, escala de pitch mais fina com linhas numeradas e modelos próprios de mesa e parede; é fabricado a partir do módulo 2×2 e aparece nas cenas Ponder do Attitude Indicator.
+- Adicionada aos Attitude Indicators a opção de mostrador **Dia / Noite / Auto**, escolhida na tela do módulo ou pelo CC:Tweaked; módulos existentes continuam seguindo o ciclo do dia.
+
+### Alterado
+
+- Todas as telas e rótulos de módulos ganharam um tema de latão e ferro industrial: painéis emoldurados, placas de título com luz de estado e títulos de seção em latão.
+- Redesenhados o mostrador do Attitude Indicator, com moldura e fitas de velocidade e altitude mais claras, e a bússola do FMS, agora uma rosa com marcador de proa em latão e símbolo de aeronave.
+
+## [0.5.0-beta.4] - 2026-12-06
+
+### Adicionado
+
+- Adicionado o **System Probe** fabricável: montado em qualquer face de um tanque ou bateria (Create e addons), acompanha fluido ou FE, avisa nos níveis definidos por você sob o nome escolhido (**Fuel** ou **Battery** por padrão), emite redstone, funciona com CC:Tweaked, recebe Avionics Wires direto na tampa e tem cena Ponder.
+- Adicionados alertas **Systems** ao **Avionics Computer**, separados do GPWS: **Overstress** a partir de Stressometers do Create e um alerta por nome de probe, cada um com inibição, seção de tela e eventos CC:Tweaked; **Speedometers** e **Stressometers** do Create agora entram na rede aviônica com um Wire Connector.
+- Adicionadas indicações Systems às lâmpadas e buzzers da mesa, por grupo de alerta, por nome de probe ou junto com o GPWS.
+- Adicionado o **Gauge Module** fabricável, uma barra iluminada 2×1 para Modular Tables que mostra um probe, Stressometer ou Speedometer colorido pelo nível de alerta, em todas as faces e rotações, com cena Ponder.
+- Adicionadas fontes de **Display Link** para o System Probe e o estado Systems do Avionics Computer.
+
+## [0.5.0-beta.3] - 2026-12-05
+
+### Adicionado
+
+- Adicionado suporte nativo ao **Display Link** do Create: o **Radar Altimeter**, os dois **Terrain Scanners**, a **Attitude Reference Unit**, o **Avionics Computer** e o **FMS** de uma Modular Table escrevem suas leituras em placas, **Display Boards** e **Nixie Tubes**, com formato compacto para Nixie Tubes, `---` ou `INOP` sem leitura e cena Ponder. Com um Display Link na mão sobre um módulo, o clique coloca o link em vez de acionar o módulo.
+
+## [0.5.0-beta.2] - 2026-12-05
+
+### Adicionado
+
+- Adicionado o modo de indicação **Lua** (`lua`) para Lamp Modules 1×1 e 2×1, selecionável na tela da lâmpada e no ciclo da Wrench.
+- Adicionados controles de lâmpada ao `modular_table` do CC:Tweaked (`setLampState`, `clearLampState`, `getLampState`), com cores `amber`/`red`, pisca `solid`/`slow`/`fast` e brilho `0..15`.
+- Adicionadas APIs de entrada ao `modular_table` (`getInputs`, `getInputState`) e eventos de transição (`modular_table_switch_toggled`, `modular_table_button_pressed`, `modular_table_dial_changed`).
+- Adicionados eventos de transição do GPWS (`gpws_state_changed`, `gpws_alert_changed`) e consulta e controle em lote de inibições (`getInhibited`, `setInhibited("all", ...)`) no peripheral `avionics_computer`.
+- Adicionado um script de exemplo de cockpit interativo em `docs/examples/interactive-cockpit.lua`.
+
+### Corrigido
+
+- Corrigido um deadlock na simulação do servidor ao conectar uma **Network Bridge** a um computador CC:Tweaked por Wired Modem (`attach()` não consulta mais chunks fora da thread do servidor).
+- Corrigidos na **Network Bridge** o `getConnectedDevices()` que omitia Modular Tables unidas, o `getSignals()` que perdia metadados de canal e o cancelamento do peripheral ao remover o bloco ou descarregar o chunk.
+
 ## [0.5.0-beta.1] - 2026-12-04
 
 ### Adicionado

@@ -45,6 +45,17 @@ Todos os blocos estão na aba criativa **Aeronautics: Fly by Instruments**. Some
 | Conector de Fio (×4) | Chapas de latão, lingotes de latão, uma válvula eletrônica e uma pepita de ferro |
 | Suporte de Fio (×8) | Chapas de ferro e um bloco de ferro industrial |
 
+
+Itens acrescentados nas versões beta mais recentes:
+
+| Item | Feito com |
+| --- | --- |
+| System Probe | Um electron tube, lingotes de cobre, um fluid pipe e uma chapa de latão |
+| Gauge Module | Chapas de latão, um painel de vidro, chapas de ferro e um electron tube |
+| Attitude Indicator 3×3 | Um módulo Attitude Indicator, display boards, chapas de latão e um precision mechanism |
+| Mesa Modular Copycat | Uma Base da Mesa Modular e um Copycat Panel do Create, sem forma |
+| Suporte de Mesa | Chapas de ferro, uma chapa de latão e um bloco de ferro industrial |
+
 ## Computadores
 
 Todos os recursos de computador estão no guia [Computer Craft](computer-craft): conecte um computador e leia sensores ou peripherals aviônicos com Lua.

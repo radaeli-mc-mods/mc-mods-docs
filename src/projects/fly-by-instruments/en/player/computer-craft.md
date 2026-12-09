@@ -346,3 +346,73 @@ if rates.status == "valid" then
     rates.turnRate, rates.verticalSpeed, rates.slip))
 end
 ```
+
+## Lamps driven by Lua
+
+Set a lamp's indication to **Lua** (on its screen, with the Wrench, or with `setIndication(column, row, "lua")`). Then:
+
+| `modular_table` method | Effect |
+| --- | --- |
+| `setLampState(column, row, lit [, color [, blink [, intensity]]])` | `color` is `amber` or `red`; `blink` is `solid`, `slow` or `fast`; `intensity` is 0–15. Raises an error if the lamp is not in Lua mode |
+| `clearLampState(column, row)` | Turns the lamp off and restores its initial state |
+| `getLampState(column, row)` | Returns `{lit, color, blink, intensity, indication}` |
+
+```lua
+local panel = assert(peripheral.find("modular_table"), "Table missing")
+local column, row = 1, 1 -- cell of an installed lamp
+panel.setIndication(column, row, "lua")
+panel.setLampState(column, row, true, "red", "fast", 15)
+sleep(5)
+panel.clearLampState(column, row)
+```
+
+## Cockpit control inputs
+
+`getInputs()` lists the switches, buttons and dials with `{type, column, row, mode, state or value, maxSteps?}`. `getInputState(column, row)` returns a boolean for a switch or button and a number for a dial.
+
+Events carry the attachment name and cell: `modular_table_switch_toggled(side, column, row, state)`, `modular_table_button_pressed(side, column, row)` and `modular_table_dial_changed(side, column, row, value, maxSteps)`.
+
+```lua
+while true do
+  local event, side, column, row, value = os.pullEvent()
+  if event == "modular_table_switch_toggled" then
+    print("switch", column, row, value)
+  elseif event == "modular_table_button_pressed" then
+    print("button", column, row)
+  end
+end
+```
+
+## Attitude display and module models
+
+`getAttitudeDisplayMode(column, row)` returns `auto`, `day` or `night` for the Attitude Indicator covering the cell, and `setAttitudeDisplayMode(column, row, mode)` changes it, returning `false` if it was already set. `getModules()`, `getSlot()` and `getOutputs()` also report a read-only `variant` with the module model.
+
+## GPWS events and inhibition
+
+`getInhibited()` on `avionics_computer` returns a boolean per GPWS function; `getInhibited(function)` returns one. `setInhibited("all", value)` changes every function that can be inhibited. `gpws_state_changed(side, previous, current)` and `gpws_alert_changed(side, functionId, previousSeverity, currentSeverity)` fire once per transition.
+
+## Systems and System Probe API
+
+The `system_probe` peripheral:
+
+| Method | Returns or does |
+| --- | --- |
+| `getReading()` | `{label, status, kind, unit, gameTime, amount?, capacity?, ratio?, percent?, severity, redstone}`; `status` is `ok`, `no_target` or `unavailable` |
+| `getConfiguration()` | `{label, mode, caution, warning, inverted}` |
+| `setLabel(name)` | Renames it; `""` restores the default |
+| `setMode(mode)` | `auto`, `fluid` or `energy` |
+| `setThresholds(caution, warning)` | Raises an error if the order does not match the inverted setting |
+| `setInverted(value)` | Alerts on a filling container |
+
+Its events are `system_probe_reading` and `system_probe_configuration`.
+
+On `avionics_computer`, `getSystems()` returns `{state, groups, alerts, sources}`, where `state` is `none`, `normal`, `caution` or `warning`. `setSystemInhibited(group, value)` accepts `overstress`, `low_fluid`, `low_energy` or `all`, and `getSystemInhibited()` returns the three flags.
+
+```lua
+local avionics = assert(peripheral.find("avionics_computer"), "Avionics Computer missing")
+print(avionics.getSystems().state)
+while true do
+  local _, _, id, before, now = os.pullEvent("system_alert_changed")
+  print(id, before, "->", now) -- id is "overstress" or "probe:<name>"
+end
+```

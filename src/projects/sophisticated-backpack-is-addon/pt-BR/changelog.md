@@ -7,7 +7,7 @@ description: Histórico de versões de Digital Storage Expansion.
 
 Fonte canônica: [CHANGELOG.md no GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
-## [Não lançado]
+## [0.9.0] - 2026-12-04
 
 ### Adicionado
 

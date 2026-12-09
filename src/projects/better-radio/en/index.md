@@ -6,7 +6,7 @@ Control background music and music discs with a personal player, history and pla
 
 | Minecraft | Loader | Documented version |
 | --- | --- | --- |
-| 1.20.1 | Forge 47.4.20 | 0.3.0 |
-| 1.21.1 | NeoForge 21.1.236 | 0.3.0 |
+| 1.20.1 | Forge 47.4.20 | 0.3.1 |
+| 1.21.1 | NeoForge 21.1.236 | 0.3.1 |
 
 [Install and use](./player/) · [Configuration](./player/configuration) · [Changelog](./changelog)

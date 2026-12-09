@@ -13,7 +13,7 @@ Encontre guias de instalação e uso, detalhes de compatibilidade e referências
 
 Uma biblioteca de interface client-side para mods de Minecraft.
 
-- **Versão:** 0.11.0
+- **Versão:** 0.13.0
 - **Minecraft:** 1.20.1 e 1.21.1
 - **Loaders:** Forge e NeoForge
 - **Guias:** instalação, requisitos, integração, componentes, temas e exemplos
@@ -26,17 +26,29 @@ Sensores aviônicos, instrumentos de atitude e interfaces CC:Tweaked para Create
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Versão:** 0.5.0-beta.1
+- **Versão:** 0.5.0-beta.6
 - **Guias:** sensores, instrumentos de atitude, aviônicos, cabeamento, tutoriais Ponder, configurações e Computer Craft
 
 [Abrir a documentação de Aeronautics: Fly by Instruments](/pt-BR/mods/fly-by-instruments/)
+
+### Easy Block Palettes
+
+Descubra blocos que combinam e refine uma paleta para a sua próxima construção.
+
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Versão:** 0.1.0
+- **Para jogadores:** instalação, editor de paletas e configurações
+
+[Abrir a documentação do Easy Block Palettes](/pt-BR/mods/easy-block-palettes/)
 
 ### Hotbar Locker
 
 Protege slots escolhidos da hotbar contra substituições automáticas de itens.
 
-- **Minecraft:** 1.20.1 e 1.21.1
-- **Loaders:** Forge para 1.20.1; Fabric, Forge e NeoForge para 1.21.1
+- **Versão:** 0.5.0
+- **Minecraft:** 1.20.1, 1.21.1, 26.1.2, 26.2 e 26.3
+- **Loaders:** Forge e Fabric para 1.20.1; Fabric, Forge e NeoForge para 1.21.1; NeoForge e Fabric para 26.1.2, 26.2 e 26.3
 - **Guias:** instalação, travas de slots e configurações
 
 [Abrir a documentação do Hotbar Locker](/pt-BR/mods/hotbar-locker/)
@@ -52,16 +64,16 @@ Altere a curva de pressão do ar do Sable ao vivo, por dimensão, sem reiniciar 
 
 [Abrir a documentação de Create: Aeronautics Easy Pressure Curve](/pt-BR/mods/create-aeronautics-easy-pressure-curve/)
 
-### Create: More Gyroscopes
+### Create Aeronautics: More Gyroscopes
 
 Giroscópios autonivelantes em quatro formatos para construções do Create Aeronautics.
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Versão:** 0.1.0
+- **Versão:** 0.1.0-beta.1
 - **Guias:** formatos de giroscópio, controle por redstone e configurações
 
-[Abrir a documentação de Create: More Gyroscopes](/pt-BR/mods/create-more-gyroscopes/)
+[Abrir a documentação de Create Aeronautics: More Gyroscopes](/pt-BR/mods/create-more-gyroscopes/)
 
 ### Create: On Demand
 
@@ -78,7 +90,7 @@ Solicite produtos pelo Stock Keeper usando receitas e conexões de ingredientes 
 
 Conecte upgrades de mochila ao AE2, Refined Storage, Tom's Simple Storage, Integrated Dynamics ou SCC nas versões compatíveis.
 
-- **Versão:** 0.8.0
+- **Versão:** 0.9.0
 - **Minecraft:** 1.20.1, 1.21.1 e 26.1.2
 - **Loaders:** Forge para 1.20.1; NeoForge para 1.21.1 e 26.1.2
 - **Guias:** vínculo, filtros, Remote Crafting e configurações
@@ -96,6 +108,16 @@ Troque materiais de Copycats diretamente ou aplique, substitua e remova materiai
 
 [Abrir a documentação do Create: Copycat Replace!](/pt-BR/mods/copycat-replace/)
 
+### Grates and Crates
+
+Grades decorativas, caixotes de madeira e, com o Create, grades, caixotes e lajes Copycat.
+
+- **Minecraft:** 1.21.1
+- **Loader:** NeoForge
+- **Versão:** 0.4.0
+
+[Abrir a documentação do Grates and Crates](/pt-BR/mods/copycat-grate/)
+
 ### Vertical Trapdoors
 
 Coloque alçapões na vertical junto a paredes e escolha para que lado eles abrem.
@@ -103,7 +125,7 @@ Coloque alçapões na vertical junto a paredes e escolha para que lado eles abre
 - **Minecraft 1.20.1** · Forge e Fabric
 - **Minecraft 1.21.1** · NeoForge e Fabric
 - **Minecraft 26.1.2, 26.2 e 26.3** · NeoForge e Fabric
-- **Versão documentada** · 0.1.3
+- **Versão documentada** · 0.2.0
 
 [Abrir a documentação do Vertical Trapdoors](/pt-BR/mods/vertical-trapdoors/)
 
@@ -121,6 +143,6 @@ Estradas entre estruturas com terreno do Tectonic 3.0.28.
 
 Player pessoal para músicas ambientes e discos.
 
-Minecraft 1.20.1 (Forge) · 1.21.1 (NeoForge) · 0.3.0 · R-Ui Lib 0.11.0+
+Minecraft 1.20.1 (Forge) · 1.21.1 (NeoForge) · 0.3.1 · R-Ui Lib 0.12.0+
 
 [Better Radio](/pt-BR/mods/better-radio/)

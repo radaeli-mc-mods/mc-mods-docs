@@ -16,7 +16,7 @@ description: Requisitos, instalação e uma primeira construção estabilizada.
 
 1. Instale os requisitos.
 2. Coloque o JAR do mod na pasta `mods` do cliente e do servidor.
-3. Inicie o jogo. Os giroscópios ficam na aba criativa **Blocos funcionais**.
+3. Inicie o jogo. Os giroscópios ficam na aba criativa **Create Aeronautics: More Gyroscopes** e também em **Blocos funcionais**.
 
 ## Primeira construção estabilizada
 

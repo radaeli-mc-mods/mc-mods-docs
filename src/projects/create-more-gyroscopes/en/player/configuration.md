@@ -9,7 +9,7 @@ description: Every option in the mod configuration file.
 
 - **Format:** TOML
 - **Location:** the `config` folder of the game instance or server
-- **Applies to:** Create: More Gyroscopes 0.1.0, NeoForge 1.21.1
+- **Applies to:** Create Aeronautics: More Gyroscopes 0.1.0-beta.1, NeoForge 1.21.1
 - **Created:** when the game or server starts with the mod
 
 In multiplayer, the server's file decides how ships are stabilized. This file is not sent to players, so keep the client's copy identical if you change stress values, or goggles may show different numbers. Restart the game or server after editing.

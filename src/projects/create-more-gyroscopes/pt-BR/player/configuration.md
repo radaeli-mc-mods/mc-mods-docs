@@ -9,7 +9,7 @@ description: Todas as opções do arquivo de configuração do mod.
 
 - **Formato:** TOML
 - **Local:** pasta `config` da instância do jogo ou do servidor
-- **Vale para:** Create: More Gyroscopes 0.1.0, NeoForge 1.21.1
+- **Vale para:** Create Aeronautics: More Gyroscopes 0.1.0-beta.1, NeoForge 1.21.1
 - **Criação:** quando o jogo ou o servidor inicia com o mod
 
 No multiplayer, o arquivo do servidor define como as naves são estabilizadas. Esse arquivo não é enviado aos jogadores; se mudar valores de stress, mantenha a cópia do cliente igual, ou os óculos podem mostrar números diferentes. Reinicie o jogo ou o servidor depois de editar.

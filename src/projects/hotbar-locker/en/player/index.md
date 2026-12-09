@@ -7,10 +7,13 @@ description: Install Hotbar Locker and lock hotbar slots in game.
 
 ## Requirements
 
-- **Minecraft 1.20.1:** Forge 47.4.0.
-- **Minecraft 1.21.1:** Fabric Loader 0.16.9 and Fabric API 0.110.0+1.21.1, Forge 52.0.53, or NeoForge 21.1.236.
+- **Minecraft 1.20.1:** Fabric Loader 0.17.2 + Fabric API 0.92.6+1.20.1, or Forge 47.4.0 (Java 17).
+- **Minecraft 1.21.1:** Fabric Loader 0.16.9 + Fabric API 0.110.0+1.21.1, Forge 52.0.53, or NeoForge 21.1.236 (Java 21).
+- **Minecraft 26.1.2:** Fabric Loader 0.20.1 + Fabric API 0.155.3+26.1.2, or NeoForge 26.1.2.124 (Java 25).
+- **Minecraft 26.2:** Fabric Loader 0.20.1 + Fabric API 0.161.0+26.2, or NeoForge 26.2.0.93 (Java 25).
+- **Minecraft 26.3:** Fabric Loader 0.20.1 + Fabric API 0.162.0+26.3, or NeoForge 26.3.0.83 (Java 25).
 - Install the mod on both the client and server.
-- Create is optional. On Minecraft 1.21.1, Hotbar Locker also protects locked slots from Create Toolbox equipment.
+- Create is optional. On Minecraft 1.20.1 (Forge) and 1.21.1 (Fabric, Forge, and NeoForge), Hotbar Locker also protects locked slots from Create Toolbox equipment.
 
 ## Lock a slot
 
