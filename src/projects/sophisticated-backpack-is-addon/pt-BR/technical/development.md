@@ -5,14 +5,14 @@ description: Compile os três targets e execute testes de lógica, redes nativas
 
 # Build e verificação do artefato
 
-O código usa builds independentes para Forge 1.20.1 (Java 17), NeoForge 1.21.1 (Java 21) e NeoForge 26.1.2 (Java 25). Instale os três JDKs e Node.js para o verificador de artefatos. O wrapper Gradle da raiz coordena os targets:
+O código usa builds independentes para Forge 1.20.1 (Java 17), NeoForge 1.21.1 (Java 21) e NeoForge 26.1.2 e 26.3 (Java 25). Instale os três JDKs e Node.js para o verificador de artefatos. O wrapper Gradle da raiz coordena os targets:
 
 ```powershell
 .\gradlew.bat checkAll
 .\gradlew.bat buildAll
 ```
 
-`checkAll` executa os testes Java comuns e as verificações de cada target. `buildAll` também compila e inspeciona os três JARs de distribuição. Não exige `clean`. Identidade e versão vêm do `gradle.properties` da raiz; `-Pmod_version=<versão>` é propagado a todos os targets.
+`checkAll` executa os testes Java comuns e as verificações de cada target. `buildAll` também compila e inspeciona os quatro JARs de distribuição. Não exige `clean`. Identidade e versão vêm do `gradle.properties` da raiz; `-Pmod_version=<versão>` é propagado a todos os targets.
 
 Os JARs de distribuição ficam em `targets/<minecraft>/<loader>/build/libs/`. As fontes Java comuns e as texturas compatíveis são incluídas em cada artefato. Os mods de armazenamento e as fixtures de integração não são incorporados.
 
@@ -35,6 +35,20 @@ Relatórios XML e HTML JUnit ficam em `neoforge/build/test-results/<perfil>` e `
 
 O perfil `all` também inicia dois JVMs separados sobre o mesmo mundo de teste. O primeiro salva mochilas com reservas conhecidas e entregas incertas; o segundo verifica o conteúdo dos backends, recupera os recursos conhecidos uma vez e mantém entregas incertas em quarentena. `runRestartVerify` executa as duas fases. Relatórios XML nativos e logs ficam em `neoforge/build/reports/restart/<fase>`. Os hooks de preservação do mundo são exclusivos dos testes e não entram no JAR de produção.
 
+## Dependências e perfis NeoForge 26.3
+
+O build usa NeoForge 26.3.0.119, Java 25, ModDevGradle 2.0.151 e Gradle 9.4.0, com manifestos próprios em `targets/26.3`. Oferece suporte a AE2, Tom's Simple Storage e Integrated Dynamics. Refined Storage, SCC, Applied Flux e Refined Types não têm versão para Minecraft 26.3; um upgrade vinculado a uma rede ausente mantém o vínculo e fica inativo.
+
+Os perfis são `none`, `ae2`, `toms`, `dynamics`, `integrated`, `terminals`, `full` e `all`, com as mesmas verificações e locais de relatório do 26.1.2.
+
+Uma tarefa separada abre o cliente real com todos os backends, executa um roteiro com mouse, teclado e digitação e compara o que o cliente desenha com o que o servidor integrado guarda. Ela precisa de uma tela, por isso não faz parte de `check` nem do CI. A partir de `targets/26.3`:
+
+```powershell
+.\gradlew.bat :neoforge:runClientSmoke -PbackendProfile=all
+```
+
+O roteiro cobre os modelos dos treze upgrades em cada estado de vínculo, todas as abas e seus botões, o Remote Terminal nas três redes, a lista de receitas do Remote Crafting, a animação de vínculo e as variantes de mochila. O relatório e as capturas ficam em `neoforge/build/reports/client-smoke`.
+
 ## Verificações dos artefatos
 
 Na raiz do repositório:
@@ -43,6 +57,7 @@ Na raiz do repositório:
 .\gradlew.bat verify-forge-1.20.1
 .\gradlew.bat verify-neoforge-1.21.1
 .\gradlew.bat verify-neoforge-26.1.2
+.\gradlew.bat verify-neoforge-26.3
 ```
 
 O verificador confere metadados, identidade de Minecraft e loader, versão, bytecode, nove upgrades, receitas, tags, traduções, modelos, referências locais a texturas, Mixins e ausência de código de dependências e fixtures.
@@ -70,7 +85,7 @@ O addon 26.1.2 exige Integrated Dynamics 1.37.1 ou mais recente. A versão fixad
 
 ## Atualizações dos ingredientes do crafting remoto
 
-Nos três targets, a ponte de preenchimento remoto invalida o cache nativo da grade antes de escrever cada ingrediente. O handler Sophisticated fixado recalcula a receita dentro do método de escrita antes de limpar esse cache. A invalidação antecipada permite que uma grade parcial já exibida produza seu resultado nativo assim que o ingrediente faltante chega. A busca manual e as transferências SINGLE/MAX do visualizador usam a mesma ponte, independentemente do backend de armazenamento. A seleção do resultado, o consumo da saída e os recipientes devolvidos continuam sob responsabilidade do Sophisticated.
+Em todos os targets, a ponte de preenchimento remoto invalida o cache nativo da grade antes de escrever cada ingrediente. O handler Sophisticated fixado recalcula a receita dentro do método de escrita antes de limpar esse cache. A invalidação antecipada permite que uma grade parcial já exibida produza seu resultado nativo assim que o ingrediente faltante chega. A busca manual e as transferências SINGLE/MAX do visualizador usam a mesma ponte, independentemente do backend de armazenamento. A seleção do resultado, o consumo da saída e os recipientes devolvidos continuam sob responsabilidade do Sophisticated.
 
 ## Perfis Integrated no Forge e NeoForge 1.21.1
 

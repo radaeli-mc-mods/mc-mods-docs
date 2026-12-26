@@ -83,6 +83,12 @@ Os eixos seguem a grade de blocos da nave.
 
 Sem sinal, a correção é total. Intensidade 15 libera toda a parcela daquele giroscópio; valores intermediários liberam parte dela. Em uma nave mista, a parcela de cada giroscópio é proporcional às suas unidades e à velocidade. O **Mini Giroscópio** ignora o lado em que está montado. As faixas da base acendem com o sinal.
 
+## Variantes sem eixo
+
+- **Electric Gyroscope** é montado no piso ou teto e usa Forge Energy. Consome 20 FE/t em carga máxima e 2 FE/t em repouso por padrão. O buffer de 500 FE é perdido ao quebrar.
+- **Mini Battery Gyroscope** é montado em qualquer face. Carregue a bateria de 90.000 FE antes do voo. Em carga máxima de 5 FE/t dura 15 minutos e mantém a carga ao quebrar. A barra do item e os óculos mostram a carga.
+- **Passive Gyroscope** é montado no piso ou teto e amortece pitch, roll e yaw sem energia. Ele não nivela a nave ativamente.
+
 ## Tela de configuração
 
 Clique com o botão direito em um giroscópio com a mão vazia para abrir a tela dele.

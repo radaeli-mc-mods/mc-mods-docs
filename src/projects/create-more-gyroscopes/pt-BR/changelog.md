@@ -7,6 +7,39 @@ description: "Histórico de versões de Create Aeronautics: More Gyroscopes."
 
 [Changelog original](https://github.com/radaeli-mc-mods/mc-more-gyroscopes/blob/main/CHANGELOG.md)
 
+## [0.5.0] - 2026-12-22
+
+### Alterado
+
+- Os sete giroscópios e o Gyro Controller receberam estruturas de ferro industrial com chanfros, colunas de canto lisas e acabamentos próprios para cada fonte de energia.
+- Rotores de latão acima de 64 RPM exibem rastros dourados e rotação visual mais rápida.
+- As barras de redstone foram redesenhadas e também aparecem nos itens do inventário.
+
+## [0.4.1-beta.1] - 2026-12-16
+
+### Corrigido
+
+- A Wrench do Create gira os blocos quando possível e permite recolhê-los com Shift + clique direito. O Mini Battery Gyroscope mantém a carga.
+
+## [0.4.0-beta.1] - 2026-12-14
+
+### Adicionado
+
+- **Electric Gyroscope** usa Forge Energy, com consumo padrão de 20 FE/t em carga máxima e 2 FE/t em repouso. O buffer padrão é 500 FE, com mínimo de dez vezes o consumo máximo, e é perdido ao quebrar o bloco.
+- **Mini Battery Gyroscope** pode ser montado em qualquer face sem eixo. Armazena 90.000 FE, equivalentes a 15 minutos a 5 FE/t, consome carga apenas em naves ativas e mantém a carga ao ser quebrado. A carga aparece na barra de seis segmentos, no item e nos óculos.
+- **Passive Gyroscope** amortece pitch, roll e yaw sem energia ou nivelamento ativo.
+
+## [0.3.0-beta.2] - 2026-12-10
+
+### Adicionado
+
+- O controle por Redstone Link ajusta inclinação, rigidez, direção e limite de força. Ao desligar o sinal, a configuração original volta a valer. Arraste itens do inventário ou JEI para definir frequências.
+
+### Alterado
+
+- Os rotores dos modelos Mini e Slab receberam contrapesos e buchas. O Mini passou de 8 para 10 pixels de altura e seu rotor nas paredes aponta para fora.
+- R-Ui Lib 0.14.0 ou superior passou a ser necessário no cliente.
+
 ## [Unreleased]
 
 ### Adicionado

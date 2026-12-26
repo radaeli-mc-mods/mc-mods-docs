@@ -153,3 +153,7 @@ Um pedestal que segura uma mesa no chão, na parede ou no teto, mesmo sem nada a
 - Um painel unido se mantém enquanto qualquer uma das mesas estiver num suporte ou tiver apoio sólido, então dá para estender mesas sobre o vazio a partir da que está no suporte. Ao remover o último apoio, as mesas sem apoio caem com seus módulos.
 - O suporte não é um dispositivo da rede. Coloque um [Wire Connector](avionics-network) nele e um fio alimenta todo o painel que ele sustenta.
 - Gire com a Wrench; agachar + Wrench recolhe.
+
+## EICAS Screen Tile
+
+O módulo experimental fabricável 1×1 une tiles adjacentes do mesmo acabamento. Clique direito para editar páginas e posicionar barras, arcos, leituras, grupos de barras, rótulos e a lista CAS. Selecione fontes da rede ou alertas aviônicos. O tile superior esquerdo guarda o layout. Acabamentos diferentes mantêm telas separadas. Os limites padrão são 6×6 tiles, seis páginas e 32 widgets por página.

@@ -40,6 +40,10 @@ A screen can use its own `UiTheme`. A custom theme combines a `UiPalette` of sem
 
 Sliders support a single handle or an optional range with a lower and upper value. Values are clamped and snapped to the configured step; range handles cannot cross. The focused handle can be changed with Space, and keyboard controls adjust its value.
 
+The change callback runs on every pixel of a drag. For work that should wait until the player settles, such as sending a packet, use `setOnCommit(value -> ...)` (since 0.15.0).
+
+While its content is taller than the viewport, `ScrollView` keeps the scrollbar in a lane of its own in every theme. Do not reserve space for the bar in your rows.
+
 ## Item filters
 
 `ItemSlot` holds a one-item reference and can be cleared. JEI integration is optional. `InventoryGrid.playerInventory()` displays the player's inventory and hotbar; custom containers can use `InventoryGrid` too. In custom interaction mode, the consumer handles writes and server synchronization.

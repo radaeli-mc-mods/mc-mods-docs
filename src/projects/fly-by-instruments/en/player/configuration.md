@@ -45,6 +45,33 @@ wireMaxPoints = 32
 # Default: 8
 # Range: 1 ~ 64
 wireBlocksPerItem = 8
+#Ticks to retain scanner contacts; 0 keeps only the latest scan.
+# Default: 20
+# Range: 0 ~ 100
+terrainScannerMemoryTicks = 20
+#Maximum GPWS terrain look-ahead in blocks; 0 disables it.
+# Default: 256
+# Range: 0 ~ 1024
+terrainLookaheadMaxDistance = 256
+#Allow panel silence to mute PULL UP.
+# Default: false
+calloutSilenceMutesPullUp = false
+#Maximum panel tilt in degrees, rounded down to 5° steps.
+# Default: 45
+# Range: 0 ~ 75
+tableTiltMaxDegrees = 45
+#Maximum cells per side of a fused EICAS screen.
+# Default: 6
+# Range: 1 ~ 6
+eicasMaxScreenCells = 6
+#Maximum pages per EICAS screen.
+# Default: 6
+# Range: 1 ~ 6
+eicasMaxPages = 6
+#Maximum widgets per EICAS page.
+# Default: 32
+# Range: 1 ~ 64
+eicasMaxWidgetsPerPage = 32
 ```
 
 | Key | Type | Default | Accepted values (inclusive) | Effect |
@@ -57,7 +84,14 @@ wireBlocksPerItem = 8
 | `wireMaxSpan` | Integer | 24 | 2–64 | Longest span between consecutive wire nodes, in blocks. |
 | `wireMaxPoints` | Integer | 32 | 2–128 | Maximum points in a wire route, including both ends. |
 | `wireBlocksPerItem` | Integer | 8 | 1–64 | Wire length per item, in blocks; item cost rounds up. |
+| `terrainScannerMemoryTicks` | Integer | 20 | 0-100 | Ticks to retain scanner contacts; 0 keeps only the latest scan. |
+| `terrainLookaheadMaxDistance` | Integer | 256 | 0-1024 | Maximum GPWS terrain look-ahead in blocks; 0 disables it. |
+| `calloutSilenceMutesPullUp` | Boolean | false | true / false | Allow panel silence to mute PULL UP. |
+| `tableTiltMaxDegrees` | Integer | 45 | 0-75 | Maximum panel tilt in degrees, rounded down to 5° steps. |
+| `eicasMaxScreenCells` | Integer | 6 | 1-6 | Maximum cells per side of a fused EICAS screen. |
+| `eicasMaxPages` | Integer | 6 | 1-6 | Maximum pages per EICAS screen. |
+| `eicasMaxWidgetsPerPage` | Integer | 32 | 1-64 | Maximum widgets per EICAS page. |
 
-All keys are top-level integers. There are no groups, lists, string identifiers or enum values in this file. No separate client/common configuration file is registered by the mod.
+All keys are top-level values. There are no groups, lists or enum values in this file. No separate client/common configuration file is registered by the mod.
 
 Per-device ranges, frequencies, aperture, sensitivity, panel indications and waypoints are saved with the devices, not in this file. Wiring View and Ponder keys are set in Minecraft Controls. See the [Ponder tutorials](ponder) and functional player guides.

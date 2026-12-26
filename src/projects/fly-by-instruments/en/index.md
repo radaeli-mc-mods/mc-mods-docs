@@ -9,7 +9,7 @@ description: Avionics sensors, redstone outputs, and CC:Tweaked interfaces for C
 
 Aeronautics: Fly by Instruments adds avionics blocks for Create Aeronautics ships. Radar Altimeters and Terrain Scanners measure the world around a craft and expose readings through redstone and CC:Tweaked. The Avionics Computer turns sensor readings into GPWS alerts, while a Modular Table combines warning lamps, buzzers, cockpit controls and an FMS. Attitude instruments add an artificial horizon, and the System Probe and Gauge Module watch fuel, batteries and Create stress.
 
-**Documentation reflects Aeronautics: Fly by Instruments 0.5.0-beta.6** · Minecraft 1.21.1 · NeoForge.
+**Documentation reflects Aeronautics: Fly by Instruments 0.6.0-beta.5** · Minecraft 1.21.1 · NeoForge.
 
 ![Radar Altimeter model](../assets/radar-altimeter.png)
 

@@ -71,7 +71,7 @@ export default defineConfig({
               { text: 'Vertical Trapdoors', link: '/en/mods/vertical-trapdoors/' },
               { text: 'Grates and Crates', link: '/en/mods/copycat-grate/' },
               { text: 'Hotbar Locker', link: '/en/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', link: '/en/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.12.0-beta.1', link: '/en/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -119,14 +119,14 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/roadweaver-tectonic3/': [
-            { text: 'RoadWeaver - 2.4.1-1.21.1', items: [{ text: 'Overview', link: '/en/mods/roadweaver-tectonic3/' }, { text: 'Changelog', link: '/en/mods/roadweaver-tectonic3/changelog' }] },
+            { text: 'RoadWeaver - 2.4.1', items: [{ text: 'Overview', link: '/en/mods/roadweaver-tectonic3/' }, { text: 'Changelog', link: '/en/mods/roadweaver-tectonic3/changelog' }] },
             { text: 'For players', items: [
               { text: 'Install and use', link: '/en/mods/roadweaver-tectonic3/player/' },
               { text: 'Configuration', link: '/en/mods/roadweaver-tectonic3/player/configuration' }
             ] }
           ],
           '/en/mods/r-ui-lib/': [
-            { text: 'R-Ui Lib - 0.13.0', items: [
+            { text: 'R-Ui Lib - 0.15.0', items: [
               { text: 'Overview', link: '/en/mods/r-ui-lib/' },
               { text: 'Changelog', link: '/en/mods/r-ui-lib/changelog' }
             ] },
@@ -143,7 +143,7 @@ export default defineConfig({
             },
           ],
           '/en/mods/fly-by-instruments/': [
-            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.6', items: [
+            { text: 'Aeronautics: Fly by Instruments - 0.6.0-beta.5', items: [
               { text: 'Overview', link: '/en/mods/fly-by-instruments/' },
               { text: 'Changelog', link: '/en/mods/fly-by-instruments/changelog' }
             ] },
@@ -197,7 +197,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/create-more-gyroscopes/': [
-            { text: 'Create Aeronautics: More Gyroscopes - 0.1.0-beta.1', items: [
+            { text: 'Create Aeronautics: More Gyroscopes - 0.5.0', items: [
               { text: 'Overview', link: '/en/mods/create-more-gyroscopes/' },
               { text: 'Changelog', link: '/en/mods/create-more-gyroscopes/changelog' }
             ] },
@@ -219,7 +219,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.12.0-beta.1', items: [
               { text: 'Overview', link: '/en/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/en/mods/sophisticated-backpack-is-addon/changelog' }
             ] },
@@ -263,7 +263,7 @@ export default defineConfig({
               { text: 'Vertical Trapdoors', link: '/pt-BR/mods/vertical-trapdoors/' },
               { text: 'Grates and Crates', link: '/pt-BR/mods/copycat-grate/' },
               { text: 'Hotbar Locker', link: '/pt-BR/mods/hotbar-locker/' },
-              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
+              { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.12.0-beta.1', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' }
             ]
           }
         ],
@@ -311,14 +311,14 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/roadweaver-tectonic3/': [
-            { text: 'RoadWeaver - 2.4.1-1.21.1', items: [{ text: 'Visão geral', link: '/pt-BR/mods/roadweaver-tectonic3/' }, { text: 'Changelog', link: '/pt-BR/mods/roadweaver-tectonic3/changelog' }] },
+            { text: 'RoadWeaver - 2.4.1', items: [{ text: 'Visão geral', link: '/pt-BR/mods/roadweaver-tectonic3/' }, { text: 'Changelog', link: '/pt-BR/mods/roadweaver-tectonic3/changelog' }] },
             { text: 'Para jogadores', items: [
               { text: 'Instalar e usar', link: '/pt-BR/mods/roadweaver-tectonic3/player/' },
               { text: 'Configurações', link: '/pt-BR/mods/roadweaver-tectonic3/player/configuration' }
             ] }
           ],
           '/pt-BR/mods/r-ui-lib/': [
-            { text: 'R-Ui Lib - 0.13.0', items: [
+            { text: 'R-Ui Lib - 0.15.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/r-ui-lib/' },
               { text: 'Changelog', link: '/pt-BR/mods/r-ui-lib/changelog' }
             ] },
@@ -335,7 +335,7 @@ export default defineConfig({
             },
           ],
           '/pt-BR/mods/fly-by-instruments/': [
-            { text: 'Aeronautics: Fly by Instruments - 0.5.0-beta.6', items: [
+            { text: 'Aeronautics: Fly by Instruments - 0.6.0-beta.5', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/fly-by-instruments/' },
               { text: 'Changelog', link: '/pt-BR/mods/fly-by-instruments/changelog' }
             ] },
@@ -389,7 +389,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/create-more-gyroscopes/': [
-            { text: 'Create Aeronautics: More Gyroscopes - 0.1.0-beta.1', items: [
+            { text: 'Create Aeronautics: More Gyroscopes - 0.5.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/create-more-gyroscopes/' },
               { text: 'Changelog', link: '/pt-BR/mods/create-more-gyroscopes/changelog' }
             ] },
@@ -411,7 +411,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/sophisticated-backpack-is-addon/': [
-            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.10.0', items: [
+            { text: 'Sophisticated Backpacks - Digital Storages Expansion - 0.12.0-beta.1', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/sophisticated-backpack-is-addon/' },
               { text: 'Changelog', link: '/pt-BR/mods/sophisticated-backpack-is-addon/changelog' }
             ] },

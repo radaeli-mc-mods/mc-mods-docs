@@ -19,6 +19,8 @@ Os exemplos incluídos cobrem controles básicos, entradas, layouts, dados, stat
 
 Com o JEI instalado, slots compatíveis podem aceitar itens arrastados. O exemplo de seleção também mostra como referenciar um item do inventário sem removê-lo.
 
+Com o Create instalado, a paleta ganha a categoria **Create** com `frequencyslots` e o exemplo **Create — Redstone Link frequency**. O inspetor edita o espaçamento e alterna a **Orientation**; em Preview, arraste, clique ou use shift + clique nos itens do picker de inventário, ou arraste do JEI. Sem o Create, a categoria e o exemplo ficam ocultos, e layouts salvos com o par mostram o aviso "Requires Create". No VS Code, **R-Ui Lib: Run Forge Client with Create** e **R-Ui Lib: Run NeoForge Client with Create** iniciam um cliente de desenvolvimento com Create e JEI na pasta separada `runs/create`.
+
 ## Salvar e carregar
 
 Salve um layout nomeado pela barra superior. Os layouts ficam em `config/r_ui_lib/ui-playground/` dentro da pasta do jogo. A janela **Load** lista os exemplos incluídos e os layouts salvos. Callbacks demonstrativos são criados pelo playground e não são gravados no JSON.

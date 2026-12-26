@@ -26,7 +26,7 @@ Sensores aviônicos, instrumentos de atitude e interfaces CC:Tweaked para Create
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Versão:** 0.5.0-beta.6
+- **Versão:** 0.6.0-beta.5
 - **Guias:** sensores, instrumentos de atitude, aviônicos, cabeamento, tutoriais Ponder, configurações e Computer Craft
 
 [Abrir a documentação de Aeronautics: Fly by Instruments](/pt-BR/mods/fly-by-instruments/)
@@ -66,11 +66,11 @@ Altere a curva de pressão do ar do Sable ao vivo, por dimensão, sem reiniciar 
 
 ### Create Aeronautics: More Gyroscopes
 
-Giroscópios autonivelantes em quatro formatos para construções do Create Aeronautics.
+Giroscópios autonivelantes em sete variantes para construções do Create Aeronautics.
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Versão:** 0.1.0-beta.1
+- **Versão:** 0.5.0
 - **Guias:** formatos de giroscópio, controle por redstone e configurações
 
 [Abrir a documentação de Create Aeronautics: More Gyroscopes](/pt-BR/mods/create-more-gyroscopes/)
@@ -90,9 +90,9 @@ Solicite produtos pelo Stock Keeper usando receitas e conexões de ingredientes 
 
 Conecte upgrades de mochila ao AE2, Refined Storage, Tom's Simple Storage, Integrated Dynamics ou SCC nas versões compatíveis.
 
-- **Versão:** 0.10.0
-- **Minecraft:** 1.20.1, 1.21.1 e 26.1.2
-- **Loaders:** Forge para 1.20.1; NeoForge para 1.21.1 e 26.1.2
+- **Versão:** 0.12.0-beta.1
+- **Minecraft:** 1.20.1, 1.21.1, 26.1.2 e 26.3
+- **Loaders:** Forge para 1.20.1; NeoForge para 1.21.1, 26.1.2 e 26.3
 - **Guias:** vínculo, filtros, Remote Crafting e configurações
 
 [Abrir a documentação de Digital Storage Expansion](/pt-BR/mods/sophisticated-backpack-is-addon/)
@@ -131,11 +131,11 @@ Coloque alçapões na vertical junto a paredes e escolha para que lado eles abre
 
 ### RoadWeaver
 
-Estradas entre estruturas com terreno do Tectonic 3.0.28.
+Estradas entre estruturas com terreno do Tectonic v3.
 
-- **Minecraft:** 1.21.1
-- **Loader:** NeoForge
-- **Versão:** 2.4.1-1.21.1
+- **Minecraft:** 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3
+- **Loaders:** Forge e Fabric para 1.20.1; NeoForge e Fabric para 1.21.1, 26.1.2, 26.2 e 26.3
+- **Versão:** 2.4.1
 
 [Abrir documentação do fork](/pt-BR/mods/roadweaver-tectonic3/)
 

@@ -5,7 +5,7 @@ description: Link a remote upgrade to AE2, Refined Storage, or Tom's Simple Stor
 
 # Linking
 
-Each remote upgrade stores its own link to one network endpoint. All twelve upgrade types use the same linking method; each type can link to Applied Energistics 2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels. On NeoForge 1.21.1 with SCC 1.5.3+, or 26.1.2 with SCC 1.6.5, they can also link to Super Cool Calculator. You do not need a network-specific version of the upgrade.
+Each remote upgrade stores its own link to one network endpoint. All thirteen upgrade types use the same linking method; each type can link to Applied Energistics 2, Refined Storage, Tom's Simple Storage, or Integrated Dynamics with Integrated Tunnels. On NeoForge 1.21.1 with SCC 1.5.3+, or 26.1.2 with SCC 1.6.5, they can also link to Super Cool Calculator. Refined Storage and Super Cool Calculator are not available on NeoForge 26.3. You do not need a network-specific version of the upgrade.
 
 ## Link an upgrade
 
@@ -34,7 +34,7 @@ The player must be allowed to interact with the block and access the network. Ne
 
 ## Integrated Dynamics
 
-Available on Forge 1.20.1 and NeoForge 1.21.1/26.1.2 with Integrated Dynamics and Integrated Tunnels.
+Available on Forge 1.20.1 and NeoForge 1.21.1/26.1.2/26.3 with Integrated Dynamics and Integrated Tunnels.
 
 1. Connect an **Omni-Directional Connector** to your Integrated network and connect item or fluid interfaces to the storage you want to use.
 2. Hold a remote upgrade and **Shift-right-click the Omni**, or another connected functional part on the same network. Plain cables cannot be linked.
@@ -52,4 +52,8 @@ An upgrade can report that its network is unavailable if the backend mod is miss
 
 If a delivery cannot be confirmed, the upgrade keeps its pending resource record and pauses automatic retries. Relinking and unlinking remain blocked while that record exists.
 
-Integrated Tunnels is required for these transfers. All twelve remote upgrades can use the linked network, including Remote Pump for fluids.
+Integrated Tunnels is required for these transfers. All thirteen remote upgrades can use the linked network, including Remote Pump for fluids.
+
+## Infinity Boosters
+
+With AE Infinity Booster or RS Infinity Booster installed, an Infinity Card in the linked network extends access across the same dimension. A Dimension Card extends access across dimensions. The card must be in use on the network.

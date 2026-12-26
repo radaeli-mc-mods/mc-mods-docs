@@ -153,3 +153,7 @@ A pedestal that holds a table on floors, walls or ceilings, even with nothing be
 - A joined panel stays up while any one of its tables sits on a holder or has solid support, so you can extend tables over empty space from the one on the holder. Remove the last support and the unsupported tables drop with their modules.
 - A holder is not a device of its own. Put a [Wire Connector](avionics-network) on it and one wire feeds the whole panel it carries.
 - Rotate it with a Wrench; sneak + Wrench picks it up.
+
+## EICAS Screen Tile
+
+The experimental, craftable 1×1 tile joins adjacent tiles of the same finish into a screen. Right-click to edit pages and place bars, arcs, readouts, bar groups, labels and the CAS alert list. Select network sources or use the avionics alerts. A tile with the top-left position owns the layout. Different finishes keep screens separate. The default maximum is 6×6 tiles, six pages and 32 widgets per page.

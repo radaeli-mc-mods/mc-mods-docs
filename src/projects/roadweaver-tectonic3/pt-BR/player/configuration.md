@@ -1,6 +1,6 @@
 # Configurações
 
-RoadWeaver 2.4.1-1.21.1 — NeoForge 1.21.1.
+Estas configurações são as mesmas em todas as versões do Minecraft e loaders suportados.
 
 ## Arquivo principal
 

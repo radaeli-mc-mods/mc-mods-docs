@@ -1,21 +1,27 @@
 ---
 title: "Create Aeronautics: More Gyroscopes"
-description: "Giroscópios autonivelantes em quatro formatos para construções do Create Aeronautics."
+description: "Giroscópios autonivelantes em sete variantes para construções do Create Aeronautics."
 ---
 
 # Create Aeronautics: More Gyroscopes
 
 [![CurseForge](https://cf.way2muchnoise.eu/title/1840426.svg)](https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-more-gyroscopes)
 
-Create Aeronautics: More Gyroscopes nivela suas naves do Create Aeronautics com giroscópios que combinam com a construção. Escolha o **bloco inteiro**, a **meia-laje**, o modelo **em linha**, com mancais de ferro abertos, que fica no meio de uma linha de eixos ou o **mini** giroscópio que gruda em qualquer face. Formatos menores estabilizam menos e consomem menos stress, e todos os giroscópios de uma nave trabalham juntos.
+Create Aeronautics: More Gyroscopes nivela suas naves do Create Aeronautics com giroscópios que combinam com a construção. Escolha estabilização cinética, elétrica, por bateria ou passiva. Escolha o **bloco inteiro**, a **meia-laje**, o modelo **em linha**, com mancais de ferro abertos, que fica no meio de uma linha de eixos ou o **mini** giroscópio que gruda em qualquer face. Formatos menores estabilizam menos e consomem menos stress, e todos os giroscópios de uma nave trabalham juntos.
 
-**Esta documentação corresponde à versão 0.1.0-beta.1 de Create Aeronautics: More Gyroscopes.**
+**Esta documentação corresponde à versão 0.5.0 de Create Aeronautics: More Gyroscopes.**
 
 | Minecraft | Loader | Requisitos |
 | --- | --- | --- |
 | 1.21.1 | NeoForge 21.1.236 ou mais recente | Create 6.0.10 ou mais recente; Create Aeronautics 1.3 ou mais recente; Sable 2.0.5 ou mais recente, abaixo de 2.1 |
 
 Instale o mod no cliente e no servidor.
+
+![Giroscópios cinéticos](../assets/kinetic.png)
+
+![Giroscópios elétrico, de bateria e passivo](../assets/shaftless.png)
+
+![Gyro Controller](../assets/controller.png)
 
 ## Para jogadores
 

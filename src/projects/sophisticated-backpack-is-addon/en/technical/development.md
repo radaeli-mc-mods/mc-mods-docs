@@ -5,14 +5,14 @@ description: Build the three Minecraft targets and run unit tests, native networ
 
 # Build and artifact checks
 
-The source tree has independent builds for Forge 1.20.1 (Java 17), NeoForge 1.21.1 (Java 21), and NeoForge 26.1.2 (Java 25). Install all three JDKs, plus Node.js for the artifact verifier. The root Gradle wrapper coordinates the targets:
+The source tree has independent builds for Forge 1.20.1 (Java 17), NeoForge 1.21.1 (Java 21), and NeoForge 26.1.2 and 26.3 (Java 25). Install all three JDKs, plus Node.js for the artifact verifier. The root Gradle wrapper coordinates the targets:
 
 ```powershell
 .\gradlew.bat checkAll
 .\gradlew.bat buildAll
 ```
 
-`checkAll` runs the common Java tests and each target's checks. `buildAll` also builds and inspects all three distribution JARs. It does not require `clean`. Project identity and version come from the root `gradle.properties`; `-Pmod_version=<version>` propagates to every target.
+`checkAll` runs the common Java tests and each target's checks. `buildAll` also builds and inspects all four distribution JARs. It does not require `clean`. Project identity and version come from the root `gradle.properties`; `-Pmod_version=<version>` propagates to every target.
 
 Distribution JARs are written to `targets/<minecraft>/<loader>/build/libs/`. Common Java sources and compatible textures are included in each artifact. Backend mods and integration fixtures are not bundled.
 
@@ -35,6 +35,20 @@ JUnit XML and HTML reports are under `neoforge/build/test-results/<profile>` and
 
 The `all` check also starts two separate JVMs against the same test world. The first saves backpacks with known reservations and uncertain deliveries; the second verifies native backend contents, restores known resources once, and keeps uncertain deliveries quarantined. `runRestartVerify` runs both phases. Their native XML reports and logs are in `neoforge/build/reports/restart/<phase>`. Test-only world-preservation hooks are excluded from the production JAR.
 
+## NeoForge 26.3 dependencies and profiles
+
+The build uses NeoForge 26.3.0.119, Java 25, ModDevGradle 2.0.151, and Gradle 9.4.0, with its own manifests under `targets/26.3`. It supports AE2, Tom's Simple Storage, and Integrated Dynamics. Refined Storage, SCC, Applied Flux, and Refined Types have no version for Minecraft 26.3; an upgrade linked to an absent network keeps its link and stays inactive.
+
+Profiles are `none`, `ae2`, `toms`, `dynamics`, `integrated`, `terminals`, `full`, and `all`, with the same checks and report locations as 26.1.2.
+
+A separate task opens the real client with every backend, plays a script with mouse, keyboard, and text input, and compares what the client draws with what the integrated server stores. It needs a display, so it is not part of `check` or CI. From `targets/26.3`:
+
+```powershell
+.\gradlew.bat :neoforge:runClientSmoke -PbackendProfile=all
+```
+
+It covers the models of the thirteen upgrades in each link state, every upgrade tab and its buttons, Remote Terminal on the three networks, the Remote Crafting recipe list, the link animation, and the backpack variants. The report and captures are in `neoforge/build/reports/client-smoke`.
+
 ## Artifact checks
 
 From the repository root:
@@ -43,6 +57,7 @@ From the repository root:
 .\gradlew.bat verify-forge-1.20.1
 .\gradlew.bat verify-neoforge-1.21.1
 .\gradlew.bat verify-neoforge-26.1.2
+.\gradlew.bat verify-neoforge-26.3
 ```
 
 The verifier checks metadata, Minecraft and loader identity, version, bytecode, all nine upgrades, recipes, tags, translations, models, local texture references, Mixins, and exclusion of dependency code and test fixtures.
@@ -70,7 +85,7 @@ The 26.1.2 addon requires Integrated Dynamics 1.37.1 or newer. The pinned versio
 
 ## Remote crafting input updates
 
-On all three targets, the remote fill bridge invalidates the native crafting input cache before writing each ingredient. The pinned Sophisticated handler recalculates the recipe inside its write method before clearing that cache. Invalidating it first lets an already displayed partial grid produce its native result as soon as the missing ingredient arrives. Manual searches and SINGLE/MAX recipe-viewer transfers use the same bridge, independently of the storage backend. Native result selection, output consumption, and returned containers remain owned by Sophisticated.
+On every target, the remote fill bridge invalidates the native crafting input cache before writing each ingredient. The pinned Sophisticated handler recalculates the recipe inside its write method before clearing that cache. Invalidating it first lets an already displayed partial grid produce its native result as soon as the missing ingredient arrives. Manual searches and SINGLE/MAX recipe-viewer transfers use the same bridge, independently of the storage backend. Native result selection, output consumption, and returned containers remain owned by Sophisticated.
 
 ## Forge and NeoForge 1.21.1 Integrated profiles
 

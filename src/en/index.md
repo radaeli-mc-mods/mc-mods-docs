@@ -26,7 +26,7 @@ Avionics sensors, attitude instruments and CC:Tweaked interfaces for Create Aero
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Version:** 0.5.0-beta.6
+- **Version:** 0.6.0-beta.5
 - **Guides:** sensors, attitude instruments, avionics, wiring, Ponder tutorials, configuration, and Computer Craft
 
 [Open Aeronautics: Fly by Instruments documentation](/en/mods/fly-by-instruments/)
@@ -66,11 +66,11 @@ Change the Sable air pressure curve live, per dimension, without a reboot or a f
 
 ### Create Aeronautics: More Gyroscopes
 
-Self-leveling gyroscopes in four shapes for Create Aeronautics builds.
+Self-leveling gyroscopes in seven variants for Create Aeronautics builds.
 
 - **Minecraft:** 1.21.1
 - **Loader:** NeoForge
-- **Version:** 0.1.0-beta.1
+- **Version:** 0.5.0
 - **Guides:** gyroscope shapes, redstone control, and configuration
 
 [Open Create Aeronautics: More Gyroscopes documentation](/en/mods/create-more-gyroscopes/)
@@ -90,9 +90,9 @@ Request products through the Stock Keeper using recipes and ingredient connectio
 
 Connect backpack upgrades to AE2, Refined Storage, Tom's Simple Storage, Integrated Dynamics, or SCC where supported.
 
-- **Version:** 0.10.0
-- **Minecraft:** 1.20.1, 1.21.1, and 26.1.2
-- **Loaders:** Forge for 1.20.1; NeoForge for 1.21.1 and 26.1.2
+- **Version:** 0.12.0-beta.1
+- **Minecraft:** 1.20.1, 1.21.1, 26.1.2, and 26.3
+- **Loaders:** Forge for 1.20.1; NeoForge for 1.21.1, 26.1.2, and 26.3
 - **Guides:** linking, filters, Remote Crafting, and configuration
 
 [Open Digital Storage Expansion documentation](/en/mods/sophisticated-backpack-is-addon/)
@@ -131,11 +131,11 @@ Place trapdoors upright against walls and choose which way they open.
 
 ### RoadWeaver
 
-Roads between structures with Tectonic 3.0.28 terrain.
+Roads between structures with Tectonic v3 terrain.
 
-- **Minecraft:** 1.21.1
-- **Loader:** NeoForge
-- **Version:** 2.4.1-1.21.1
+- **Minecraft:** 1.20.1, 1.21.1, 26.1.2, 26.2, 26.3
+- **Loaders:** Forge and Fabric for 1.20.1; NeoForge and Fabric for 1.21.1, 26.1.2, 26.2, and 26.3
+- **Version:** 2.4.1
 
 [Open fork documentation](/en/mods/roadweaver-tectonic3/)
 

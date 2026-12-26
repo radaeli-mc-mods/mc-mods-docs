@@ -83,6 +83,12 @@ Axes follow the ship's block grid.
 
 No signal keeps full correction. Strength 15 releases that gyroscope's whole share; values in between release part of it. On a mixed ship each gyroscope's share is proportional to its units and speed. A **Mini Gyroscope** ignores the side it is mounted on. The strips on the base plate light up with the signal.
 
+## Shaftless variants
+
+- **Electric Gyroscope** mounts on floors or ceilings and uses Forge Energy. At full load it draws 20 FE/t by default and 2 FE/t at idle. Its 500 FE buffer is lost on break.
+- **Mini Battery Gyroscope** mounts on any face. Charge its 90,000 FE battery before flight. At 5 FE/t full load it lasts 15 minutes and retains charge when broken. The item bar and goggles show charge.
+- **Passive Gyroscope** mounts on floors or ceilings and damps pitch, roll and yaw without power. It does not actively level the ship.
+
 ## Configuration screen
 
 Right-click a gyroscope with an empty hand to open its screen.

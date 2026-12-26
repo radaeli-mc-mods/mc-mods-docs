@@ -5,7 +5,7 @@ description: Vincule um upgrade remoto ao AE2, Refined Storage ou Tom's Simple S
 
 # Vínculo
 
-Cada upgrade remoto guarda seu próprio vínculo com um ponto da rede. Os doze tipos usam o mesmo método: podem se conectar ao Applied Energistics 2, Refined Storage, Tom's Simple Storage ou Integrated Dynamics com Integrated Tunnels. Com SCC 1.5.3+ no NeoForge 1.21.1 ou SCC 1.6.5 no NeoForge 26.1.2, também podem se conectar ao Super Cool Calculator. Não é preciso obter uma variante do upgrade para cada rede.
+Cada upgrade remoto guarda seu próprio vínculo com um ponto da rede. Os treze tipos usam o mesmo método: podem se conectar ao Applied Energistics 2, Refined Storage, Tom's Simple Storage ou Integrated Dynamics com Integrated Tunnels. Com SCC 1.5.3+ no NeoForge 1.21.1 ou SCC 1.6.5 no NeoForge 26.1.2, também podem se conectar ao Super Cool Calculator. Refined Storage e Super Cool Calculator não estão disponíveis no NeoForge 26.3. Não é preciso obter uma variante do upgrade para cada rede.
 
 ## Vincular um upgrade
 
@@ -34,7 +34,7 @@ O jogador precisa ter permissão para interagir com o bloco e acessar a rede. A 
 
 ## Integrated Dynamics
 
-Disponível no Forge 1.20.1 e NeoForge 1.21.1/26.1.2 com Integrated Dynamics e Integrated Tunnels.
+Disponível no Forge 1.20.1 e NeoForge 1.21.1/26.1.2/26.3 com Integrated Dynamics e Integrated Tunnels.
 
 1. Conecte um **Omni-Directional Connector** à rede Integrated e conecte interfaces de itens ou fluidos aos armazenamentos que deseja usar.
 2. Segure um upgrade remoto e dê **Shift + clique direito no Omni**, ou em outra parte funcional conectada à mesma rede. Cabos simples não podem ser vinculados.
@@ -52,4 +52,8 @@ O upgrade pode indicar que a rede está indisponível se o mod de integração e
 
 Se uma entrega não puder ser confirmada, o upgrade mantém o registro do recurso pendente e pausa as tentativas automáticas. Troca e remoção do vínculo continuam bloqueadas enquanto esse registro existir.
 
-Integrated Tunnels é necessário para essas transferências. Os doze upgrades remotos podem usar a rede vinculada, incluindo Remote Pump para fluidos.
+Integrated Tunnels é necessário para essas transferências. Os treze upgrades remotos podem usar a rede vinculada, incluindo Remote Pump para fluidos.
+
+## Infinity Boosters
+
+Com AE Infinity Booster ou RS Infinity Booster instalado, uma Infinity Card em uso na rede vinculada permite acesso a qualquer distância na mesma dimensão. Uma Dimension Card permite acesso entre dimensões.

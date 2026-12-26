@@ -5,6 +5,36 @@ description: Histórico de versões da R-Ui Lib.
 
 # Changelog da R-Ui Lib
 
+## [0.15.0] - 2026-12-24
+
+### Adicionado
+
+- Adicionadas telas com slots reais do inventário, para que os mods deixem você tirar itens, usar shift + clique e soltá-los na mesma tela das configurações.
+- Adicionado o arraste de conteúdo entre controles, com Escape para cancelar, rolagem perto das bordas de uma lista e abas que abrem quando você para sobre elas.
+- Adicionada uma forma de telas com vários pares de frequência do Redstone Link escolherem qual deles o shift + clique preenche.
+- Adicionado um callback de slider que espera você soltar a alça.
+- Adicionada uma verificação automática de layout que autores de mods podem executar para encontrar botões cobertos e textos cortados.
+
+### Corrigido
+
+- Corrigida a barra de rolagem que cobria a borda direita das listas e recebia os cliques destinados aos botões ali.
+- Corrigidos os campos de texto que escondiam a dica em todos os temas, exceto o Workshop.
+- Corrigidas as quantidades dos itens que apareciam através de um diálogo aberto.
+
+## [0.14.1] - 2026-12-12
+
+### Corrigido
+
+- Corrigido o JEI, que não aparecia em telas da biblioteca abertas diretamente nem acompanhava uma tela cujo tamanho ou conteúdo mudava.
+
+## [0.14.0] - 2026-12-09
+
+### Adicionado
+
+- Adicionado um par de slots vermelho e azul para frequências do Redstone Link que os mods podem mostrar com o Create instalado, sem impedir que a biblioteca e esses mods carreguem sem o Create.
+- Adicionado o preenchimento dos slots de frequência arrastando, clicando ou usando shift + clique em um item do inventário, ou arrastando um item do JEI, com destaque verde nos slots de destino.
+- Adicionado um exemplo do Create ao playground de desenvolvimento, exibido apenas com o Create instalado.
+
 ## [0.13.0] - 2026-12-07
 
 ### Adicionado

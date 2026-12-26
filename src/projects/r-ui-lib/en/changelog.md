@@ -5,6 +5,36 @@ description: Release history for R-Ui Lib.
 
 # R-Ui Lib changelog
 
+## [0.15.0] - 2026-12-24
+
+### Added
+
+- Added screens with real inventory slots, so mods can let you take items out, shift-click them and drop them on the same screen as their settings.
+- Added dragging content between controls, with Escape to cancel, scrolling near the edges of a list and tabs that open when you rest on them.
+- Added a way for screens with several Redstone Link frequency pairs to choose which one a shift-click fills.
+- Added a slider callback that waits until you let go of the handle.
+- Added an automatic layout check that mod authors can run to find covered buttons and cut text.
+
+### Fixed
+
+- Fixed the scrollbar covering the right edge of lists and taking clicks meant for the buttons there.
+- Fixed text fields hiding their hint in every theme but Workshop.
+- Fixed item counts showing through an open dialog.
+
+## [0.14.1] - 2026-12-12
+
+### Fixed
+
+- Fixed JEI not showing on library screens opened directly, and not following a screen whose size or contents changed.
+
+## [0.14.0] - 2026-12-09
+
+### Added
+
+- Added a red and blue Redstone Link frequency slot pair that mods can show when Create is installed, while the library and its mods still load without Create.
+- Added filling the frequency slots by dragging, clicking, or shift-clicking an inventory item, or by dragging an item from JEI, with a green highlight on the target slots.
+- Added a Create example to the development playground, shown only when Create is installed.
+
 ## [0.13.0] - 2026-12-07
 
 ### Added

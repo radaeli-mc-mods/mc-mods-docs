@@ -5,6 +5,119 @@ description: "Release history for Aeronautics: Fly by Instruments."
 
 # Aeronautics: Fly by Instruments changelog
 
+Canonical source: [CHANGELOG.md](https://github.com/radaeli-mc-mods/mc-fly-by-instruments/blob/main/CHANGELOG.md).
+
+All notable changes to Aeronautics: Fly by Instruments are documented in this file.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
+project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [0.6.0-beta.5] - 2026-12-17
+
+### Added
+
+- Added the craftable **EICAS Screen Tile (Experimental)**, a table module whose tiles fuse into one systems screen of up to 6×6 cells: an editor lays out bars, arcs, readouts and the alert list over up to 6 pages, alerts blink until acknowledged and can bring their page up, pages switch from the screen, a Pushbutton, a Dial or CC:Tweaked, and text grows with each widget.
+- Added a **terrain map (TAWS)** to the Navigation Display's ARC page: with a Terrain Scanner on the aircraft, the loaded terrain around you shows green, amber and red by how far it is below or above the panel (finer with the Advanced scanner), drawn by your own client without costing the server. A TERRAIN or PULL UP alert brings it up on its own at the new 125-block range with a flashing red bezel. Turn it on from the display screen, a Pushbutton (new ND terrain action) or CC:Tweaked (`setNavTerrain`). The new 125 range moves the Dial Knob's ND range positions up by one, so a knob already set to a range now picks the next smaller one.
+- Added a **terrain look-ahead** to the Avionics Computer: with a front Terrain Scanner, GPWS also follows the flight path through the loaded terrain for up to 24 seconds (256 blocks by default), so a ridge or a thin tower beyond or between the scanner's rays still calls TERRAIN and PULL UP in time.
+
+- Added an **Items mode** to the System Probe: it reads any inventory (chests, Create Vaults through any of their blocks) as one fill level, optionally counting only the item types picked in a filter of nine slots, and raises its own `low_items` Systems alert like fuel and batteries do.
+
+### Changed
+
+- Changed both Terrain Scanners to turn their rays a little on every scan and remember what they saw for a second, which halves the gaps between rays over four scans for the same cost. In CC:Tweaked, a contact's `rayIndex` no longer points the same way every scan (use its direction), contacts gain `ageTicks`, and `terrain_scanner_scan_changed` fires when the nearest contact moves rather than on every scan.
+
+## [0.6.0-beta.4] - 2026-12-17
+
+### Added
+
+- Added the craftable **Turn Coordinator** in 1×1 and 2×2, a table instrument that reads the nearest Attitude Reference Unit: a miniature aircraft banks with the turn rate and meets its L / R mark at a standard rate you set (3°/s by default), a ball shows the slip, and the 2×2 adds a digital rate readout, with Day / Night / Auto and CC:Tweaked access. The Attitude Reference Unit now smooths its turn rate and slip, so Display Links, CC:Tweaked and the wire channels read them steadier (and a little later), and Display Links can show the turn rate and the slip.
+
+### Changed
+
+- Split the creative tab into Sensors, Table & Wiring, Flight Instruments, Warnings and Controls, each under an animated banner.
+- Redrew the inventory icons of the Altimeter, Vertical Speed Indicator, Attitude Indicator 3×3 and Navigation Display so each reads at a glance: one altimeter hand over a centred counter, centred climb and descent arrows, a sky-and-ground horizon, and Navigation Displays that match the other instruments.
+
+### Fixed
+
+- Fixed the brass and andesite finishes of the 2×2 Altimeter and Vertical Speed Indicator showing the standard look on the table.
+
+## [0.6.0-beta.3] - 2026-12-16
+
+### Added
+
+- Added the craftable **Altimeter Module** and **Vertical Speed Indicator** in 1×1 and 2×2, table instruments that read the nearest Attitude Reference Unit, with a selectable altitude reference, a selected altitude (on screen or from a Dial Knob) with an alert that lamps can show, blocks per second or per minute, Day / Night / Auto, and CC:Tweaked access.
+- Added an altitude tape source to the **Attitude Indicator**: height above ground, barometric altitude or automatic.
+- Added altitude and vertical speed from the **Attitude Reference Unit** to Display Links and CC:Tweaked.
+
+### Changed
+
+- Changed the instrument screens on the table to stay readable under shader packs (specially Complementary ones).
+
+### Fixed
+
+- Fixed a GPWS inhibit Toggle Switch arming alerts that had been silenced on the Avionics Computer: a manual silence now stays until it is reverted on the computer (or through CC:Tweaked).
+
+## [0.6.0-beta.2] - 2026-12-14
+
+### Added
+
+- Added the craftable **Navigation Display** modules in 2×2 and 3×3, a compass rose (HSI) or map for the panel that shows the heading from the nearest Attitude Reference Unit and, from an FMS, the course pointer and deviation bar, bearing, distance, ground speed and ETA to the selected waypoint, with four ranges, North Up, Day / Night / Auto, Dial Knob range and Pushbutton page actions, and CC:Tweaked access.
+- Added a **ball joint** to the Table Holder: click it with an empty hand to tilt the whole panel in 5° steps with a live 3D preview, every holder of the panel following with telescopic rods, up to a server limit (default 45°), with its own Ponder scene and CC:Tweaked access.
+
+### Fixed
+
+- Fixed Modular Tables dropping a copy of every module when assembled into a moving contraption.
+
+## [0.6.0-beta.1] - 2026-12-12
+
+### Added
+
+- Added the craftable **Aural Warning Module**, a 1×1 table speaker that calls out GPWS alerts (PULL UP, TERRAIN, SINK RATE, BANK ANGLE and more), altitude marks, approaching minimums and minimums, the Master Caution chime and GPWS TEST OK in order of priority, one voice per avionics network; volume, range, altitude marks, minimums (typed or from a Dial Knob in the new Minimums mode) and callout groups are set on the module, panel silence never mutes PULL UP unless the server allows it, and CC:Tweaked can read the settings, set minimums, play callouts and listen to them.
+
+### Changed
+
+- Changed every module and device screen to R-UI Lib panels and controls: a single thin brass outline replaces the coloured stripe, bevel and rivets, text boxes have a cursor, selection and copy/paste, and Tab moves through the controls. **R-UI Lib 0.14.1 or newer is now required.**
+- Changed how Redstone Link frequencies are set on the altimeter, terrain scanners, lamps and input modules: the two slots are filled right on the screen, with your inventory and hotbar on a panel beside it (drag an item over, or click it and then the slot; right click clears), instead of on a separate picker screen.
+- Changed the GPWS **Terrain** and **Pull up** alerts to work from the time to reach the terrain instead of a fixed distance: the closing speed is measured, so a fast aircraft is warned earlier (Terrain at 20 s, Pull up at 10 s, tighter on approach) and one that is hovering or flying away is not.
+
+### Fixed
+
+- Fixed the Buzzer screen repeating the **Systems** and **GPWS and systems** headings above each option.
+- Fixed the GPWS **Too low** alert firing on every takeoff: it now stays quiet while the aircraft is climbing out, and applies again once it levels off or descends low.
+
+## [0.5.0] - 2026-12-09
+
+The 0.5.0 release, "Interactive Cockpit & Systems", brings together every 0.5 beta below. Compared with 0.4.3:
+
+### Added
+
+- Added the craftable **Toggle Switch**, **Pushbutton** and **Dial Knob** modules for Modular Tables, which send Redstone Link signals, inhibit or tune the GPWS, silence the panel, step or clear the FMS destination, or act as Lua inputs, with their own Ponder scene.
+- Added **Redstone Link** and **Lua** indications to table lamps, so a lamp can follow any Redstone Link frequency or be lit, coloured and blinked from CC:Tweaked.
+- Added CC:Tweaked access to the table controls and lamps, and to GPWS state changes and inhibitions on the **Avionics Computer**, with an example cockpit script.
+- Added native Create **Display Link** support for the Radar Altimeter, both Terrain Scanners, the Attitude Reference Unit, the Avionics Computer, the FMS and the System Probe, with a compact format for Nixie Tubes and its own Ponder scene.
+- Added the craftable **System Probe**, which watches the fluid or energy of any tank or battery it is mounted on, warns at levels you set, outputs redstone, works with CC:Tweaked and has a Ponder scene.
+- Added **Systems** alerts to the Avionics Computer, apart from the GPWS: Overstress from Create Stressometers and one alert per probe name, shown by lamps and buzzers, on Display Links and in CC:Tweaked; Create Speedometers and Stressometers join the avionics network through a Wire Connector.
+- Added the craftable **Gauge Module**, a lit 2×1 bar that shows a probe, Stressometer or Speedometer coloured by alert level, with its own Ponder scene.
+- Added the craftable **Attitude Indicator 3×3**, a larger artificial horizon with a finer pitch ladder, and a **Day / Night / Auto** display setting for every Attitude Indicator.
+- Added **module models**: every table module has new finishes and most also a new shape, picked from a **Model** button with a 3D preview and kept by the item when the module is removed.
+- Added the craftable **Copycat Modular Table**, whose rim and top can each be dressed in a block of your choice, with its own Ponder scene.
+- Added the craftable **Table Holder**, a support that holds whole panels, even over empty space, and connects them to the avionics network with a single wire, with its own Ponder scene.
+- Added an **FMS** option to show the waypoint bearing as a turn left or right from the airship's nose.
+
+### Changed
+
+- Restyled every mod screen and module label with a brass and industrial-iron theme, and redrew the Attitude Indicator display and the FMS compass.
+- Table modules can be turned before mounting by scrolling while aiming at a table, and the placement highlight shows a green or red preview of the module.
+- Installed table modules respond to a click with any item in the main hand without using that item; the Wrench still removes them.
+- Configuration screens have more room and shrink or scroll when taller than the window.
+
+### Fixed
+
+- Fixed a server freeze when connecting a **Network Bridge** to a CC:Tweaked computer over a Wired Modem, and the bridge missing joined tables and signal details.
+- Fixed joined **Modular Tables** not sharing their data with the avionics network unless each table was wired.
+
 ## [0.5.0-beta.6] - 2026-12-08
 
 ### Added
@@ -208,5 +321,3 @@ First release, focused on flight sensors for Create Aeronautics.
 - Added support for sensors mounted on moving Aeronautics ships.
 - Added server settings for how far sensors can see and how often they update.
 - Added work-in-progress instruments, marked Experimental, to the creative tab without crafting recipes.
-
-The [source repository CHANGELOG](https://github.com/radaelilucca/mc-fly-by-instruments/blob/main/CHANGELOG.md) is the canonical release record.
