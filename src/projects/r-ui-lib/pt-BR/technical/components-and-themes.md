@@ -40,6 +40,10 @@ Uma tela pode usar seu próprio `UiTheme`. Um tema personalizado combina uma `Ui
 
 Um slider pode ter um controle ou um intervalo com valores inferior e superior. Os valores são limitados à faixa e ajustados ao passo configurado; os controles do intervalo não se cruzam. A tecla Space muda o controle ativo, e os controles do teclado ajustam seu valor.
 
+O callback de mudança roda a cada pixel do arraste. Para um trabalho que deve esperar o jogador terminar, como enviar um pacote, use `setOnCommit(value -> ...)` (desde a 0.15.0).
+
+Enquanto o conteúdo passa da altura visível, a `ScrollView` mantém a barra de rolagem em uma faixa própria em todos os temas. Não reserve espaço para a barra nas suas linhas.
+
 ## Filtros de itens
 
 `ItemSlot` guarda uma referência de um item e pode ser esvaziado. A integração com JEI é opcional. `InventoryGrid.playerInventory()` exibe o inventário e a hotbar do jogador; a grade também pode exibir outros contêineres. No modo de interação personalizado, o mod consumidor realiza e sincroniza as alterações.

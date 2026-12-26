@@ -31,6 +31,8 @@ O mod que depende da R-Ui Lib fornece a tela e os controles. Conforme esse mod, 
 
 JEI é opcional. Os mods podem usar a biblioteca sem ele; controles de filtro compatíveis aceitam itens arrastados do JEI quando instalado.
 
+O Create também é opcional. Com o Create 6 instalado, os mods podem mostrar um par de slots vermelho e azul para escolher a frequência de um Redstone Link; sem o Create, a biblioteca e esses mods continuam carregando normalmente.
+
 ## Solução de problemas
 
 - Se o Minecraft informar que falta uma dependência, instale a R-Ui Lib para a mesma versão de Minecraft e loader do mod dependente.

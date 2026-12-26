@@ -57,3 +57,7 @@ Settings are stored with the sensor.
 ## Reading limits
 
 Sensors do not load chunks. Unloaded terrain is not scanned; a terrain scanner can therefore have incomplete coverage near unloaded chunks. A missing reading is not the same as a zero-distance measurement. Place sensors so their measurement direction and intended terrain are available in loaded chunks.
+
+## Terrain awareness
+
+With a front Terrain Scanner connected to the Avionics Computer, GPWS checks the flight path ahead. The Navigation Display's ARC page can show a TAWS terrain map when a scanner is on the aircraft. TERRAIN and PULL UP open it automatically. See [Configuration](configuration) for look-ahead distance and contact memory.

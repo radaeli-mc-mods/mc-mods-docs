@@ -5,7 +5,7 @@ description: Pesquise e mova itens entre a mochila, o inventário e a rede vincu
 
 # Remote Terminal
 
-> Disponível desde a versão 0.10.0 no Forge 1.20.1 e no NeoForge 1.21.1 e 26.1.2.
+> Disponível desde a versão 0.10.0 no Forge 1.20.1 e no NeoForge 1.21.1 e 26.1.2, e também no NeoForge 26.3.
 
 O Remote Terminal é o décimo segundo upgrade, `remote_terminal_upgrade`. Instale-o na mochila, [vincule-o](linking) a uma rede e abra sua aba para consultar e mover os itens dessa rede sem um terminal sem fio para cada mod de armazenamento. Só é possível instalar um por mochila. Alcance, energia e segurança seguem as mesmas regras dos demais upgrades vinculados; o terminal nunca as amplia.
 

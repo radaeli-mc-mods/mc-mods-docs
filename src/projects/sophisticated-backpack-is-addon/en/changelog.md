@@ -3,9 +3,22 @@ title: Changelog
 description: Release history for Digital Storage Expansion.
 ---
 
-# Changelog
+# Sophisticated Backpacks - Digital Storages Expansion changelog
 
-Canonical source: [CHANGELOG.md on GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
+Canonical source: [CHANGELOG.md](https://github.com/radaeli-mc-mods/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
+
+## [0.12.0-beta.1] - 2026-12-16
+
+### Added
+
+- Added optional AE Infinity Booster and RS Infinity Booster support - With a card in use on the linked network, remote upgrades reach it at any distance (Infinity Card, same dimension) or from any dimension (Dimension Card).
+- Added Refined Storage fluid and energy upgrade reach on Forge 1.20.1 through wireless transmitters in the player's dimension, like item upgrades.
+
+## [0.11.0-beta.1] - 2026-12-14
+
+### Added
+
+- Added the Remote Battery Upgrade - Charge FE items in your equipment, inventory, or backpack using energy from the linked network (including Applied Flux and Refined Types stored energy) or the backpack's native battery.
 
 ## [0.10.0] - 2026-12-09
 
@@ -43,7 +56,7 @@ Canonical source: [CHANGELOG.md on GitHub](https://github.com/radaelilucca/mc-so
 
 ### Fixed
 
-- Fixed the Remote Crafting upgrade sometimes failing to complete a recipe.
+- Remote Crafting upgrade sometimes does not complete the Recipe.
 
 ## [0.7.0-beta.1] - 2026-11-21
 

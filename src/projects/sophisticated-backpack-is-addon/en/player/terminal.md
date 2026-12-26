@@ -5,7 +5,7 @@ description: Search and move items between a backpack, your inventory and the li
 
 # Remote Terminal
 
-> Available since version 0.10.0 on Forge 1.20.1 and NeoForge 1.21.1 and 26.1.2.
+> Available since version 0.10.0 on Forge 1.20.1 and NeoForge 1.21.1 and 26.1.2, and on NeoForge 26.3.
 
 The Remote Terminal is a twelfth upgrade, `remote_terminal_upgrade`. Install it in a backpack, [link it](linking) to a network and open its tab to browse and move that network's items without a separate wireless terminal for each storage mod. Only one can be installed per backpack. Range, power and security follow the same rules as the other linked upgrades; the terminal never extends them.
 

@@ -10,7 +10,7 @@ title: Instalação e uso
 - Create 6.0.10 ou mais recente e Create Aeronautics 1.3 ou mais recente
 - Sable 2.0.5 ou mais recente, abaixo de 2.1.0
 - CC:Tweaked 1.120.0 ou mais recente (opcional, para computadores e automação em Lua)
-- R-Ui Lib 0.10.0 ou mais recente
+- R-Ui Lib 0.14.1 ou mais recente
 
 Instale separadamente a distribuição bundled do Create Aeronautics. Instale Aeronautics: Fly by Instruments e suas dependências necessárias no cliente e no servidor.
 

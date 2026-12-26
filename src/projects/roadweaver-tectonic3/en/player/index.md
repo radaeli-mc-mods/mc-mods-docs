@@ -1,10 +1,18 @@
 # Tectonic 3 compatibility
 
-This guide covers the [RoadWeaver fork](https://github.com/radaelilucca/RoadWeaver-Tectonic3), version 2.4.1-1.21.1, on NeoForge 1.21.1 with Tectonic 3.0.28.
+This guide covers the [RoadWeaver fork](https://github.com/radaeli-mc-mods/mc-road-weaver-tec-3) with Tectonic v3 on these versions:
+
+| Minecraft | Loaders | Java | Tectonic |
+|---|---|---:|---|
+| 1.20.1 | Forge, Fabric | 17 | 3.0.17 |
+| 1.21.1 | NeoForge, Fabric | 21 | 3.0.28 |
+| 26.1.2 | NeoForge, Fabric | 25 | 3.0.28 |
+| 26.2 | NeoForge, Fabric | 25 | 3.0.28 |
+| 26.3 | NeoForge, Fabric | 25 | 3.0.32 |
 
 ## Install and use
 
-Install this fork's RoadWeaver JAR on the client and server. Use one RoadWeaver JAR per installation. Tectonic remains optional; when installed, it also requires Lithostitched. Tectonic 3.0.28 includes Apollib. Keep the same worldgen mods and configuration on both sides.
+Install this fork's RoadWeaver JAR for your Minecraft version and loader on the client and server. Cloth Config is included; on Fabric, install Fabric API too. Use one RoadWeaver JAR per installation. Tectonic remains optional; when installed, it also requires Lithostitched. Tectonic 3.0.28 and later include Apollib. Keep the same worldgen mods and configuration on both sides.
 
 Create or open your world. Roads are planned between configured structures. Press **H** to open the road map; its settings button opens configuration. Wait for planning and generation before approaching new road segments.
 

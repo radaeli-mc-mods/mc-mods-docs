@@ -36,24 +36,43 @@ Todas as aberturas aceitas funcionam com o [GPWS](avionics-computer#voo-baixo-e-
 
 ## Configurar saídas de redstone
 
-Clique com o botão direito em qualquer sensor para abrir a tela de saída. **Cada mudança aplica na hora**: não há botão Aplicar nem Cancelar. O cabeçalho mostra o sensor e para onde vai o sinal: **Faces do bloco** ou **Via Link**.
+Clique com o botão direito em qualquer sensor para abrir a tela de saída. **Cada mudança aplica na hora**: não há botão Aplicar nem Cancelar. O cabeçalho mostra o sensor e para onde vai o sinal: **Faces do bloco** ou **Vi…1467 tokens truncated… changes.
 
-Cada canal tem a escolha **Mapeamento do sinal** e dois controles de distância, em blocos (1 bloco = 1 m). As linhas aparecem na ordem **Sinal 0**, depois **Sinal 15**, e mostram o limite associado e sua distância. Escolher **Invertido** troca as duas extremidades automaticamente:
+## [0.3.0] - 2026-10-14
 
-- Radar Altimeter normal: **Baixo · sinal 0** e **Alto · sinal 15**. Invertido: **Baixo · sinal 15** e **Alto · sinal 0**. Faixa padrão 0–32.
-- Terrain Scanners normal: **Longe · sinal 0** e **Perto · sinal 15**. Invertido: **Perto · sinal 0** e **Longe · sinal 15**. Faixa padrão 4–32.
+### Added
 
-Clique nas setas ou use a roda do mouse; com Shift o passo é 10. Os limites de distância nunca se cruzam nem passam do alcance máximo do sensor (128 blocos por padrão). Leituras indisponíveis emitem 0. Uma varredura válida sem contato usa a extremidade distante e emite 15 quando ela estiver associada ao sinal 15.
+- Added support for Minecraft 1.20.1 on Forge.
 
-Os dois slots de frequência (vermelho e azul) de um canal escolhem para onde vai o sinal:
+## [0.2.0] - 2026-09-28
 
-- Deixe os dois vazios para emitir redstone pelas faces do bloco.
-- Clique num slot para abrir **Frequência do Link**: clique num item do inventário para copiá-lo para o slot, ou arraste-o até um slot. Os itens são copiados, nunca gastos. **Concluir** ou Esc volta. Clique direito num slot o limpa.
-- Com os dois slots preenchidos, o canal transmite pelo Redstone Link do Create. O estado ao lado dos slots mostra **Faces do bloco**, **Par incompleto**, **Via Link** ou **Desligado (Link)**.
-- No Advanced Terrain Scanner o roteamento é global. Um par completo em qualquer canal passa o sensor inteiro para o Redstone Link, e os canais sem par completo ficam desligados. Dê um par a cada canal que quiser usar.
+### Added
 
-As configurações ficam salvas no sensor.
+- Preserve locked hotbar items when clearing the inventory in Creative mode.
 
-## Limites das leituras
+### Fixed
 
-Os sensores não carregam chunks. Terrenos em chunks descarregados não são escaneados; por isso, um Terrain Scanner pode ter cobertura incompleta perto desses limites. Uma leitura indisponível não é uma medição de distância zero. Posicione os sensores de modo que a direção de medição e o terreno observado estejam em chunks carregados.
+- Fixed crashes when opening the Creative inventory on Fabric and NeoForge.
+- Fixed locked-slot frames not appearing on Forge.
+
+## [0.1.1] - 2026-09-20
+
+### Fixed
+
+- Fixed dedicated NeoForge servers failing to start when Hotbar Locker loaded.
+
+## [0.1.0] - 2026-09-19
+
+### Added
+
+- Lock individual hotbar slots against automatic item replacement.
+- Redirect vanilla pick actions to an available unlocked slot.
+- Show lock frames, confirmations, and distinct lock/unlock sounds.
+- Add optional Create Toolbox handling that respects locked slots.
+- Support Fabric, Forge, and NeoForge for Minecraft 1.21.1.
+
+The [source repository CHANGELOG](https://github.com/radaelilucca/mc-hotbar-locker/blob/main/CHANGELOG.md) is the canonical release record.
+
+## Antecipação de terreno
+
+Com um Terrain Scanner frontal conectado ao Avionics Computer, o GPWS verifica a trajetória à frente. A página ARC do Navigation Display mostra o mapa TAWS quando há um scanner na nave. TERRAIN e PULL UP abrem o mapa automaticamente. Consulte [Configurações](configuration) para distância de antecipação e memória dos contatos.

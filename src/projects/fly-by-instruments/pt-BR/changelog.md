@@ -5,6 +5,78 @@ description: "Histórico de versões de Aeronautics: Fly by Instruments."
 
 # Changelog de Aeronautics: Fly by Instruments
 
+## [0.6.0-beta.5] - 2026-12-17
+
+### Adicionado
+
+- O **EICAS Screen Tile (Experimental)** forma telas de até 6×6 células. O editor organiza barras, arcos, leituras e alertas em até seis páginas. Alertas piscam até serem reconhecidos e podem abrir sua página. A navegação funciona pela tela, Pushbutton, Dial ou CC:Tweaked. O texto cresce com o widget.
+- A página ARC do Navigation Display ganhou o mapa de terreno TAWS. Com um Terrain Scanner na nave, o cliente mostra o terreno carregado em verde, âmbar e vermelho conforme a altura relativa ao painel. O Advanced Scanner oferece mais detalhe. Alertas TERRAIN e PULL UP abrem o mapa em 125 blocos com aro vermelho piscante. Ative pela tela, por Pushbutton ou por `setNavTerrain`. O novo alcance desloca as posições do Dial Knob.
+- Com um Terrain Scanner frontal, o GPWS acompanha a trajetória por até 24 segundos, com limite padrão de 256 blocos, para detectar obstáculos entre os raios.
+- O modo **Items** do System Probe mede inventários, inclusive Create Vaults por qualquer bloco. Um filtro de nove espaços limita os itens contados e o alerta `low_items` indica nível baixo.
+
+### Alterado
+
+- Os Terrain Scanners giram os raios a cada leitura e guardam resultados por um segundo, reduzindo as lacunas entre raios ao longo de quatro leituras. Em CC:Tweaked, use a direção do contato em vez de supor uma direção fixa para `rayIndex`. Os contatos incluem `ageTicks` e `terrain_scanner_scan_changed` ocorre quando o contato mais próximo se move.
+
+## [0.6.0-beta.4] - 2026-12-17
+
+### Adicionado
+
+- O **Turn Coordinator** fabricável em 1×1 e 2×2 lê a unidade de atitude mais próxima. O avião em miniatura inclina com a taxa de curva e alcança L/R na taxa padrão configurável de 3°/s. A esfera mostra a derrapagem e o 2×2 acrescenta leitura digital. Há modos Day/Night/Auto e acesso por CC:Tweaked. A unidade de atitude agora suaviza curva e derrapagem também nas saídas Display Link, CC:Tweaked e de cabo.
+
+### Alterado
+
+- A aba criativa foi dividida em Sensors, Table & Wiring, Flight Instruments, Warnings e Controls, com banners animados.
+- Os ícones do Altimeter, Vertical Speed Indicator, Attitude Indicator 3×3 e Navigation Display foram redesenhados para facilitar sua identificação.
+
+### Corrigido
+
+- Os acabamentos de latão e andesito dos instrumentos Altimeter e Vertical Speed Indicator 2×2 não usam mais o visual padrão na mesa.
+
+## [0.6.0-beta.3] - 2026-12-16
+
+### Adicionado
+
+- **Altimeter Module** e **Vertical Speed Indicator** fabricáveis em 1×1 e 2×2 leem a unidade de atitude mais próxima. Oferecem referência de altitude selecionável, altitude alvo pela tela ou Dial Knob com alerta para lâmpadas, velocidade em blocos por segundo ou minuto, Day/Night/Auto e acesso por CC:Tweaked.
+- O Attitude Indicator permite escolher altura acima do solo, altitude barométrica ou automática para a escala de altitude.
+- A unidade de atitude fornece altitude e velocidade vertical a Display Links e CC:Tweaked.
+
+### Alterado
+
+- As telas dos instrumentos continuam legíveis com shader packs, especialmente Complementary.
+
+### Corrigido
+
+- O Toggle Switch de inibição do GPWS não reativa mais alertas silenciados manualmente no Avionics Computer. O silêncio permanece até ser revertido no computador ou por CC:Tweaked.
+
+## [0.6.0-beta.2] - 2026-12-14
+
+### Adicionado
+
+- **Navigation Display** fabricável em 2×2 e 3×3 mostra bússola HSI ou mapa, rumo da unidade de atitude e, com FMS, ponteiro de curso, desvio, direção, distância, velocidade e ETA do destino. Inclui quatro alcances, North Up, Day/Night/Auto, alcance por Dial Knob, páginas por Pushbutton e acesso por CC:Tweaked.
+- A junta esférica do Table Holder permite inclinar o painel inteiro em passos de 5° com a mão vazia e prévia 3D. Os suportes acompanham com hastes telescópicas até o limite do servidor, 45° por padrão. Inclui Ponder e CC:Tweaked.
+
+### Corrigido
+
+- Modular Tables não derrubam mais cópias dos módulos ao entrar em uma contraption móvel.
+
+## [0.6.0-beta.1] - 2026-12-12
+
+### Adicionado
+
+- **Aural Warning Module** fabricável é um alto-falante 1×1 que anuncia alertas GPWS, marcas de altitude, mínimos, Master Caution e GPWS TEST OK por prioridade, com uma voz por rede. Configure volume, alcance, marcas, mínimos e grupos no módulo. Um Dial Knob pode selecionar mínimos. O silêncio do painel preserva PULL UP salvo autorização do servidor. CC:Tweaked pode ler ajustes, definir mínimos, tocar e ouvir anúncios.
+
+### Alterado
+
+- As telas usam painéis e controles R-Ui Lib com contorno de latão, seleção, copiar/colar e navegação por Tab. Requer R-Ui Lib 0.14.1 ou superior.
+- Frequências de Redstone Link são preenchidas na própria tela arrastando itens ou clicando no item e no espaço. Clique direito limpa o espaço.
+- TERRAIN e PULL UP usam o tempo até alcançar o terreno, com avisos a 20 e 10 segundos, respectivamente, mais restritos na aproximação. Voar para longe ou pairar não dispara o alerta.
+
+### Corrigido
+
+- O Buzzer não repete os títulos Systems e GPWS and systems em cada opção.
+- Too low fica silencioso durante a subida de decolagem e volta ao nivelar ou descer baixo.
+
 ## [0.5.0-beta.6] - 2026-12-08
 
 ### Adicionado

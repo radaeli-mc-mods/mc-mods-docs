@@ -31,6 +31,8 @@ The mod that depends on R-Ui Lib provides the screen and controls. Depending on 
 
 JEI is optional. Mods can use the library without it; supported item-filter controls can accept items dragged from JEI when it is installed.
 
+Create is optional too. When Create 6 is installed, mods can show a red and blue slot pair for choosing a Redstone Link frequency; without Create, the library and those mods still load normally.
+
 ## Troubleshooting
 
 - If Minecraft reports a missing dependency, install R-Ui Lib for the same Minecraft version and loader as the dependent mod.

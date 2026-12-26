@@ -45,6 +45,33 @@ wireMaxPoints = 32
 # Default: 8
 # Range: 1 ~ 64
 wireBlocksPerItem = 8
+#Ticks de retenção dos contatos; 0 mantém apenas a leitura atual.
+# Default: 20
+# Range: 0 ~ 100
+terrainScannerMemoryTicks = 20
+#Distância máxima de antecipação do GPWS em blocos; 0 desativa.
+# Default: 256
+# Range: 0 ~ 1024
+terrainLookaheadMaxDistance = 256
+#Permite silenciar PULL UP pelo painel.
+# Default: false
+calloutSilenceMutesPullUp = false
+#Inclinação máxima em graus, arredondada para baixo em passos de 5°.
+# Default: 45
+# Range: 0 ~ 75
+tableTiltMaxDegrees = 45
+#Máximo de células por lado de uma tela EICAS.
+# Default: 6
+# Range: 1 ~ 6
+eicasMaxScreenCells = 6
+#Máximo de páginas por tela EICAS.
+# Default: 6
+# Range: 1 ~ 6
+eicasMaxPages = 6
+#Máximo de widgets por página EICAS.
+# Default: 32
+# Range: 1 ~ 64
+eicasMaxWidgetsPerPage = 32
 ```
 
 | Chave | Tipo | Padrão | Valores aceitos (inclusivos) | Efeito |
@@ -57,6 +84,13 @@ wireBlocksPerItem = 8
 | `wireMaxSpan` | Inteiro | 24 | 2–64 | Maior vão entre nós consecutivos do fio, em blocos. |
 | `wireMaxPoints` | Inteiro | 32 | 2–128 | Máximo de pontos num fio, incluindo as duas extremidades. |
 | `wireBlocksPerItem` | Inteiro | 8 | 1–64 | Comprimento de fio por item, em blocos; custo arredondado para cima. |
+| `terrainScannerMemoryTicks` | Inteiro | 20 | 0-100 | Ticks de retenção dos contatos; 0 mantém apenas a leitura atual. |
+| `terrainLookaheadMaxDistance` | Inteiro | 256 | 0-1024 | Distância máxima de antecipação do GPWS em blocos; 0 desativa. |
+| `calloutSilenceMutesPullUp` | Booleano | false | true / false | Permite silenciar PULL UP pelo painel. |
+| `tableTiltMaxDegrees` | Inteiro | 45 | 0-75 | Inclinação máxima em graus, arredondada para baixo em passos de 5°. |
+| `eicasMaxScreenCells` | Inteiro | 6 | 1-6 | Máximo de células por lado de uma tela EICAS. |
+| `eicasMaxPages` | Inteiro | 6 | 1-6 | Máximo de páginas por tela EICAS. |
+| `eicasMaxWidgetsPerPage` | Inteiro | 32 | 1-64 | Máximo de widgets por página EICAS. |
 
 Todas as chaves são inteiros no nível principal. Não há grupos, listas, identificadores de texto ou enums neste arquivo. O mod não registra arquivo separado de configuração de cliente/comum.
 

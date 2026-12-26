@@ -19,6 +19,8 @@ The bundled examples cover basic controls, input, layouts, data, status, and scr
 
 JEI can provide item drag-and-drop for supported item slots when installed. The item-selection example also shows how an inventory item can be referenced without removing it.
 
+With Create installed, the palette gains a **Create** category with `frequencyslots` and a **Create — Redstone Link frequency** example. The inspector edits the gap and switches **Orientation**; in Preview, drag, click, or shift-click items from the inventory picker, or drag from JEI. Without Create the category and example are hidden, and saved layouts that contain the pair show a "Requires Create" placeholder. In VS Code, **R-Ui Lib: Run Forge Client with Create** and **R-Ui Lib: Run NeoForge Client with Create** start a development client with Create and JEI in a separate `runs/create` directory.
+
 ## Save and load
 
 Save a named layout from the toolbar. Layouts are written to `config/r_ui_lib/ui-playground/` in the game directory. The **Load** picker lists bundled examples and saved layouts. Demonstration callbacks are created by the playground and are not written into layout JSON.

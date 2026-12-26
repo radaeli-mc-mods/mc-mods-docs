@@ -64,7 +64,7 @@
       "name": "Create Aeronautics: More Gyroscopes",
       "kind": "mod",
       "status": "planned",
-      "documentedVersion": "0.1.0-beta.1"
+      "documentedVersion": "0.5.0"
     },
     {
       "slug": "create-on-demand",
@@ -97,7 +97,7 @@
       "name": "Aeronautics: Fly by Instruments",
       "kind": "mod",
       "status": "planned",
-      "documentedVersion": "0.5.0-beta.6"
+      "documentedVersion": "0.6.0-beta.5"
     },
     {
       "slug": "hotbar-locker",
@@ -147,7 +147,7 @@
       "name": "R-Ui Lib",
       "kind": "library",
       "status": "published",
-      "documentedVersion": "0.13.0"
+      "documentedVersion": "0.15.0"
     },
     {
       "slug": "sable-horses",
@@ -166,7 +166,7 @@
       "name": "Sophisticated Backpacks - Digital Storages Expansion",
       "kind": "mod",
       "status": "planned",
-      "documentedVersion": "0.10.0"
+      "documentedVersion": "0.12.0-beta.1"
     },
     {
       "slug": "sophisticatedbackpack-is-addon",
@@ -192,7 +192,7 @@
       "name": "RoadWeaver",
       "kind": "upstream-fork",
       "status": "planned",
-      "documentedVersion": "2.4.1-1.21.1"
+      "documentedVersion": "2.4.1"
     }
   ]
 }

@@ -7,6 +7,19 @@ description: Histórico de versões de Digital Storage Expansion.
 
 Fonte canônica: [CHANGELOG.md no GitHub](https://github.com/radaelilucca/mc-sophisticated-backpacks-digital-storage/blob/main/CHANGELOG.md).
 
+## [0.12.0-beta.1] - 2026-12-16
+
+### Adicionado
+
+- Suporte opcional a AE Infinity Booster e RS Infinity Booster. Com a placa na rede vinculada, os upgrades acessam a rede a qualquer distância na mesma dimensão com Infinity Card, ou entre dimensões com Dimension Card.
+- Upgrades de fluidos e energia do Refined Storage no Forge 1.20.1 passaram a acessar transmissores sem fio na dimensão do jogador.
+
+## [0.11.0-beta.1] - 2026-12-14
+
+### Adicionado
+
+- **Remote Battery** carrega itens FE equipados, no inventário ou na mochila usando energia da rede vinculada ou da bateria da mochila, incluindo energia armazenada pelo Applied Flux e Refined Types.
+
 ## [0.10.0] - 2026-12-09
 
 ### Adicionado
