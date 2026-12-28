@@ -9,6 +9,7 @@ description: Instale Hotbar Locker e trave slots da hotbar durante o jogo.
 
 - **Minecraft 1.20.1:** Fabric Loader 0.17.2 + Fabric API 0.92.6+1.20.1 ou Forge 47.4.0 (Java 17).
 - **Minecraft 1.21.1:** Fabric Loader 0.16.9 + Fabric API 0.110.0+1.21.1, Forge 52.0.53 ou NeoForge 21.1.236 (Java 21).
+- **Minecraft 1.21.11:** Fabric Loader 0.20.1 + Fabric API 0.141.7+1.21.11, Forge 61.2.6 ou NeoForge 21.11.48 (Java 21).
 - **Minecraft 26.1.2:** Fabric Loader 0.20.1 + Fabric API 0.155.3+26.1.2 ou NeoForge 26.1.2.124 (Java 25).
 - **Minecraft 26.2:** Fabric Loader 0.20.1 + Fabric API 0.161.0+26.2 ou NeoForge 26.2.0.93 (Java 25).
 - **Minecraft 26.3:** Fabric Loader 0.20.1 + Fabric API 0.162.0+26.3 ou NeoForge 26.3.0.83 (Java 25).

@@ -104,7 +104,7 @@
       "name": "Hotbar Locker",
       "kind": "mod",
       "status": "planned",
-      "documentedVersion": "0.5.0"
+      "documentedVersion": "0.6.0"
     },
     {
       "slug": "hqspeaker-sable-compat",

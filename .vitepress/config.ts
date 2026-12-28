@@ -174,7 +174,7 @@ export default defineConfig({
             ] }
           ],
           '/en/mods/hotbar-locker/': [
-            { text: 'Hotbar Locker - 0.5.0', items: [
+            { text: 'Hotbar Locker - 0.6.0', items: [
               { text: 'Overview', link: '/en/mods/hotbar-locker/' },
               { text: 'Changelog', link: '/en/mods/hotbar-locker/changelog' }
             ] },
@@ -366,7 +366,7 @@ export default defineConfig({
             ] }
           ],
           '/pt-BR/mods/hotbar-locker/': [
-            { text: 'Hotbar Locker - 0.5.0', items: [
+            { text: 'Hotbar Locker - 0.6.0', items: [
               { text: 'Visão geral', link: '/pt-BR/mods/hotbar-locker/' },
               { text: 'Changelog', link: '/pt-BR/mods/hotbar-locker/changelog' }
             ] },

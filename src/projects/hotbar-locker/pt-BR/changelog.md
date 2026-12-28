@@ -5,6 +5,12 @@ description: Histórico de versões do Hotbar Locker.
 
 # Changelog do Hotbar Locker
 
+## [0.6.0] - 2026-12-28
+
+### Adicionado
+
+- Adicionado suporte ao Minecraft 1.21.11 (Fabric, Forge e NeoForge).
+
 ## [0.5.0] - 2026-12-08
 
 ### Adicionado
